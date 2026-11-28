@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-29",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-11-28T23:06:53Z",
+      "searchCount": 42,
+      "collectionWindow": {
+        "start": "2026-11-25T23:01:59Z",
+        "end": "2026-11-28T23:06:53Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "2026-11-29-morning-dfly2",
+          "title": "腾讯完整开放 DFly2 训练代码与多模型草稿权重，复用稀疏注意力缓存",
+          "summary": "腾讯 AngelSpec 仓库宣布完整开放 DFly2，包括训练代码、技术报告及草稿模型权重，覆盖 Hy4 flash、DeepSeek-V4.1-Flash 和 GLM-5.3-Flash 等目标模型。该方案让草稿层读取目标模型的稀疏 KV 缓存及所选位置，减少单独维护草稿缓存的开销。",
+          "whyItMatters": "解读：推测解码的收益取决于草稿成本和接受情况；共享缓存给长上下文服务提供了可检查的优化路径，但部署仍需匹配具体目标模型和推理后端。",
+          "context": "近期精选补充。官方 README 将完整发布记为2026-11-26；该方法和框架已有更早版本，本条报道完整开放及新增适配，不称首次提出。实际读取范围：原仓库 README 的发布记录、架构、DFly2、安装和示例部分；未运行训练或推理，不引用未经复测的最高加速倍数。",
+          "url": "https://github.com/Tencent/AngelSpec",
+          "publisher": "腾讯混元 AI Infra",
+          "publishedAt": "2026-11-26",
+          "retrievedAt": "2026-11-28T23:06:53Z",
+          "category": "opensource",
+          "tags": [
+            "中国 AI",
+            "推测解码",
+            "可复现工具",
+            "近期精选补充"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "2026-11-29-morning-prodit",
+          "title": "ProDiT 期刊论文联合生成蛋白质序列与结构，多状态功能仍属计算预测",
+          "summary": "Nature Machine Intelligence 发表 ProDiT 研究，以多模态扩散联合建模蛋白质序列和三维结构。模型利用1.28亿条蛋白质的序列、结构及注释训练，可按463类分子功能条目生成候选；论文还展示了受钙效应物调节的多状态蛋白质设计计算示例。",
+          "whyItMatters": "解读：把序列、结构与功能条件连接起来拓展了设计空间，但预测保留活性位点或出现调节行为，不等于蛋白质已经在湿实验中表现出相应功能。",
+          "context": "近期精选补充。期刊在线发表：2026-11-27；报道的是期刊发表，不将所有方法和结果说成当日首次发现。实际读取范围：出版商 PDF 第1–2页，包括摘要、引言和部分结果；未通读、复现或核验湿实验。文中功能、多状态示例及若干成功判据依赖 ESMFold 等计算工具，不能当作实验确证。",
+          "url": "https://www.nature.com/articles/s42256-026-01329-2",
+          "publisher": "Nature Machine Intelligence / Bowen Jing 等",
+          "publishedAt": "2026-11-27",
+          "retrievedAt": "2026-11-28T23:06:53Z",
+          "category": "research",
+          "tags": [
+            "AI for Science",
+            "蛋白质设计",
+            "近期精选补充"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "2026-11-29-morning-clinical-safety",
+          "title": "放射学问答研究：更高准确率未必带来同等安全收益",
+          "summary": "npj Digital Medicine 发表 SaFE-Scale 研究，在200道文字放射学选择题上评测34款本地语言模型及6种部署条件。作者报告，提供临床专家撰写的干净证据作为上界时，平均准确率由73.5%升至94.1%，高风险错误由12.0%降至2.6%；常规或智能体 RAG 未复制这种整体安全表现。",
+          "whyItMatters": "解读：评估医疗模型需要同时记录高风险错误、证据矛盾和过度自信；人工精选的近理想证据上界与自动检索系统不能混为同一种部署能力。",
+          "context": "近期精选补充。期刊发表日期：2026-11-27；研究已有更早预印本，本条报道期刊发表。实际读取范围：出版商 PDF 首页摘要；未通读全文、审查题目或复现。这是200道文本选择题及作者定义风险标签下的结果，不能外推为真实患者结局或临床使用许可；34款模型的规模、训练和架构差异也不是被隔离的单一因果变量。",
+          "url": "https://www.nature.com/articles/s41746-026-03455-y",
+          "publisher": "npj Digital Medicine / Sebastian Wind 等",
+          "publishedAt": "2026-11-27",
+          "retrievedAt": "2026-11-28T23:06:53Z",
+          "category": "research",
+          "tags": [
+            "医疗 AI",
+            "部署评测",
+            "近期精选补充"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "2026-11-29-morning-uk-bill",
+          "title": "英国超智能法案二读遭异议，议会将其排至2027年1月",
+          "summary": "英国下议院11月27日正式议事记录显示，Artificial Superintelligence Bill 的二读动议遭议员提出异议，随后安排在2027年1月15日再次进行二读。此次记录不代表法案已通过，更不表示英国已实施超智能禁令。",
+          "whyItMatters": "解读：跟踪治理进展应以实际议事结果为准；把议程上的拟议日期当成通过日期，会夸大政策变化与当前约束。",
+          "context": "近期精选补充。原始议事记录日期：2026-11-27。实际读取范围：Hansard《Business without Debate》相关法案段落，并以同日 Votes and Proceedings 检索记录交叉核对异议；未通读法案全部条款。后续日期属于议会安排，仍可能调整。",
+          "url": "https://hansard.parliament.uk/Commons/2026-11-27/debates/69E94492-922F-4D5B-B5C7-F83F78E37D68/BusinessWithoutDebate",
+          "publisher": "英国议会 / Hansard",
+          "publishedAt": "2026-11-27",
+          "retrievedAt": "2026-11-28T23:06:53Z",
+          "category": "policy",
+          "tags": [
+            "AI治理",
+            "英国议会",
+            "近期精选补充"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "2026-11-29-morning-hy3d",
+          "title": "腾讯 Hy3D 3.6 上线，几何面数与材质贴图规格提升",
+          "summary": "腾讯云 Hy3D 3.6 官方产品页提供文本、单图和多视图输入，几何生成最高支持200万面，纹理可选2K、4K或8K，并输出金属度、粗糙度和法线等 PBR 贴图。官方将生成结果定位为可继续加工的三维资产底稿，并提供 API 接入。",
+          "whyItMatters": "解读：几何与材质一并交付可缩短三维素材打样流程；规格上限不等于每个复杂模型都可直接量产，仍应检查拓扑、材质和后续编辑工作量。",
+          "context": "近期精选补充。发布事件日期为2026-11-27，IT之家当日11:44:56报道；官方产品页本身未标发布日期。实际读取范围：在云端读取腾讯云原产品页的升级、能力参数和交付格式，并打开IT之家正文交叉核对日期与上线信息。未调用 API、购买或测试；不采用未在一手页面核实的内部架构及性能排名。",
+          "url": "https://cloud.tencent.com/act/pro/hy3d-3.6",
+          "publisher": "腾讯云 / 腾讯混元",
+          "publishedAt": "2026-11-27",
+          "retrievedAt": "2026-11-28T23:06:53Z",
+          "category": "product",
+          "tags": [
+            "中国 AI",
+            "三维生成",
+            "近期精选补充"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "2026-11-29-morning-fleetlayer",
+          "title": "Fleetlayer 扩充跨机器代理协调：会话、事件与审批各有边界",
+          "summary": "Fleetlayer v0.4.2 为多机器代理工作流加入 pi、OpenCode、Gemini CLI、Cursor CLI 与 tmux 会话接入，并提供状态订阅和事件读取接口。发布说明强调，启动会话的批准绑定具体启动参数，插件订阅事件与启动会话分别受策略控制。",
+          "whyItMatters": "解读：跨机器协作需要区分会话可见、工具可用和允许启动任务；可观察的状态与具体审批对象，有助于定位任务究竟在执行、空闲还是等待处理。",
+          "context": "原版发布于2026-11-28 11:59:53 UTC。实际读取范围：官方仓库 README 及 v0.4.2 发布说明的新增能力、升级影响与修复部分，未安装或连接任何设备。它是 FSL-1.1-ALv2 下的源码可用项目，每版两年后转 Apache 2.0，不能笼统称当前已采用宽松开源许可。维护者所称安全复核不等于本报独立审计。",
+          "url": "https://github.com/fleetlayer/fleetlayer/releases/tag/v0.4.2",
+          "publisher": "Fleetlayer",
+          "publishedAt": "2026-11-28T11:59:53Z",
+          "retrievedAt": "2026-11-28T23:06:53Z",
+          "category": "community",
+          "tags": [
+            "代理工具",
+            "源码可用",
+            "事件与权限"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "2026-11-29-morning-kimi-science",
+          "title": "Kimi 开放科研支持申请，提供最高2万美元 API 额度",
+          "summary": "Kimi for Science 面向自然科学、工程及相关交叉领域开放申请，入选项目可获最高2万美元 Kimi API 使用额度，金额由研究需求与审核决定，并提供技术支持和新模型提前体验。官方页面列出的首轮申请截止日为12月8日。",
+          "whyItMatters": "解读：对需要多轮文献、数据处理或方法探索的团队，算力支持可降低试验成本；申请方案仍需说明如何检查模型结果，额度与技术支持也不等于研究结论可靠。",
+          "context": "近期精选补充。官方新闻索引将本计划日期标为2026-11-26，未给时分；不把后续媒体报道日期当作首发。实际读取范围：官方计划正文、申请说明和 FAQ，以及新闻索引的日期。额度仅用于模型使用，不是现金资助，也非每位申请者自动获得；本次仅报道，未申请或调用 API。",
+          "url": "https://www.kimi.ai/news/kimi-for-science-program",
+          "publisher": "Moonshot AI / Kimi",
+          "publishedAt": "2026-11-26",
+          "retrievedAt": "2026-11-28T23:06:53Z",
+          "category": "community",
+          "tags": [
+            "AI for Science",
+            "科研支持",
+            "近期精选补充"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "2026-11-29-morning-nextesy",
+          "title": "nextesy 宣布1040万美元种子融资，投入企业行政 AI 与市场扩张",
+          "summary": "瑞士 nextesy 宣布完成1040万美元种子轮融资，由 Swisscom Ventures 领投，HIAG、Fifth Quarter Ventures、Herbert VC、Look AI Ventures 等参与。公司计划扩张本土销售，继续开发处理企业行政与财务流程的 AI 代理，并在次年拓展国际市场。",
+          "whyItMatters": "解读：企业流程自动化的商业验证既包括软件能力，也包括销售和交付；公司提出的全自动年终结账仍是发展目标，不能据融资推断已实现或已经产生可量化回报。",
+          "context": "近期精选补充。公司新闻稿日期：2026-11-26，未给交割时刻。实际读取范围：公司新闻稿正文，并打开领投方 Swisscom Ventures 项目页及其11月26日新闻索引交叉核验。融资和客户量属于公司及投资方披露，未独立审计；不采用“行业领先”等自评。",
+          "url": "https://nextesy.com/en-ch/press-releases/nextesy-seed-round-usd-10-4m",
+          "publisher": "nextesy / Swisscom Ventures",
+          "publishedAt": "2026-11-26",
+          "retrievedAt": "2026-11-28T23:06:53Z",
+          "category": "business",
+          "tags": [
+            "融资",
+            "企业 AI",
+            "近期精选补充"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "2026-11-29-morning-weather-review",
+          "title": "气象 AI 综述区分数值预测与语言解释，强调比较条件与独立验证",
+          "summary": "新发表综述梳理2020年至2026年5月的研究，将直接预测大气网格的模型与解释、沟通预报的语言系统分开。作者指出，数据驱动预测在部分变量和时效上表现突出，但极端、分布外事件及中期降水等情境仍有限制；LLM 的语言能力不能直接换算成标准气象预测技巧。",
+          "whyItMatters": "解读：评估气象 AI 应同时说明变量、预报时效、指标与对照基线；这有助于避免把流畅的天气解释当成已验证的预测改善。",
+          "context": "近期精选补充。期刊发表日期：2026-11-27，原研究检索范围截止2026年5月，不代表覆盖截至本期的全部模型。实际读取范围：出版商 Article in Press PDF 第1–2页，包括摘要、引言及部分结果；未通读或重新开展文献筛查。不将综述概括视为对所有系统统一复测。",
+          "url": "https://www.nature.com/articles/s41612-026-01595-2",
+          "publisher": "npj Climate and Atmospheric Science / Abdellah Ben yahia 等",
+          "publishedAt": "2026-11-27",
+          "retrievedAt": "2026-11-28T23:06:53Z",
+          "category": "research",
+          "tags": [
+            "气象 AI",
+            "研究可靠性",
+            "近期精选补充"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "2026-11-29-morning-unicast",
+          "title": "UniCast 期刊论文用不同预测步长，兼顾降水更新与高空变量预报",
+          "summary": "UniCast 通过半自回归策略以不同步长预测气象变量，让降水高频更新与高空变量的较长步长预测共享大气信息。论文采用骨干模型与可插拔的降水专用模块，并加入调整后的余弦相似损失和水汽相关约束；作者报告在相同训练集上重训的深度学习基线比较中改善两类预测。",
+          "whyItMatters": "解读：多种气象任务对时间分辨率的需求不同，统一模型中的专门模块提供了一种折中路径；是否适合业务预警仍需站点、区域和极端事件的独立检验。",
+          "context": "近期精选补充。期刊发表日期：2026-11-27；已有2026年9月预印本，不称本周首次提出。实际读取范围：出版商 Article in Press PDF 首页摘要；未阅读全文或复现，也未成功读取代码仓库内容，不声称已核验代码可运行。比较仅限作者同训练集重训基线的设置，不外推为超越所有业务预报系统。",
+          "url": "https://www.nature.com/articles/s41612-026-01591-6",
+          "publisher": "npj Climate and Atmospheric Science / Jiaqi Zheng 等",
+          "publishedAt": "2026-11-27",
+          "retrievedAt": "2026-11-28T23:06:53Z",
+          "category": "research",
+          "tags": [
+            "AI for Science",
+            "天气预测",
+            "近期精选补充"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-11-28T23:06:53.437Z"
+}
