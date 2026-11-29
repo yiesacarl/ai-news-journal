@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-11-29T23:04:25Z",
+      "searchCount": 33,
+      "collectionWindow": {
+        "start": "2026-11-26T23:00:03Z",
+        "end": "2026-11-29T23:04:25Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "2026-11-30-morning-gaia",
+          "title": "AMD GAIA 发布原生轻量代理运行时，调整凭据与执行边界",
+          "summary": "GAIA v0.27.0 加入 Beta 状态的 gaiacpp 原生代理，小内存设备默认使用较小模型，并提供多账号管理与加密凭据库。新版还修正命令超时、未执行测试却报告成功、文件夹访问范围等执行反馈问题。",
+          "whyItMatters": "解读：本地代理的实用性取决于资源、权限和执行证据；原生运行时及明确失败反馈提供了可检查的工程改进。",
+          "context": "官方发布于2026-11-29 12:52:32 UTC。已读原仓库发布说明的概要、破坏性变更、新能力和主要修复，未安装复测。gaiacpp为Beta；凭据整合不涵盖所有MCP项。独立邮件代理及旧接口移除属于迁移事项，不把新旧接口混用。",
+          "url": "https://github.com/amd/gaia/releases/tag/v0.27.0",
+          "publisher": "AMD / GAIA",
+          "publishedAt": "2026-11-29T12:52:32Z",
+          "retrievedAt": "2026-11-29T23:04:25Z",
+          "category": "opensource",
+          "tags": [
+            "本地代理",
+            "执行可靠性"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "2026-11-30-morning-autocua",
+          "title": "AutoCua Telegram 鉴权问题获新公告，原修复改用一次性配对",
+          "summary": "11月29日公开的 CVE-2026-138286 指向 AutoCua 至0.1.9的 Telegram 远控身份验证问题，公告建议升级至0.2.0。原仓库修复说明要求未配置拥有者时拒绝控制，以电脑端显示的一次性代码配对，并拒绝群组等消息用于配对。",
+          "whyItMatters": "解读：机器人接入电脑控制工具后，能发消息与有权控制必须分开；新披露便于旧版部署者定位已有修复。",
+          "context": "本条报道新安全披露，不称新补丁：GitHub Advisory Database于2026-11-29收录；原修复提交c3191fa实际为2026-11-04 22:31:51 UTC。已读公告、原仓库提交说明并核对日期，未执行攻击或复测。公告为Unreviewed，版本按其描述归因，不声称已发生入侵。",
+          "url": "https://github.com/advisories/GHSA-v6w4-6whw-7gw2",
+          "publisher": "GitHub Advisory Database / AutoCua",
+          "publishedAt": "2026-11-29",
+          "retrievedAt": "2026-11-29T23:04:25Z",
+          "category": "opensource",
+          "tags": [
+            "代理安全",
+            "身份验证"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "2026-11-30-morning-localai",
+          "title": "LocalAI 5.1 引入实验性 Android 客户端与共享缓存并发调度",
+          "summary": "LocalAI 5.1.0 支持手机与服务器配对，模型仍在服务器运行；P2P连接改为逐个邀请和撤销节点。llama.cpp后端加入共享KV缓存调度及分块提示处理，让短会话生成可与长提示处理交错，并提供关闭长期记忆和会话零保留选项。",
+          "whyItMatters": "解读：多会话服务需要同时看吞吐和等待，逐节点授权也比共用网络口令更易管理。",
+          "context": "官方发布于2026-11-29 00:23:25 UTC。已读发布说明概要、升级要求、并发和缓存章节，未安装、配对设备或跑基准。Android客户端为实验性，前端与工作节点需协同升级；厂商并发收益受硬件、槽位和负载影响，不推算单用户普遍加速。",
+          "url": "https://github.com/mudler/LocalAI/releases/tag/v5.1.0",
+          "publisher": "LocalAI",
+          "publishedAt": "2026-11-29T00:23:25Z",
+          "retrievedAt": "2026-11-29T23:04:25Z",
+          "category": "opensource",
+          "tags": [
+            "模型服务",
+            "并发推理"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "2026-11-30-morning-agentdock",
+          "title": "AgentDock 管理 API 鉴权缺失获披露，已有修复需按部署核对",
+          "summary": "11月28日披露的 CVE-2026-138077 指向 uvwt/agentdock Runtime Management API 缺少认证。原仓库关联修复说明包含内部运行时接口的Host、Origin、JSON请求类型及本机／授权边界加固，公告推荐应用该补丁。",
+          "whyItMatters": "解读：管理接口会影响代理连接的服务，实际部署需检查网络可达性与授权，不能只依赖外层聊天入口。",
+          "context": "近期精选补充。公告日期2026-11-28；修复69cc02f实际为2026-11-18 14:29:02 UTC，不称当日才修复。已读公告及原仓库提交说明，未利用或安全复测。公告为Unreviewed，描述指向至1.1.1，结构化修复版本栏为Unknown，不自行指定已修复发布版。",
+          "url": "https://github.com/advisories/GHSA-97wp-2jrj-x99g",
+          "publisher": "GitHub Advisory Database / uvwt AgentDock",
+          "publishedAt": "2026-11-28",
+          "retrievedAt": "2026-11-29T23:04:25Z",
+          "category": "opensource",
+          "tags": [
+            "代理安全",
+            "近期精选补充"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "2026-11-30-morning-plastic",
+          "title": "微塑料结合肽研究整合预测、序列优化与对接，候选仍待实验",
+          "summary": "新论文针对PET、PE、PP、PS、PVC和尼龙六类塑料，整合深度学习、序列相似性约束评测、优化算法及分子对接。作者用超过200万条肽—塑料相互作用样本开发评估模型，再生成180条候选供后续实验筛选。",
+          "whyItMatters": "解读：测试集预测好不保证适合作为搜索目标；将预测表现与优化替代模型选择分开，有助于检查生成器是否只迎合评分器。",
+          "context": "近期精选补充。出版商列示发表日期2026-11-28。已在云端读取出版商Article in Press PDF首页摘要并核对出版元数据，未通读或复现。结合强度与跨塑料偏好是模型预测，分子对接是计算佐证，不是合成、结合实验或环境治理效果。",
+          "url": "https://www.nature.com/articles/s41598-026-81809-y",
+          "publisher": "Scientific Reports / Bihter Das 等",
+          "publishedAt": "2026-11-28",
+          "retrievedAt": "2026-11-29T23:04:25Z",
+          "category": "research",
+          "tags": [
+            "AI for Science",
+            "肽设计",
+            "近期精选补充"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "2026-11-30-morning-illustrations",
+          "title": "Simon Willison 展示代码生成插图，重点在可编辑而非单次出图",
+          "summary": "Simon Willison公开语言模型生成SVG海报的过程，包括检索资料、检查截图和修正文案布局。他认为SVG、HTML/CSS或绘图脚本保留可直接修改的文字与元素，对解释图、界面和游戏素材有实际价值。",
+          "whyItMatters": "解读：需要反复改数字和布局的图形，可将代码和渲染截图一起验收；是否适合取决于任务，不是所有图像生成的统一替代。",
+          "context": "近期精选补充。原文发布于2026-11-28 17:45 UTC。已读作者博客正文、示例和限制，未运行原会话或核验海报生物数据。属于作者实践与观点，不是系统性评测；原文也承认专用模型适合写实图像，AI Studio不能渲染SVG时需人工提供视觉反馈。",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "publisher": "Simon Willison",
+          "publishedAt": "2026-11-28T17:45:40Z",
+          "retrievedAt": "2026-11-29T23:04:25Z",
+          "category": "community",
+          "tags": [
+            "可编辑设计",
+            "近期精选补充"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "2026-11-30-morning-ia-proa",
+          "title": "医院规则式抗菌药管理研究：流程可运行，不等于已证明临床收益",
+          "summary": "IA-PROA新论文回顾厄瓜多尔一家医院13个月的实施：确定性规则系统辅助受限抗菌药授权与72小时复核，处理389次授权事件，其中251次完成闭环。作者观察到碳青霉烯用量下降趋势，但分段回归未检出实施时点显著水平或斜率改变。",
+          "whyItMatters": "解读：医疗AI也包括知识规则系统；记录流程闭环与证明临床收益是不同问题，观察性结果需保留因果限制。",
+          "context": "近期精选补充。期刊发表日期2026-11-28；数据主要来自2025年至2026年3月，不称系统刚上线。仅读出版商页面摘要和研究日期说明，未通读或复核医院记录。无机器学习或生成组件；单中心、无对照、短基线研究不能把变化归因于系统，未检出差异也不证明等效或无害。",
+          "url": "https://www.nature.com/articles/s41598-026-79553-4",
+          "publisher": "Scientific Reports / Héctor Fabián Ortega-Castillo 等",
+          "publishedAt": "2026-11-28",
+          "retrievedAt": "2026-11-29T23:04:25Z",
+          "category": "research",
+          "tags": [
+            "医疗 AI",
+            "实施研究",
+            "近期精选补充"
+          ],
+          "importance": 2
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-11-29T23:04:35.103Z"
+}
