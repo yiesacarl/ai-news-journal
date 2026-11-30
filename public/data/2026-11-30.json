@@ -3,11 +3,11 @@
   "date": "2026-11-30",
   "editions": {
     "morning": {
-      "publishedAt": "2026-11-29T23:04:25Z",
-      "searchCount": 33,
+      "publishedAt": "2026-11-30T11:05:58Z",
+      "searchCount": 52,
       "collectionWindow": {
-        "start": "2026-11-26T23:00:03Z",
-        "end": "2026-11-29T23:04:25Z",
+        "start": "2026-11-27T11:05:58Z",
+        "end": "2026-11-30T11:05:58Z",
         "timezone": "Asia/Shanghai"
       },
       "stories": [
@@ -131,9 +131,259 @@
             "近期精选补充"
           ],
           "importance": 2
+        },
+        {
+          "id": "openhands-loopback-security-release-20261129",
+          "title": "OpenHands 发布版纳入本地服务防护，校验 Host 与 WebSocket 来源",
+          "summary": "OpenHands 1.47.0 纳入本地 Agent Canvas 服务的安全修复，针对 DNS 重绑定、异常 Host 与跨源 WebSocket 请求增加校验，在路由、代理或注入会话密钥前拒绝不符条件的请求。",
+          "whyItMatters": "解读：仅绑定回环地址并不自动阻止恶意网页触达本地服务；该修复影响拥有工具执行权限的开发智能体入口。",
+          "context": "早报缺额补录；近期精选补充。版本发布于 2026-11-29 21:48:06 UTC（北京时间11月30日05:48:06）。已读取官方发布说明与 PR #20061 正文；该补丁11月26日合并，本条记录纳入正式发布版。未运行代码或复测漏洞；非回环绑定仍有不同策略，需按部署核对。",
+          "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.47.0",
+          "publisher": "OpenHands",
+          "publishedAt": "2026-11-29T21:48:06Z",
+          "retrievedAt": "2026-11-30T11:05:58Z",
+          "category": "opensource",
+          "tags": [
+            "早报补录",
+            "开发工具",
+            "安全修复"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "brain-segmentation-reliability-20261129",
+          "title": "脑影像分割比较发现：重复性高，仍需检查扫描仪和归一化影响",
+          "summary": "研究比较 AssemblyNet、FastSurfer 与 FreeSurfer，分别检查重复测量、跨站点及疾病群体影响。摘要报告深度学习方法具有较高重复性，但颅内容积归一化和扫描设备仍会改变部分指标；不同组织和任务的最佳方法并不一致。",
+          "whyItMatters": "解读：医学 AI 的验证需要同时看重复性、跨设备稳定性和疾病效应，单一分割或分类分数难以覆盖这些问题。",
+          "context": "早报缺额补录；近期精选补充。原文发布日期：2026-11-29。已读取 Scientific Reports 接收稿摘要与出版信息，未读 PDF 全文。比较涉及 traveling subjects、MIRIAD、ADNI 等不同分析，不能将各队列结果混成同一个总体临床效果。",
+          "url": "https://www.nature.com/articles/s41598-026-81024-9",
+          "publisher": "Scientific Reports",
+          "publishedAt": "2026-11-29",
+          "retrievedAt": "2026-11-30T11:05:58Z",
+          "category": "research",
+          "tags": [
+            "早报补录",
+            "医学影像",
+            "可靠性评测"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "plasticvision-bd-dataset-20261128",
+          "title": "PlasticVision-BD 公布户外垃圾标注数据，纳入多设备与自然光照变化",
+          "summary": "数据论文介绍在孟加拉国达卡采集的 6,356 张户外图像及 7,918 个对象标注，覆盖塑料瓶、杯、包装、吸管和聚乙烯袋五类垃圾。图像来自四种手机，研究以 70:20:10 划分训练、验证和测试集，并报告检测模型基线。",
+          "whyItMatters": "解读：环境治理视觉工具需要真实背景下的标注资料；这组数据为检验小目标、复杂背景与设备变化提供了具体研究对象。",
+          "context": "早报缺额补录；近期精选补充。原文发布日期：2026-11-28。已读取 Scientific Data 接收稿摘要与出版信息；未读全文、下载数据或复现基线，因此不声称验证了独立部署效果或数据下载可用性。文中基线是在所述划分与50轮训练条件下取得。",
+          "url": "https://www.nature.com/articles/s41597-026-08685-z",
+          "publisher": "Scientific Data",
+          "publishedAt": "2026-11-28",
+          "retrievedAt": "2026-11-30T11:05:58Z",
+          "category": "research",
+          "tags": [
+            "早报补录",
+            "研究数据",
+            "环境治理",
+            "计算机视觉"
+          ],
+          "importance": 3
+        }
+      ]
+    },
+    "evening": {
+      "publishedAt": "2026-11-30T11:05:58Z",
+      "searchCount": 52,
+      "collectionWindow": {
+        "start": "2026-11-27T11:05:58Z",
+        "end": "2026-11-30T11:05:58Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "tencent-chatterfly-public-launch-20261130",
+          "title": "腾讯正式发布 Chatterfly，将语音整理与任务指令放入同一入口",
+          "summary": "腾讯今天发布 Chatterfly，产品页介绍语音输入、按语境整理表达及执行指令等能力。官网提供桌面和移动端入口，但 iOS 仍提示 App Store 审核中、可先用 TestFlight，鸿蒙版尚待发布。",
+          "whyItMatters": "解读：中文口述办公有了更多跨应用入口；实际价值需看术语识别、编辑可控性和开放范围。",
+          "context": "原文发布日期：2026-11-30（发布日由 IT之家当日正文交叉确认，官网未列发布时间）。已读取官方产品页前端展示文案、下载状态及 IT之家报道正文；未安装或实测。此前已有内测，本条记录今天的正式发布。",
+          "url": "https://chatterfly.tencent.com/",
+          "publisher": "腾讯",
+          "publishedAt": "2026-11-30",
+          "retrievedAt": "2026-11-30T11:05:58Z",
+          "category": "product",
+          "tags": [
+            "中文资讯",
+            "语音交互",
+            "生产力"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "tensorworld-tensororbit-report-20261130",
+          "title": "物原科技公布 TensorOrbit，用学习式模拟器迭代机器人控制程序",
+          "summary": "TensorWorld 物原科技发布技术报告，介绍从图像或视频观测生成动作条件下的后续场景，再让编码智能体依据反馈修改控制程序。团队展示了在模型中迭代后部署到真机的 30 项操作任务。",
+          "whyItMatters": "解读：把部分试错转入学习式环境，有望减轻真机采集和复位负担；关键仍是模拟误差能否在新任务中受控。",
+          "context": "原文发布日期：2026-11-30。已读取官方报告引言、动作条件模拟、盲测设计和闭环策略学习章节，并读量子位采访报道；未播放全部视频、未复现实验。30 项任务为团队展示，不能等同普遍成功率；不同对比模型接收动作轨迹或文本提示，输入条件并不完全相同。",
+          "url": "https://www.tensorworld.com/blog/orbit/v1.0/",
+          "publisher": "TensorWorld 物原科技",
+          "publishedAt": "2026-11-30",
+          "retrievedAt": "2026-11-30T11:05:58Z",
+          "category": "research",
+          "tags": [
+            "中文资讯",
+            "物理AI",
+            "机器人",
+            "世界模型"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "aws-quick-docs-sheets-slides-20261130",
+          "title": "AWS 宣布 Quick 文档、表格与演示工具，分阶段开放预览",
+          "summary": "AWS 宣布 Quick Docs、Quick Sheets 和 Quick Slides，让用户与智能体在文件中协作、追踪修改并连接业务数据。Docs 计划 12 月开放客户预览，Sheets 与 Slides 计划 2027 年 1 月预览；当天开放的是行业目录预览等能力。",
+          "whyItMatters": "解读：竞争正在延伸到文档内部的共同编辑与数据更新，评估时需要区分已可用功能和未来预览安排。",
+          "context": "原文发布日期：2026-11-30，官网仅列日期。已读取 AWS 官方公告正文的办公工具、行业目录、HP 合作与 Kiro 集成章节；未体验产品。路线图为公司计划，不写成全量上线。",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          "publisher": "Amazon / AWS",
+          "publishedAt": "2026-11-30",
+          "retrievedAt": "2026-11-30T11:05:58Z",
+          "category": "product",
+          "tags": [
+            "办公工具",
+            "智能体",
+            "企业应用"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "belfort-bel0-encrypted-preview-20261130",
+          "title": "Bel-0 展示加密状态下运行 Llama，公开预览共享密钥限制突出",
+          "summary": "Belfort 的 Bel-0 研究预览以全同态加密运行 Llama 3.1 8B。技术说明称生成速度约 1.7 token/秒，但公开演示使用共享密钥，仅适合测试数据；总上下文最多 513 token，输入上限 128 token，且不保留多轮历史。",
+          "whyItMatters": "解读：它提供了检验加密推理工程进展的入口；共享密钥、延迟和上下文限制决定其目前尚不能直接承担敏感数据生产任务。",
+          "context": "发布报道日期：2026-11-30；官方技术页未列日内时刻。已读取官方引言、工作原理、FAQ、结果及限制章节，未测试服务或审计实现。性能与安全参数均为团队陈述；不采纳“世界首个”等未独立核验的比较性表述。",
+          "url": "https://bel.belfortlabs.com/about/limitations",
+          "publisher": "Belfort",
+          "publishedAt": "2026-11-30",
+          "retrievedAt": "2026-11-30T11:05:58Z",
+          "category": "research",
+          "tags": [
+            "隐私计算",
+            "全同态加密",
+            "推理"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "mit-human-ai-correlation-trust-20261130",
+          "title": "MIT 研究用信息重叠与信任偏差解释人机协作何时失效",
+          "summary": "MIT 介绍一套人机协作建模框架：若人把 AI 重复的证据当成新信息，可能重复计权；信任过高或过低也会影响结果。在物理、数学及道德选择题案例中，研究者报告校准信任后团队表现提高 2.6 个百分点。",
+          "whyItMatters": "解读：单看模型准确率不足以判断协作效果；界面需要帮助用户识别证据是否独立，而不仅显示一个推荐答案。",
+          "context": "原文发布日期：2026-11-30。已读取 MIT 官方新闻正文及研究设计介绍；未读取所链接论文全文。2.6 个百分点来自该文所述问答案例，不能外推为临床诊断收益；论文将于 NeurIPS 展示，本文日期是新闻发布日期。",
+          "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+          "publisher": "MIT News",
+          "publishedAt": "2026-11-30",
+          "retrievedAt": "2026-11-30T11:05:58Z",
+          "category": "research",
+          "tags": [
+            "人机协作",
+            "评测",
+            "信任校准"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "unimol-amyloid-peptide-assembly-20261130",
+          "title": "短肽组装研究结合分子模拟与机器学习，并用湿实验检查候选",
+          "summary": "研究者用 8,000 种三肽的模拟构建物理信息数据，提出识别类淀粉样结构的 ALT 指标，并微调 Uni-Mol 筛查更长短肽。对 60 个候选的实验验证得到约 83% 准确率、约 85% 精确率，并找到 33 种成纤维短肽。",
+          "whyItMatters": "解读：模型筛选与实验反馈相连，比只报告计算分数更接近可检验的材料发现流程。",
+          "context": "原文发布日期：2026-11-30。已读取 Nature Communications 接收稿网页摘要、作者与出版信息；未读 PDF、补充材料或源数据。上述数字仅对应 60 个实验候选，不能理解为全序列空间准确率；研究面向材料组装，不代表疾病治疗进展。",
+          "url": "https://www.nature.com/articles/s41467-026-79591-6",
+          "publisher": "Nature Communications",
+          "publishedAt": "2026-11-30",
+          "retrievedAt": "2026-11-30T11:05:58Z",
+          "category": "research",
+          "tags": [
+            "科学发现",
+            "短肽材料",
+            "机器学习",
+            "湿实验"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "bed-sensor-softlabel-pretraining-20261130",
+          "title": "床垫传感研究以弱标签预训练，减少心率呼吸监测的标注需求",
+          "summary": "研究以启发式算法为约 4,500 万分钟、超过 5 万个夜晚的数据生成软标签，再用少量同步多导睡眠监测数据微调。论文摘要报告：保留约 89% 的一分钟窗口时，呼吸率和心率平均绝对误差分别为 0.6 次/分、1.1 次/分。",
+          "whyItMatters": "解读：大量无标签传感数据与少量高质量参照结合，为标注昂贵的设备算法提供了可检验思路。",
+          "context": "原文发布日期：2026-11-30。已读取 Scientific Reports 接收稿摘要、伦理与利益冲突声明；未读全文 PDF。指标限定于所保留的一分钟窗口和该研究数据，不能推为所有居家人群性能；部分作者任职或持股于传感器公司 Nightingale Labs。",
+          "url": "https://www.nature.com/articles/s41598-026-82624-1",
+          "publisher": "Scientific Reports",
+          "publishedAt": "2026-11-30",
+          "retrievedAt": "2026-11-30T11:05:58Z",
+          "category": "research",
+          "tags": [
+            "传感器",
+            "弱监督",
+            "健康研究"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "rgbs2k-underwater-segmentation-20261130",
+          "title": "RGBS2K 提供配对光学与声呐图像，支持水下多模态分割研究",
+          "summary": "RGBS2K 数据论文介绍 1,971 对 RGB 与声呐图像，覆盖 10 类对象并提供像素级标注；数据采自受控大型水池。研究比较了 8 种多模态分割方法，文中给出 Zenodo 数据及预处理文件入口。",
+          "whyItMatters": "解读：配对数据可帮助比较光学细节与声呐结构信息如何互补，也使水下感知方法更容易在同一条件下比较。",
+          "context": "原文发布日期：2026-11-30。已读取 Scientific Data 摘要、背景、技术验证及数据/代码可用性段落；未下载数据或运行基线。水池采样与随机划分不证明开放海域泛化，数据入口为 https://doi.org/10.5281/zenodo.19114162 。",
+          "url": "https://www.nature.com/articles/s41597-026-08847-z",
+          "publisher": "Scientific Data",
+          "publishedAt": "2026-11-30",
+          "retrievedAt": "2026-11-30T11:05:58Z",
+          "category": "research",
+          "tags": [
+            "开放数据",
+            "水下机器人",
+            "多模态",
+            "可复现研究"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "one-health-ai-surveillance-perspective-20261130",
+          "title": "One Health 综述提出用传感器、AI 与预测模型联通生态健康监测",
+          "summary": "Nature Medicine 观点文章提出，把环境、动物与人类监测中的传感数据和 AI 预测结合，识别促成传播的生态变化。作者同时讨论数据互操作、规模化、伦理、隐私与环境可持续性等实施难点。",
+          "whyItMatters": "解读：它把 AI 的用途放在跨系统证据整合上，提供值得研究的公共卫生框架，而非宣称已经建成疾病预警产品。",
+          "context": "原文发布日期：2026-11-30。已读取观点文章摘要、正文开篇及图题；未读取全部正文或参考文献。这是框架与实施讨论，不是预测准确率验证或已证实的防疫成效。",
+          "url": "https://www.nature.com/articles/s41591-026-04773-0",
+          "publisher": "Nature Medicine",
+          "publishedAt": "2026-11-30",
+          "retrievedAt": "2026-11-30T11:05:58Z",
+          "category": "research",
+          "tags": [
+            "研究精选",
+            "生态监测",
+            "公共卫生",
+            "AI应用"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "trae-assistant2-cloud-mobile-20261130",
+          "title": "TRAE 宝 2.0 开始灰度，手机可交办、云端电脑可接续任务",
+          "summary": "TRAE 宝今天公布 2.0 灰度升级。官方文档描述全局与项目助理、移动端入口及云端电脑：任务可在具备所需环境的云端电脑执行；若依赖用户本地设备，该设备仍须在线并单独授权。",
+          "whyItMatters": "解读：开发助理的运行位置与交办入口分离后，更适合长任务；能否离开电脑继续执行取决于文件和运行环境是否已在云端。",
+          "context": "发布日：2026-11-30，已读取 IT之家 16:48:56 报道正文，并读取官方个人助理文档的角色、客户端、设备和授权段落。官方文档未列更新时间，不以抓取时间冒充功能首发日；灰度开放不等于所有账号可用。未安装或调用产品。",
+          "url": "https://docs.trae.cn/ide_personal-assistant?lang=zh",
+          "publisher": "TRAE",
+          "publishedAt": "2026-11-30",
+          "retrievedAt": "2026-11-30T11:05:58Z",
+          "category": "product",
+          "tags": [
+            "中文资讯",
+            "AI编程",
+            "云端智能体"
+          ],
+          "importance": 4
         }
       ]
     }
   },
-  "updatedAt": "2026-11-29T23:04:35.103Z"
+  "updatedAt": "2026-11-30T11:07:51.664Z"
 }
