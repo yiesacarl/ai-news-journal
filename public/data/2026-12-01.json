@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-11-30T23:07:50Z",
+      "searchCount": 37,
+      "collectionWindow": {
+        "start": "2026-11-29T23:01:36Z",
+        "end": "2026-11-30T23:07:50Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "anthropic-pretraining-delay-20261130",
+          "title": "Anthropic 将下一模型预训练推迟至少六周，称先补强安全与对齐",
+          "summary": "据美联社对 Dario Amodei 新文章的报道，Anthropic 将下一模型预训练启动时间从11月推至2027年1月；若届时安全进展仍不满意，还可能延长。Amodei 称此举并非由特定安全事故触发。报道没有给出新模型名称或面向用户的上线日期。",
+          "whyItMatters": "解读：这使前沿研发进度与安全准备之间的取舍成为可观察的经营决策；预训练延期不能直接换算成产品推迟多久。",
+          "context": "原文发布于2026-11-30T22:00:07Z，美联社网页元数据同时标记该时刻为更新时间。读取范围：AP报道全文，并以AFP当日稿全文交叉核对延期区间、原因及可能延长的表述。CEO文章页面返回403，未声称阅读该文章全文；公司安全成效仍属其自述。",
+          "url": "https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81",
+          "publisher": "Associated Press",
+          "publishedAt": "2026-11-30T22:00:07Z",
+          "retrievedAt": "2026-11-30T23:07:50Z",
+          "category": "business",
+          "tags": [
+            "Anthropic",
+            "研发进度",
+            "AI安全"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "mistral-clipstral-openweights-20261130",
+          "title": "Mistral 开放 Clipstral，把图像、视频和多语言文本映射到同一检索空间",
+          "summary": "Mistral 发布约12.4亿参数的多模态嵌入模型 Clipstral，输出1024维向量，支持按原始宽高比处理视觉输入。官方同时提供 Apache 2.0 权重与推理代码，面向跨模态搜索、零样本分类和数据去重。",
+          "whyItMatters": "解读：统一编码器让团队有机会用同一套向量索引管理多种媒体，并在数据所在环境部署；实际效果仍需用自己的资料库检验。",
+          "context": "原文发布日期：2026-11-30，仅标日期、未给小时。读取范围：官方公告全文，包括37项基准、14个对比编码器、模型结构及部署说明。性能属于厂商统一协议下的自评；延迟测试条件为单张H200、bfloat16、torch.compile、448像素，不能外推到普通硬件。未下载权重或执行推理。",
+          "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+          "publisher": "Mistral",
+          "publishedAt": "2026-11-30",
+          "retrievedAt": "2026-11-30T23:07:50Z",
+          "category": "opensource",
+          "tags": [
+            "多模态检索",
+            "开放权重",
+            "Clipstral"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "seed-audio15-production-20261130",
+          "title": "Seed Audio 1.5 支持视频参考、分轨输出与最长六分钟音频",
+          "summary": "字节跳动 Seed 发布 Audio 1.5，可组合文字、音频和视频参考生成声音，单次时长上限由两分钟增至六分钟。新能力包括按角色或声音类型分轨，以及对白、音乐、音效和环境声的时间戳控制；官方称已在 Dreamina 等平台提供。",
+          "whyItMatters": "解读：分轨和时间控制比单一混音输出更贴近剪辑工作流，可能减少重新生成整段音轨的成本。",
+          "context": "原文发布日期：2026-11-30，仅标日期、未给小时。读取范围：Seed官方公告文字全文，含主观评测说明及局限；未播放或测试示例。厂商承认长音频可能漏指令、分轨仍有串音，低资源语言韵律和复杂时间控制仍待改进。未来配音智能体是规划，未当作已发布功能；地区可用性未独立测试。",
+          "url": "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
+          "publisher": "ByteDance Seed",
+          "publishedAt": "2026-11-30",
+          "retrievedAt": "2026-11-30T23:07:50Z",
+          "category": "product",
+          "tags": [
+            "音频生成",
+            "视频配音",
+            "创作工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "uk-human-control-ai-guardrails-20261130",
+          "title": "英国提出 AI 人类控制四项护栏，并设首相主持的 AI 内阁委员会",
+          "summary": "英国政府公告提出四个方向：人类能发现错误并干预、开发者披露风险与事件、独立专家评估，以及推动有益用途并防止滥用。政府还宣布设立专门的 AI 内阁委员会，并拟在其G20议程中推动国际安全共识。",
+          "whyItMatters": "解读：重点从单个模型的表现扩展到持续监督和独立评估；企业可关注后续标准的具体义务与适用范围。",
+          "context": "原文发布日期：2026-11-30，仅标日期、未给小时。读取范围：英国首相办公室新闻稿全文。上述四项是政府倡议，国际标准细节尚待发布，不能写成已生效的新法规；本文未采用仍在调查的网络攻击归因，也未把未来法案和行动计划当作已实施措施。",
+          "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+          "publisher": "英国首相办公室 / GOV.UK",
+          "publishedAt": "2026-11-30",
+          "retrievedAt": "2026-11-30T23:07:50Z",
+          "category": "policy",
+          "tags": [
+            "国际治理",
+            "人类监督",
+            "AI安全"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "hrd-fuse-multiview-genomics-20261130",
+          "title": "HRD-Fuse 融合四类基因组变异，研究泛癌种 DNA 修复缺陷与铂类反应预测",
+          "summary": "Nature Genetics 研究将单碱基替换、小片段插入缺失、结构变异和拷贝数改变进行注意力融合。模型在3164份泛癌种全基因组数据上训练；作者进一步针对铂类治疗反应微调，并在独立数据集中评估。",
+          "whyItMatters": "解读：研究价值在于学习不同变异类型之间的关联，而不只依赖预先选定的少数突变特征；源代码和权重的存档也为复核提供了入口。",
+          "context": "原文期刊发布日期：2026-11-30；接受日期为2026-10-22，所读PDF的Published online仍为占位符，以期刊落地页发布日期为准。读取范围：原论文PDF的摘要、结果、讨论、方法与代码/数据说明；未运行代码。作者明确要求进一步进行有受控临床基线的前瞻验证，不能据此宣称已证明改善患者结局。部分基因组数据需要受控访问。",
+          "url": "https://www.nature.com/articles/s41588-026-02861-y",
+          "publisher": "Nature Genetics",
+          "publishedAt": "2026-11-30",
+          "retrievedAt": "2026-11-30T23:07:50Z",
+          "category": "research",
+          "tags": [
+            "AI for Science",
+            "癌症基因组",
+            "多视图学习"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "mvcbench-virtual-cell-representations-20261130",
+          "title": "MVCBench 比较24种表征：虚拟细胞任务中，大模型表征并非处处占优",
+          "summary": "MVCBench 在近110万份转录组与形态学记录上比较24种药物和基因表征方法。作者报告，学习式药物表征更有利于形态预测，但传统分子指纹在基因表达变化预测中仍有竞争力；遇到未见化合物、细胞系、实验板和数据集时，表现明显下降。",
+          "whyItMatters": "解读：这为虚拟细胞模型选型提供任务相关的对照，提醒研究者将跨实验条件泛化与同分布成绩分开评估。",
+          "context": "原文发布日期：2026-11-30，期刊标为已接受论文的提前公开版本。读取范围：期刊摘要、作者信息与发表元数据；下载到的公开版本仅呈现摘要及附属信息，未读取完整实验正文、补充表或复现代码。上述比较均为作者摘要所述结论，近110万是记录数，不能写成独立细胞数。",
+          "url": "https://www.nature.com/articles/s41467-026-80303-3",
+          "publisher": "Nature Communications",
+          "publishedAt": "2026-11-30",
+          "retrievedAt": "2026-11-30T23:07:50Z",
+          "category": "research",
+          "tags": [
+            "虚拟细胞",
+            "生物医药",
+            "评测"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "permafrost-mercury-ml-fluxes-20261130",
+          "title": "随机森林结合实地样本，估算加拿大育空海岸冻土侵蚀释放的汞",
+          "summary": "研究用沉积物与土地覆盖特征补足汞浓度观测空缺，再结合海岸侵蚀率估算通量。在加拿大育空研究区，模型给出每年约120千克汞释放量，95%预测区间为80至160千克；浓度模型解释的观测变异约为44%至46%。",
+          "whyItMatters": "解读：这是用机器学习连接稀疏采样、地理空间数据和环境通量计算的实例；公开R代码与数据存档有助于检验不确定性如何传递。",
+          "context": "原文发布日期：2026-11-30。读取范围：原论文PDF的摘要、结果、讨论、方法及数据/代码可用性声明。估算基于189个陆地样本匹配到已测层，并预测其余层；仅针对所研究海岸及其侵蚀条件，不代表整个北极的汞释放，也不是当年实测总量。作者指出空间和垂向预测变量分辨率不均等局限。未运行其R代码。",
+          "url": "https://www.nature.com/articles/s43247-026-04212-5",
+          "publisher": "Communications Earth & Environment",
+          "publishedAt": "2026-11-30",
+          "retrievedAt": "2026-11-30T23:07:50Z",
+          "category": "research",
+          "tags": [
+            "环境科学",
+            "随机森林",
+            "可复现研究"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "patchwork-agi-safety-perspective-20261130",
+          "title": "DeepMind 研究者提出多智能体安全框架，关注交互网络而非只看单体模型",
+          "summary": "Nature Communications 观点文章讨论“拼接式AGI”假设：多个能力有限的智能体可能通过协作形成更广泛的集体能力。作者据此提出检测、遏制、责任与控制三类防线，包括监测交互网络、分级熔断和追溯责任。",
+          "whyItMatters": "解读：对正在部署多智能体系统的团队，值得借鉴的是系统级监测和干预思路，而不是把每个组件单独通过测试视为整体安全。",
+          "context": "原文发布日期：2026-11-30。读取范围：论文PDF的假设、反对意见、风险及安全框架正文。文章类型为Perspective；它提出可能情景和治理建议，未证明AGI已经涌现。作者说明持久身份与可验证交互记录等基础设施前提尚未在实践中满足，指标阈值仍是开放问题。",
+          "url": "https://www.nature.com/articles/s41467-026-79141-0",
+          "publisher": "Nature Communications",
+          "publishedAt": "2026-11-30",
+          "retrievedAt": "2026-11-30T23:07:50Z",
+          "category": "research",
+          "tags": [
+            "多智能体",
+            "系统安全",
+            "研究观点"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "weather-ml-timing-leakage-audit-20261130",
+          "title": "温度预测审计展示：把当日变量放进输入，会悄悄改变模型所解的任务",
+          "summary": "研究用拉合尔和卡拉奇2010—2025年的ERA5再分析数据，逐项审计目标同源变量、包含当日的滚动窗口及预测变量时点。在拉合尔，同一流程用当日信息时R²为0.980，限制为目标日前可用信息后为0.954；后者相对持续性基线的技能提升为11.8%。",
+          "whyItMatters": "解读：论文提供了实用的时点审计范例：先明确预测时刻能知道什么，再比较模型精度，比只追求更高拟合分数更有意义。",
+          "context": "原文发布日期：2026-11-30。读取范围：原论文PDF的摘要、审计设计、结果表、讨论及代码/数据声明。目标是ERA5再分析温度，并非气象站独立观测；R²不等于准确率，两地结果也不宜直接外推全球。作者声明代码、逐日数据及测试预测存档于Zenodo，未独立运行复现。",
+          "url": "https://www.nature.com/articles/s41598-026-78458-6",
+          "publisher": "Scientific Reports",
+          "publishedAt": "2026-11-30",
+          "retrievedAt": "2026-11-30T23:07:50Z",
+          "category": "research",
+          "tags": [
+            "数据泄漏",
+            "评测方法",
+            "气象AI"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "genai-incidents214-verification-status-20261130",
+          "title": "GenAI Incidents 2.14 加入未核实状态，并修正会污染安全分析的标签",
+          "summary": "开源事件数据集 GenAI Incidents 发布2.14.0：相比上个版本增加374行历史记录，加入unverified状态，并修改默认加载行为以排除撤回及未核实行。维护者还修正了子串匹配导致的163行AIID标签误配，更新分类体系与许可说明。",
+          "whyItMatters": "解读：对用事件库做安全研究的团队，这次更新影响统计口径和过滤结果；它也展示了保留可追溯记录、同时区分核实状态的必要性。",
+          "context": "原文发布时间：GitHub Release元数据为2026-11-30T03:16:24Z。读取范围：发布说明全文及其数据口径、行为变化、已知限制；未逐条审计事件或执行测试。新增374行不等于当天新发生374起事件；默认加载仍保留disputed行。维护者承认部分语料分类和去重召回仍有局限，不能把数据集标签当成独立核实结论。",
+          "url": "https://github.com/emmanuelgjr/genai_incidents/releases/tag/v2.14.0",
+          "publisher": "emmanuelgjr / GitHub",
+          "publishedAt": "2026-11-30T03:16:24Z",
+          "retrievedAt": "2026-11-30T23:07:50Z",
+          "category": "opensource",
+          "tags": [
+            "安全数据集",
+            "开源工具",
+            "数据质量"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-11-30T23:07:50.643Z"
+}
