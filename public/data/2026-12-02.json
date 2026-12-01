@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-02",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-01T23:11:32Z",
+      "searchCount": 36,
+      "collectionWindow": {
+        "start": "2026-11-28T23:05:02Z",
+        "end": "2026-12-01T23:11:32Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "amazon-ergo-openweights-launch-20261201",
+          "title": "Amazon 发布开放权重模型 Ergo，面向软件工程与长流程智能体",
+          "summary": "Amazon 发布 Ergo 推理模型，可通过 Bedrock 使用，也可下载权重自行部署、修改与微调。官方提供软件工程和专业工作评测，并宣布结合 Trainium3SR 的 Turbo 模式进入有限预览；普通服务与预览模式的可用性不同。",
+          "whyItMatters": "解读：Amazon 在托管服务之外提供可自部署权重，为企业保留模型定制和运行环境选择；需要按实际工作流比较质量、延迟和总成本。",
+          "context": "原文发布日期：2026-12-01，仅列日期。已读取官方公告正文、评测口径、部署、隐私与许可段落；未运行模型或独立复测。模型使用 Amazon Ergo Open-Weights License，并非自动等同于通用开源许可。多项基准为厂商自测，部分引用独立榜单；本文不据此宣称全面领先。Turbo为有限预览，定价尚待公布。",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "publisher": "Amazon Frontier Model Research",
+          "publishedAt": "2026-12-01",
+          "retrievedAt": "2026-12-01T23:11:32Z",
+          "category": "product",
+          "tags": [
+            "开放权重",
+            "智能体",
+            "软件工程"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "stepfun-step5-release-20261201",
+          "title": "阶跃发布 Step 5，强调编程与知识工作的任务效率",
+          "summary": "阶跃星辰正式发布 Step 5，并提供开放平台 API。官方报告，在同用 mini-swe-agent 框架的 DeepSWE 比较中，成绩由 Preview 的62.0%升至74.8%，平均输出Token减少45%；新模型还针对文档、表格、演示和科研工作流进行优化。",
+          "whyItMatters": "解读：模型选型正在从单一得分扩展到完成任务所需的输出量和工程质量；同一任务、相同框架下的对照比跨版本排行榜更有参考价值。",
+          "context": "本次发布事件日期：2026-12-01；官方专题页未标具体发布时间。已读取官方页面交付脚本中的发布正文、评测条件与可用性，并读取机器之心12月1日14:24报道全文核对发布日。技术数字取自官方正文；未调用API。官方提示 Preview 此前67.7%的DeepSWE成绩使用另一框架，不能与本次62.0%的同框架基线混用。内部科研评测尚非普适能力证明。",
+          "url": "https://www.stepfun.com/step-5",
+          "publisher": "阶跃星辰 / StepFun",
+          "publishedAt": "2026-12-01",
+          "retrievedAt": "2026-12-01T23:11:32Z",
+          "category": "product",
+          "tags": [
+            "中文资讯",
+            "任务效率",
+            "编程模型"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "aws-greenlight-preview-20261201",
+          "title": "AWS Greenlight 进入预览，将智能体规则放到推理框架之外执行",
+          "summary": "AWS 发布 Greenlight 预览服务：从业务流程等资料拟定规则，以自动推理检查其数学表达，再把规则部署到智能体框架外部的执行引擎。官方说明，Strands Box 会检查智能体动作并阻止违规动作，后续规则改进供团队比较与批准。",
+          "whyItMatters": "解读：把约束放在模型无法直接修改的执行层，是比只写提示词更具体的控制路径；规则覆盖、动作接入和运行环境仍需逐项验证。",
+          "context": "原文发布日期：2026-12-01。已读取AWS官方公告全文，包含预览状态、规则生成、外部执行、人工批准与未来计划；未使用服务。数学保证针对已形式化并受执行引擎约束的规则，不能推出所有业务意图都被正确表达、所有未接入行为都安全。多智能体支持及更深Context集成是后续计划。此服务与昨晚收录的并发缺陷查找项目C2用途不同。",
+          "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+          "publisher": "Amazon / AWS",
+          "publishedAt": "2026-12-01",
+          "retrievedAt": "2026-12-01T23:11:32Z",
+          "category": "product",
+          "tags": [
+            "自动推理",
+            "智能体控制",
+            "预览服务"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "baidu-unlimited-svg-open-20261201",
+          "title": "百度开放 Unlimited-SVG，把图像重绘为可编辑矢量图",
+          "summary": "百度 ERNIE 团队公开 Unlimited-SVG 模型与推理脚本，将输入图片转换为结构化SVG。官方说明采用稀疏MoE，每个Token约激活5亿参数；输入端将2048×2048图像编码为1024个视觉Token，并提供 Transformers 与 vLLM 运行示例。",
+          "whyItMatters": "解读：可编辑的矢量结果有利于图表、设计稿和示意图后续修改；实际价值应以几何、文字和对象结构能否正确保留来判断。",
+          "context": "原文仓库Release记录日期：2026-12-01。已读取百度原仓库README的发布记录、架构概述及两种推理说明；未下载模型或测试转换。约5亿是激活参数量，不是完整模型大小；示例要求兼容的NVIDIA BF16 GPU。官方速度描述未在本任务独立复核，不能保证任意复杂图像均能准确重建。",
+          "url": "https://github.com/baidu/Unlimited-SVG",
+          "publisher": "百度 ERNIE 多模态团队 / GitHub",
+          "publishedAt": "2026-12-01",
+          "retrievedAt": "2026-12-01T23:11:32Z",
+          "category": "opensource",
+          "tags": [
+            "中文资讯",
+            "矢量图",
+            "可复现工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "luna-generative-tissue-reconstruction-20261201",
+          "title": "LUNA 用生成模型重建细胞空间位置，公开组织重建代码",
+          "summary": "Nature Methods 发表 LUNA：利用空间转录组学习组织先验，再根据解离细胞的基因表达推断位置。研究在含逾120万细胞的小鼠脑图谱等数据上验证，也探索补回部分核的位置信息；作者公开Python代码与MIT许可存档。",
+          "whyItMatters": "解读：这为连接单细胞测序与组织空间结构提供了可检验的方法，有助于研究细胞之间的环境关系；推断坐标仍应与真实空间测量区分。",
+          "context": "期刊原文发布日期：2026-12-01，已核对网页发表元数据。已读取原论文网页的摘要、引言、方法概述、讨论及数据/代码声明，未逐表复算或执行代码。当前框架为二维，分析主要集中于小鼠脑，要求参考与查询共享基因面板；训练和测试切片分布差异较大时，零样本泛化受限，可能需微调。不把空间重建写成真实组织生长或临床疗效。",
+          "url": "https://www.nature.com/articles/s41592-026-03332-2",
+          "publisher": "Nature Methods",
+          "publishedAt": "2026-12-01",
+          "retrievedAt": "2026-12-01T23:11:32Z",
+          "category": "research",
+          "tags": [
+            "AI for Science",
+            "空间生物学",
+            "开放代码"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "aries-general-catalyst-growth-financing-20261201",
+          "title": "Aries Global 宣布5亿美元成长融资，用于收购B2B软件与AI改造",
+          "summary": "Aries Global 宣布获得 General Catalyst Customer Value Fund 领投的5亿美元成长融资，拟用于新收购及集团内AI部署。其模式是长期持有已有客户基础的B2B技术企业，通过 AriesOne 平台和派驻工程团队改造产品及运营。",
+          "whyItMatters": "解读：这体现资本将AI落地与既有渠道、行业客户关系结合的一条路径；需要跟踪改造后可核验的经营效果，而不只看融资规模。",
+          "context": "公司原文发布日期：2026-12-01。已读取公司官网公告全文及首页业务介绍；公告含General Catalyst合伙人的具名说明。5亿美元为公司披露的成长融资口径，未披露估值，本文不将其擅自归类为股权轮次或独立核实到账金额。客户规模和经营改善属于公司陈述，未读审计财报。",
+          "url": "https://www.aries.global/newsroom/aries-global-general-catalyst",
+          "publisher": "Aries Global",
+          "publishedAt": "2026-12-01",
+          "retrievedAt": "2026-12-01T23:11:32Z",
+          "category": "business",
+          "tags": [
+            "成长融资",
+            "B2B软件",
+            "企业AI"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "halo13-grpo-training-release-20261201",
+          "title": "Halo 1.3 扩展低精度模型训练与GRPO，并修正奖励和权重处理错误",
+          "summary": "White Circle 发布 Halo 1.3.0，新增针对冻结低精度专家的Inkling 2 LoRA训练与适配器服务，加入循环模型、分块蒸馏损失等支持。该版本还修正了先前静默出错的矩阵运算、共享嵌入适配器处理，以及部分整数答案奖励判定。",
+          "whyItMatters": "解读：训练框架更新的价值不止吞吐，更在于训练目标、权重同步与奖励计算能否保持正确；升级时应按具体模型检查兼容条件。",
+          "context": "GitHub Release发布时间：2026-12-01T02:16:49Z。已读取发布说明的新增功能、实测条件、升级和已知限制，未安装或运行。多数性能数字取自候选版、并未在最终依赖版本全面重测；例如GRPO对照使用两组各8张B300，不应写成普通单卡速度提升。旧版离线数据需重制，部分适配器合并路径仍有明确限制。",
+          "url": "https://github.com/whitecircle/halo/releases/tag/v1.3.0",
+          "publisher": "White Circle / GitHub",
+          "publishedAt": "2026-12-01T02:16:49Z",
+          "retrievedAt": "2026-12-01T23:11:32Z",
+          "category": "opensource",
+          "tags": [
+            "模型训练",
+            "强化学习",
+            "可复现工具"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "sampler-replay-rlvr-2611-41862",
+          "title": "Sampler Replay 针对实际采样器优化，缓解强化学习训练与推理不一致",
+          "summary": "预印本提出在训练前向过程中重放采样器的隐藏状态、logits和专家路由，使梯度更贴近实际生成样本的系统。作者在量化、权重扰动和陈旧样本等设置中报告训练稳定性改善，并证明仅重放logits的一种情形与Score Centering等价。",
+          "whyItMatters": "解读：部署侧的低精度或不同推理引擎可能改变采样行为，研究把优化对象直接指向最终使用的采样器，为训练系统设计提供统一视角。",
+          "context": "近期精选补充。arXiv v1提交时间：2026-11-30T18:45:22Z；不是12月2日首发。已读取原论文摘要、引言、结论与局限章节，未完整审阅数学证明、实验表或运行仓库；属预印本。作者承认Activation Trust Weighting缺少强理论依据，虽测试了策略滞后和数据陈旧，尚未显式实现异步RLVR，不据此外推其生产吞吐。",
+          "url": "https://arxiv.org/abs/2611.41862",
+          "publisher": "Milad Aghajohari 等 / arXiv",
+          "publishedAt": "2026-11-30T18:45:22Z",
+          "retrievedAt": "2026-12-01T23:11:32Z",
+          "category": "research",
+          "tags": [
+            "强化学习",
+            "训练推理一致性",
+            "近期精选补充"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "drivestreambench-watch-notify-2611-40972",
+          "title": "DriveStreamBench 检查驾驶助手能否持续观察，并在恰当时机提醒",
+          "summary": "DriveStreamBench 将驾驶视频能力分成四个认知层级，重点测试模型只看当前及过去画面时，能否在用户指定条件出现时提醒、在负例时保持沉默。作者在统一流式协议下评估多类视觉语言模型，报告它们与人工校准参考仍有明显差距。",
+          "whyItMatters": "解读：能回答一段视频的问题，并不意味着能持续监测并克制误报；及时提醒和不打扰需要放在同一评估中衡量。",
+          "context": "近期精选补充。arXiv v1提交时间：2026-11-30T11:50:34Z。已读取摘要及正文的范围、局限和结论，未完整审查长篇附录或执行评测；属预印本。研究仅覆盖前摄像头、六类事件，默认2FPS输入、1Hz决策；不评估车辆控制、规划或真实驾驶员负担。结论限于该协议，不能直接作为自动驾驶系统安全认证。",
+          "url": "https://arxiv.org/abs/2611.40972",
+          "publisher": "Yi Wang 等 / arXiv",
+          "publishedAt": "2026-11-30T11:50:34Z",
+          "retrievedAt": "2026-12-01T23:11:32Z",
+          "category": "research",
+          "tags": [
+            "流式视频",
+            "驾驶助手",
+            "近期精选补充"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "frontiervideo-object-evaluation-2611-39988",
+          "title": "FrontierVideo 同时检查可编辑工程与渲染结果，细分视频制作失败原因",
+          "summary": "FrontierVideo 提出五类共100项专业视频制作任务，要求智能体交付可编辑源工程及渲染视频。评测将对象、位置、时间和运动要求绑定到实际执行结果；在七套智能体系统、每任务六小时的设置下，作者报告最高总分为60.9/100。",
+          "whyItMatters": "解读：可执行工程与对象级检查能把“看起来不错”拆成具体可修复的缺陷，也提示总分可能掩盖关键镜头或运动错误。",
+          "context": "近期精选补充。arXiv v1提交时间：2026-11-29T19:07:56Z。已读取摘要和正文的测量验证、讨论及局限，未通读全部附录或运行系统；属预印本。每任务仅一次六小时尝试，智能体无联网权限，80项保留任务输入与评分数据私有；音频、原创性和修改难易尚不计分，成绩不代表全面视频制作质量。",
+          "url": "https://arxiv.org/abs/2611.39988",
+          "publisher": "FrontierVideo Bench Team / arXiv",
+          "publishedAt": "2026-11-29T19:07:56Z",
+          "retrievedAt": "2026-12-01T23:11:32Z",
+          "category": "research",
+          "tags": [
+            "视频制作",
+            "智能体评测",
+            "近期精选补充"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-01T23:11:32.454Z"
+}
