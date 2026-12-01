@@ -192,7 +192,208 @@
           "importance": 3
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-01T11:02:33Z",
+      "searchCount": 40,
+      "collectionWindow": {
+        "start": "2026-11-28T11:01:25Z",
+        "end": "2026-12-01T11:02:33Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "olmicro-open-training-suite-20261130",
+          "title": "Ai2 开放 Olmicro 五档小模型与 1,707 个中间检查点，供训练研究复核",
+          "summary": "Ai2 发布 2.75 亿至 27 亿参数的五档基础模型，采用统一训练配方，开放训练数据、代码、评估结果及 1,707 个中间检查点。模型以循环层和全注意力层混合，支持最长 64K 上下文；它们面向研究与后训练，并非现成聊天产品。",
+          "whyItMatters": "解读：共享训练过程使研究者能检查能力何时形成，并从相同起点比较方法；小参数规模也不代表从头训练只需普通单卡。",
+          "context": "近期精选补充。原文发布于2026-11-30，仅列日期、未给小时。已读取 Ai2 官方公告全文的架构、训练预算、基准、内存与后训练条件；未读取技术报告全文、下载权重或复现。性能为发布方自评；最小模型预训练仍使用八卡 B300 节点，不能把较低后训练成本当作完整训练成本。",
+          "url": "https://allenai.org/blog/olmicro",
+          "publisher": "Allen Institute for AI",
+          "publishedAt": "2026-11-30",
+          "retrievedAt": "2026-12-01T11:02:33Z",
+          "category": "opensource",
+          "tags": [
+            "开放模型",
+            "训练研究",
+            "可复现工具",
+            "近期精选补充"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "ibm-granite-docling-v2-20261130",
+          "title": "IBM 发布 Granite Docling V2，把页面内容和布局一起转成结构化文档",
+          "summary": "IBM Docling 团队开放 2B 与 500M 两档视觉语言模型，直接将页面转换为 DocLang，保留段落、表格、公式、位置和阅读顺序，再经 Docling 转成 Markdown、HTML 或 JSON。官方提供 Apache 2.0 模型，并说明 Transformers、vLLM 等运行入口。",
+          "whyItMatters": "解读：文档检索和科研资料处理不只需要文字识别，表格结构、公式和阅读顺序能否保留，直接影响后续抽取与问答。",
+          "context": "近期精选补充。原文发布于2026-11-30，仅列日期、未给小时。已读取 IBM 在 Hugging Face 的官方发布文章正文，未读技术报告全文、运行模型或核验各硬件吞吐。未引用缺少完整硬件条件的每秒页面数，也不把商业 Flash 版本与开放模型视为同一交付。",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+          "publisher": "IBM Granite / Docling",
+          "publishedAt": "2026-11-30",
+          "retrievedAt": "2026-12-01T11:02:33Z",
+          "category": "opensource",
+          "tags": [
+            "文档解析",
+            "开放模型",
+            "科研工具",
+            "近期精选补充"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "nvidia-autofa-failure-analysis-20261130",
+          "title": "NVIDIA 开放 AutoFA，以轨迹证据和可复用检测器分析模型为何失败",
+          "summary": "AutoFA 研究预览结合两条路径：按已知分类为失败轨迹定位主要原因，再让编码智能体发现新机制、编写可重复执行的检测器。分类可指向模型、运行框架或评分任务，并支持证据不足时弃权及二次复核。",
+          "whyItMatters": "解读：总分变化难以直接指导修复；把错误解释绑定轨迹证据和检测代码，更适合检查下一版模型是否真正消除了某类问题。",
+          "context": "近期精选补充。原文发布于2026-11-30，仅列日期、未给小时。已读取 NVIDIA 官方博客正文，包括示例、分类、检测器评估及局限；未执行仓库。作者比较主要基于四个视觉基准、4,110 次失败尝试，部分解释由模型评审，不能当作已确认的因果机制或跨任务普适结果。",
+          "url": "https://huggingface.co/blog/nvidia/autofa",
+          "publisher": "NVIDIA",
+          "publishedAt": "2026-11-30",
+          "retrievedAt": "2026-12-01T11:02:33Z",
+          "category": "opensource",
+          "tags": [
+            "失败分析",
+            "智能体评测",
+            "可复现工具",
+            "近期精选补充"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "nvidia-open-models-roadmap-20261201",
+          "title": "NVIDIA 公布行业开放模型新进展，CodonFM 5B 可用，Nemotron 4 仍待发布",
+          "summary": "NVIDIA 公告称生物学模型 CodonFM 5B 和 Alpamayo 2 Edge 已可用，并预告 Nemotron 4 Super、Nemotron 3.5 Decision 与 GR00T 2。开放时间不同：Super 预计 2027 年初，Decision 计划 12 月中旬，GR00T 2 早期访问尚待开放。",
+          "whyItMatters": "解读：行业模型扩展值得跟踪，但研发选型必须按可取得的具体版本判断，不能把发布预告当成权重已开放。",
+          "context": "原文发布日期：2026-12-01。已读取 NVIDIA 官方公告正文与 Availability 段落，未逐一下载模型、审阅技术报告或复测厂商基准。不采用未独立复核的领先性及倍数加速结论；CodonFM 用于研究，不代表诊断或疗法已获得临床验证。",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+          "publisher": "NVIDIA Newsroom",
+          "publishedAt": "2026-12-01",
+          "retrievedAt": "2026-12-01T11:02:33Z",
+          "category": "product",
+          "tags": [
+            "开放模型",
+            "数字生物学",
+            "机器人",
+            "发布路线图"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "aws-project-c2-formal-bugfinding-20261130",
+          "title": "AWS 向部分客户开放 Project C2，将智能体与自动推理用于并发缺陷查找",
+          "summary": "AWS 介绍 Project C2：先从代码和文档推断预期行为，再用自动推理寻找不一致，并生成针对真实实现的测试。公司称在 22 个开源项目中发现超过 800 个缺陷、已向维护者提供修复，当前仅面向部分客户开放。",
+          "whyItMatters": "解读：罕见错误在大规模并发下仍可能频繁发生；用可执行测试检查推理所得反例，比只输出代码审查意见更有验收价值。",
+          "context": "近期精选补充。原文发布于2026-11-30，仅列日期、未给小时。已读取 AWS 作者公告正文的工作流程、并发案例与开放范围；未使用服务或逐项核查补丁。800 多个是公司汇总，不等同已获独立确认的安全漏洞或 CVE；形式化结论依赖所建模的意图和假设，不证明整个系统无错。",
+          "url": "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss",
+          "publisher": "Amazon / AWS",
+          "publishedAt": "2026-11-30",
+          "retrievedAt": "2026-12-01T11:02:33Z",
+          "category": "product",
+          "tags": [
+            "自动推理",
+            "软件可靠性",
+            "AI编程",
+            "近期精选补充"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "hybridnet-maize-temporal-evaluation-20261201",
+          "title": "HybridNet 将生理过程纳入玉米育种预测，跨年份更稳定但并非处处更准",
+          "summary": "新论文将基因型、逐小时环境与管理设置输入可微分生长过程模型，预测玉米单倍体诱导率。研究比较随机划分、逐年外推和留一年验证：HybridNet 的跨协议误差较稳定，但逐年外推平均误差仍高于 XGBoost。",
+          "whyItMatters": "解读：研究把生物结构和时间外推一起检查，说明更易解释或更稳定与平均精度最高是不同目标。",
+          "context": "原文发布日期：2026-12-01。已读取原论文摘要、引言、讨论与结论及数据可用性说明，未逐表复算或复现实验。证据来自单地点六年、724 条观测；随机划分允许同一基因型跨训练和测试，不能证明新育种系泛化。推断生理参数未获实验验证，部分数据需向作者申请。",
+          "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1941932/full",
+          "publisher": "Frontiers in Plant Science",
+          "publishedAt": "2026-12-01",
+          "retrievedAt": "2026-12-01T11:02:33Z",
+          "category": "research",
+          "tags": [
+            "科学发现",
+            "育种预测",
+            "生物过程模型",
+            "跨年评测"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "caas-zhiyuan-vegetable-model-20261129",
+          "title": "农科院发布“智远蔬菜大模型”，连接多组学分析与育种工作流",
+          "summary": "中国农科院蔬菜花卉研究所与百图生科联合研发的“智远蔬菜大模型”于 11 月 29 日在京发布。研究所介绍，系统整合多组学、种质资源、工具和育种知识，面向方案生成、目标基因挖掘及基因编辑风险评估等任务。",
+          "whyItMatters": "解读：国内专业科研工具正向完整工作流延伸；后续值得看真实育种任务中的可复核表现与数据开放程度。",
+          "context": "近期精选补充。官方公告发布日期及活动日期均为2026-11-29，未给时刻，不称12月1日首发。已读取研究所官方公告正文；未见独立基准、田间验证结果或公开权重说明。因此只记录系统发布及研发方描述的用途，不宣称已提高育种成功率。",
+          "url": "https://ivf.caas.cn/xwdt/zhxw/c93eefeeacfa4e6690e727b99530a86f.htm",
+          "publisher": "中国农业科学院蔬菜花卉研究所",
+          "publishedAt": "2026-11-29",
+          "retrievedAt": "2026-12-01T11:02:33Z",
+          "category": "research",
+          "tags": [
+            "中文资讯",
+            "AI for Science",
+            "蔬菜育种",
+            "近期精选补充"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "northeastern-colosseum2-ai6g-20261201",
+          "title": "东北大学与 NVIDIA 共建 Colosseum 2.0，衔接 AI 训练、无线仿真与实网测试",
+          "summary": "美国东北大学公布与 NVIDIA 共建 AI 原生 6G 研究平台 Colosseum 2.0，扩展现有无线测试床。计划结合 GPU 训练、数字孪生、无线仿真与真实设备实验，让研究团队在共享设施内检验网络智能体及通信设计。",
+          "whyItMatters": "解读：把仿真和真实无线实验连起来，有助于检查智能体在不稳定信号、设备约束与安全场景下能否工作。",
+          "context": "原文发布日期：2026-12-01。已读取大学官方新闻正文的建设计划、设备捐赠、Synapse/GENESIS 与实验流程；未测试系统或查验设备交付。平台仍在建设，用户规模是三年目标，不写成已投入完整运行或已有统一6G标准。",
+          "url": "https://news.northeastern.edu/2026/12/01/nvidia-wireless-data-center-6g/",
+          "publisher": "Northeastern Global News",
+          "publishedAt": "2026-12-01",
+          "retrievedAt": "2026-12-01T11:02:33Z",
+          "category": "research",
+          "tags": [
+            "科研基础设施",
+            "无线网络",
+            "智能体",
+            "数字孪生"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "canada-ai-enabled-intrusion-disclosure-20261130",
+          "title": "加拿大披露疑似使用 AI 工具的政府网络入侵，归因仍在调查",
+          "summary": "加拿大政府首席信息官办公室称，近数周在政府网络检测到未经授权活动，疑似涉及使用 AI 工具的攻击者；修补期间部分公共网页和服务可能暂时离线。外交部另确认 NEXCOL 系统遭入侵，相关服务已于 11 月 28 日恢复。",
+          "whyItMatters": "解读：AI 可能压缩利用已知漏洞的时间，机构需要关注补丁与业务连续性；事件披露仍应区分已确认受侵和工具归因判断。",
+          "context": "近期精选补充。原文发布于2026-11-30，仅列日期、未给小时。已读取加拿大首席信息官办公室、外交部两份官方声明全文，并读取 Reuters 经 Dawn 发布的报道正文交叉核对。官方未披露具体模型或攻击者身份，未把“疑似使用AI”写成已证明全自动攻击；11月30日是披露日，受侵发现和服务恢复更早。",
+          "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
+          "publisher": "加拿大财政委员会秘书处",
+          "publishedAt": "2026-11-30",
+          "retrievedAt": "2026-12-01T11:02:33Z",
+          "category": "policy",
+          "tags": [
+            "网络安全",
+            "事件披露",
+            "AI治理",
+            "近期精选补充"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "huggingface-open-source-fall-report-20261130",
+          "title": "Hugging Face 秋季报告观察中国开放模型与科研数据增长，强调评测口径差异",
+          "summary": "Hugging Face 最新报告梳理平台开放模型、数据和应用生态，指出中国团队模型在平台受欢迎程度及衍生开发中占重要位置。报告同时指出，编码任务上接近前沿不代表科学研究工作流也已追平，并区分开发者自报与统一框架评测。",
+          "whyItMatters": "解读：比“开源全面追平”更有用的是按具体任务、测试框架与成本查看差距，也可据此寻找科研模型和数据的建设机会。",
+          "context": "近期精选补充。原文发布于2026-11-30，仅列日期、未给小时。已读取报告正文的开放增长、模型使用、智能体客户端、训练硬件、评测与科学研究章节；未复算平台数据或所引用榜单。平台样本不代表全球市场份额；喜欢数、下载数和衍生仓库量也不等于质量或独立用户数，本文不推算关注增量。",
+          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+          "publisher": "Hugging Face",
+          "publishedAt": "2026-11-30",
+          "retrievedAt": "2026-12-01T11:02:33Z",
+          "category": "community",
+          "tags": [
+            "开放生态",
+            "中国模型",
+            "科研数据",
+            "近期精选补充"
+          ],
+          "importance": 3
+        }
+      ]
     }
   },
-  "updatedAt": "2026-11-30T23:07:50.643Z"
+  "updatedAt": "2026-12-01T11:02:56.350Z"
 }
