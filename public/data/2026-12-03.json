@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-02T23:12:32Z",
+      "searchCount": 29,
+      "collectionWindow": {
+        "start": "2026-11-29T23:05:46Z",
+        "end": "2026-12-02T23:12:32Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "google-gemini4-live-20261202",
+          "title": "Google发布Gemini 4 Live及实时翻译模型，扩展低延迟语音与主动视频交互",
+          "summary": "Google发布Gemini 4 Live和Gemini 4 Live Translate，面向实时语音交互及70多种语言的翻译。开发者可在AI Studio和Live API使用新模型；不同消费端功能分批推出，不能把所有平台都视为已同步开放。",
+          "whyItMatters": "语音延迟、翻译等待时间与视频事件响应直接影响会议、无障碍交流和实时助手的实用性。",
+          "context": "原文发布：2026-12-02，仅标日期。已读官方公告正文、评测说明、可用性与安全说明。官方称Live首段音频延迟相对3.8 Live降低逾3倍；这是厂商测试，未独立复测。主动视频能力涉及预览与开关，跨平台推广时间不同；不将预告功能写成全面可用。解读：实时交互改善仍需在具体语言、网络与应用中验证。",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "publisher": "Google",
+          "publishedAt": "2026-12-02",
+          "retrievedAt": "2026-12-02T23:12:32Z",
+          "category": "product",
+          "tags": [
+            "Gemini",
+            "实时语音",
+            "多模态"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "discovery-loop-seed-20261202",
+          "title": "Discovery Loop宣布12亿美元种子轮，聚焦AI驱动科学与工程研究",
+          "summary": "Jeff Dean在公司公告中宣布，Discovery Loop完成12亿美元种子轮，由Radical Ventures与Khosla Ventures领投，Alphabet等参与。公司称将先从机器学习研究入手，开发帮助研究人员和工程师解决复杂问题的AI系统。",
+          "whyItMatters": "大规模早期融资流向科学研究自动化，值得继续观察其是否产生可验证、可复用的研究成果。",
+          "context": "原文发布：2026-12-02，仅标日期。已读公司融资公告正文，并阅读领投方Radical Ventures的Discovery Loop项目介绍，交叉核对公司定位与研究方向（https://radical.vc/portfolio/discovery-loop/）。融资金额及投资名单来自公司披露，未获得独立财务验证；公告中的生产力提升与实验迭代宣传不作为已证实效果。解读：资金规模本身不能证明科研系统有效。",
+          "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+          "publisher": "Discovery Loop",
+          "publishedAt": "2026-12-02",
+          "retrievedAt": "2026-12-02T23:12:32Z",
+          "category": "business",
+          "tags": [
+            "融资",
+            "AI for Science",
+            "科研自动化"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "sted-fm-nature-methods-20261202",
+          "title": "STED-FM以自监督学习构建超分辨显微图像通用表征",
+          "summary": "Nature Methods发表STED-FM研究：利用STED显微图像训练视觉Transformer，在分类、分割、降噪、图像检索和自动化显微操作等任务中评估同一表征。训练约百万个图像裁片，来源为37,387张大图，并非百万个独立生物样本。",
+          "whyItMatters": "面向真实科研仪器的数据预训练，有望减少生物成像任务对逐任务标注的依赖。",
+          "context": "原文发布：2026-12-02。已读论文摘要、主要结果、讨论及数据和代码可用性说明，未复现实验或逐项审计补充材料。作者比较相同模型架构与训练预算下的多类预训练来源，并在15个分类、分割数据集上评估。讨论指出域外数据定义和自然图像分布指标用于显微图像的局限。代码链接：https://github.com/FLClab/STED-FM。解读：应按显微设备、样本与目标任务评估迁移效果，不能推断普适生物发现能力。",
+          "url": "https://www.nature.com/articles/s41592-026-03358-6",
+          "publisher": "Nature Methods",
+          "publishedAt": "2026-12-02",
+          "retrievedAt": "2026-12-02T23:12:32Z",
+          "category": "research",
+          "tags": [
+            "科学发现",
+            "显微成像",
+            "自监督学习"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "decision-relevant-uncertainty-20261202",
+          "title": "新方法区分“模型不确定”与“会改变决策的不确定”",
+          "summary": "Nature Machine Intelligence研究用多项式混沌代理模型解释小型模型集成中的不确定性，并按其对决策的影响进行归因。在化学实验设计与语言模型奖励选择等示例中，作者说明数值波动最大的因素未必最值得追加数据。",
+          "whyItMatters": "把不确定性分析与实际选择联系起来，有助于科研实验设计和有限数据预算分配。",
+          "context": "原文发布：2026-12-02。已读摘要、引言、讨论和代码说明，未运行代码、Lean证明或复现实验。方法依赖低维集成表征与诊断条件；文中语言模型示例为best-of-n推理选择，不能泛化为整个RLHF训练过程。未来采样收益尚不能当作已完成闭环主动学习验证。代码：https://github.com/supermanG/pce-uncertainty-attribution。解读：应用价值在于定位影响决策的误差来源，而非承诺消除不确定性。",
+          "url": "https://www.nature.com/articles/s42256-026-01340-7",
+          "publisher": "Nature Machine Intelligence",
+          "publishedAt": "2026-12-02",
+          "retrievedAt": "2026-12-02T23:12:32Z",
+          "category": "research",
+          "tags": [
+            "不确定性",
+            "实验设计",
+            "可解释性"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "openembed-release-20261201",
+          "title": "OpenEmbed公开多模态嵌入模型及后训练材料，权重有非商业限制",
+          "summary": "OpenEmbed发布0.8B至9B的多模态嵌入模型，将文本、图像和文档页面映射到统一空间，并公开后训练代码、数据记录、教师嵌入和权重。项目README说明代码为Apache 2.0，模型权重采用CC BY-NC 4.0，使用前需分别检查许可。",
+          "whyItMatters": "可检查的训练配方与数据来源有助于检索研究复现；许可差异也直接影响能否用于商业产品。",
+          "context": "近期精选补充。论文v1提交：2026-12-01T18:58:11Z；仓库新闻标2026-12-01。已读论文主要方法、结果、局限及发布许可部分，并读原仓库README（https://github.com/UCSC-VLAA/OpenEmbed）。论文统计包含额外web数据池，README公开数据口径为109个数据集；此处不混用两种数量。上游教师后训练数据并非全部公开，部分图像需从上游加载，9B复现受URL可用性影响；未运行训练或独立复测榜单。解读：后训练材料可检查不等于整个模型来源链完全开放，也不等于无条件商用。",
+          "url": "https://arxiv.org/abs/2612.02432",
+          "publisher": "arXiv / UCSC-VLAA",
+          "publishedAt": "2026-12-01T18:58:11Z",
+          "retrievedAt": "2026-12-02T23:12:32Z",
+          "category": "opensource",
+          "tags": [
+            "近期精选补充",
+            "多模态检索",
+            "可复现工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "freehand-harness-20261201",
+          "title": "Freehand探索极简智能体框架：让强模型自行选择工作策略",
+          "summary": "微软开源Freehand，以shell工具、可编辑上下文记忆和预算计量为核心，让模型自行安排任务策略。论文在五类任务和三类前沿模型上比较多种框架，并报告较好的效果与成本表现；较弱模型仍可能更适合有预设流程的框架。",
+          "whyItMatters": "提供了可复现的框架设计对照，帮助开发者判断哪些流程值得交给模型、哪些应保留明确约束。",
+          "context": "近期精选补充。论文v1提交：2026-12-01T18:59:11Z。已读论文摘要、引言、结论、影响说明及部分评测条件，并读原仓库README（https://github.com/microsoft/FreeHand），未安装或运行。跨实验时间包含归一化口径，不作为所有部署环境的实际耗时保证。仓库为alpha且无内置沙箱，命令继承运行权限；论文实验使用隔离容器或虚拟机，实际采用需由环境实施隔离。解读：减少流程预设不意味着可以减少权限边界，也不代表所有模型均会受益。",
+          "url": "https://arxiv.org/abs/2612.02442",
+          "publisher": "arXiv / Microsoft",
+          "publishedAt": "2026-12-01T18:59:11Z",
+          "retrievedAt": "2026-12-02T23:12:32Z",
+          "category": "opensource",
+          "tags": [
+            "近期精选补充",
+            "智能体",
+            "可复现工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "house-ai-cyber-hearing-20261202",
+          "title": "美国众议院举行AI网络事件听证会，讨论检测、应对与披露",
+          "summary": "美国众议院监督与政府改革委员会下属两个小组举行“Defend, Detect, Disclose”联合听证会。委员会公布Eric Burlison的预备开场陈述，讨论AI相关网络事件、账户与金融安全，以及监管应对技术变化的速度。",
+          "whyItMatters": "AI安全治理的关注点正包含事件检测与响应能力；追踪听证议题有助于理解后续政策讨论。",
+          "context": "原文发布：2026-12-02。已读委员会发布说明与完整预备开场陈述；未观看全场录像，未读全部证人证词。所述为听证会及议员观点，不是已通过的新法律、监管义务或已验证的技术攻击结论。解读：是否形成具体披露要求，仍需后续法案或监管原文确认。",
+          "url": "https://oversight.house.gov/release/burlison-opens-hearing-on-detecting-and-preventing-ai-enabled-cyber-incidents/",
+          "publisher": "美国众议院监督与政府改革委员会",
+          "publishedAt": "2026-12-02",
+          "retrievedAt": "2026-12-02T23:12:32Z",
+          "category": "policy",
+          "tags": [
+            "网络安全",
+            "听证会",
+            "AI治理"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "agent2figure-paper-20261201",
+          "title": "Agent2Figure将论文证据转为图形规格，再编译可编辑科研插图",
+          "summary": "Agent2Figure先生成包含元素、关系、分组与原文依据的FigureSpec，再由确定性几何编译器处理布局和连线，并在规格层修正问题。原仓库提供生成可编辑SVG等格式的工具，目标是降低科研插图反复修改的成本。",
+          "whyItMatters": "将内容规划与几何布局拆开，为可追溯、可编辑的科研插图提供一条实际工具路线。",
+          "context": "近期精选补充。论文v1提交：2026-12-01T18:59:02Z，页面注明AAAI 2027接收。已读摘要、引言及局限，另读原仓库README（https://github.com/Enderfga/Agent2Figure），未执行工具。论文评测主要来自292个PaperBananaBench样本，评分含模型裁判且SVG与栅格审计条件不同，不能解释为普遍准确率。编译器只能检查已声明的几何约束，语义忠实度仍需人工核验。解读：优势主要在编辑与审计流程，不应把自动排版当作科学内容正确性的保证。",
+          "url": "https://arxiv.org/abs/2612.02439",
+          "publisher": "arXiv / Agent2Figure团队",
+          "publishedAt": "2026-12-01T18:59:02Z",
+          "retrievedAt": "2026-12-02T23:12:32Z",
+          "category": "research",
+          "tags": [
+            "近期精选补充",
+            "科研插图",
+            "可编辑矢量"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "sniffqa-benchmark-20261201",
+          "title": "SniffQA把电子鼻信号引入视觉问答，但场景与气味为受控配对",
+          "summary": "SniffQA提出视觉与嗅觉联合问答基准，包含约3万道选择题、16类任务，并将真实电子鼻测量与图像配对。配套SniffTrace方法维护嗅觉状态，研究气味信息能否帮助模型区分仅靠视觉容易混淆的情形。",
+          "whyItMatters": "为非视觉传感器与多模态模型结合提供可检查的评测设计，同时揭示“多模态理解”在数据构造上的边界。",
+          "context": "近期精选补充。论文v1提交：2026-12-01T18:59:02Z。已读摘要、引言、数据设置、结论与局限，未复现。电子鼻测量为12种食物气味组成的111种混合物，图像与气味不是在同一真实场景同步采集，而是受控分配。完整方法使用无标签测试流的批处理观测，另有严格在线版本，不能把前者结果称为实时能力；距离、风与浓度传播未建模。解读：这是有限传感器与气味集合上的基准进展，不是通用机器嗅觉已解决。",
+          "url": "https://arxiv.org/abs/2612.02438",
+          "publisher": "arXiv / SniffQA团队",
+          "publishedAt": "2026-12-01T18:59:02Z",
+          "retrievedAt": "2026-12-02T23:12:32Z",
+          "category": "research",
+          "tags": [
+            "近期精选补充",
+            "多模态",
+            "电子鼻"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "nature-ai-public-opinion-perspective-20261202",
+          "title": "Nature观点文章呼吁披露AI在民意调查各环节中的角色",
+          "summary": "Nature发表关于AI与民意研究的Perspective。作者区分AI用于调查设计、执行、分析及合成受访者等不同角色，认为不能用统一的乐观或悲观判断取代具体方法评估，并主张强化透明度与使用披露标准。",
+          "whyItMatters": "对使用合成用户、AI问卷或自动分析开放回答的研究团队，明确AI参与环节是判断结果可信度的基础。",
+          "context": "原文发布：2026-12-02。仅阅读出版社公开摘要、文章类型与日期元数据，正文受订阅限制，未读全文。此条为研究观点精选，不是新实验或已验证的AI替代受访者方案；摘要未提供可量化效果，因此不补写数据。解读：团队可把披露AI使用方式作为方法审查起点，但本文全文的具体建议未在此评述。",
+          "url": "https://www.nature.com/articles/s41586-026-11396-5",
+          "publisher": "Nature",
+          "publishedAt": "2026-12-02",
+          "retrievedAt": "2026-12-02T23:12:32Z",
+          "category": "research",
+          "tags": [
+            "社会科学",
+            "研究方法",
+            "透明度"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-02T23:12:32.447Z"
+}
