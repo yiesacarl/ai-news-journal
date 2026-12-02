@@ -192,7 +192,198 @@
           "importance": 3
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-02T11:06:55Z",
+      "searchCount": 40,
+      "collectionWindow": {
+        "start": "2026-11-29T11:06:55Z",
+        "end": "2026-12-02T11:06:55Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "cellgemma-perturbation-20261201",
+          "title": "CellGemma 开放细胞响应模型，连接虚拟筛选与细胞实验",
+          "summary": "Google DeepMind 发布基于 Gemma 4 E4B 的 CellGemma，以超过5.64亿个细胞状态训练，预测药物、细胞因子及基因扰动后的表达变化，并以 Apache 2.0 许可开放权重。团队在甲状腺癌细胞系中筛出可提高 GPNMB 表达的药物，再与针对该蛋白的 CAR-T 细胞联合验证；结果属于细胞共培养实验，尚不能推导临床疗效。",
+          "whyItMatters": "解读：把模型预测接到可检验的实验上，比单独报告预测分数更能帮助评估其科研用途；开放权重也降低复核门槛。",
+          "context": "近期精选补充。原文发布日期：2026-12-01（页面未给出时分）。读取范围：官方博客全文，包括模型开放方式、细胞实验案例与限制；未读取技术报告全文，未运行模型。",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+          "publisher": "Google DeepMind",
+          "publishedAt": "2026-12-01",
+          "category": "research",
+          "tags": [
+            "细胞模型",
+            "AI科学",
+            "开放权重"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-02T11:06:55Z"
+        },
+        {
+          "id": "ai2-dr-tulu2-20261201",
+          "title": "Ai2 开放 DR Tulu 2：用模拟检索环境训练小型深度研究智能体",
+          "summary": "Ai2 发布基于 Qwen3.5-4B 的 DR Tulu 2，并开放权重、数据和训练代码。其 DR-Anything 流程从文档集合构建研究问题、评分标准及本地检索环境，让智能体在强化学习中练习多轮搜集证据，再测试向真实网络研究任务的迁移。官方在十项评测中报告了相对开放基线的优势，但不同系统的检索、阅读工具配置也会影响比较。",
+          "whyItMatters": "解读：公开环境构建和训练环节，让研究者有机会复现深度研究能力的来源，而不仅能调用成品服务。",
+          "context": "近期精选补充。原文发布日期：2026-12-01。读取范围：Ai2 官方博客全文，含训练方法、评测和消融说明；未复跑基准，未将特定环境的迁移结果概括为所有任务均有效。",
+          "url": "https://allenai.org/blog/dr-tulu2",
+          "publisher": "Allen Institute for AI（Ai2）",
+          "publishedAt": "2026-12-01",
+          "category": "opensource",
+          "tags": [
+            "科研智能体",
+            "强化学习",
+            "可复现工具"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-02T11:06:55Z"
+        },
+        {
+          "id": "tencent-youtu-vl2-paper-20261130",
+          "title": "腾讯优图披露 Youtu-VL2.0：让模态信息参与路由与记忆分配",
+          "summary": "腾讯优图团队论文介绍 Youtu-VL2.0：总参数320亿、激活参数40亿的原生多模态混合专家模型。作者把模态标签引入容量分配、专家路由及记忆机制，并结合递归状态与稀疏注意力，探索多模态长上下文的效率；摘要报告了15.2万亿训练词元与256K上下文配置。这些是作者披露的架构和训练条件，不等于已核实其权重或部署代码开放。",
+          "whyItMatters": "解读：国内团队正在从简单拼接视觉与语言，转向调整模型内部的计算与存储分配，这为多模态效率研究提供了具体设计。",
+          "context": "近期精选补充。原文首发：2026-11-30 11:13:28 UTC。读取范围：arXiv 摘要及提交记录；未读42页论文全文，未验证实验表格或运行实现。该文为预印本。",
+          "url": "https://arxiv.org/abs/2611.40926",
+          "publisher": "腾讯优图团队 / arXiv",
+          "publishedAt": "2026-11-30T11:13:28Z",
+          "category": "research",
+          "tags": [
+            "腾讯优图",
+            "多模态",
+            "混合专家"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-02T11:06:55Z"
+        },
+        {
+          "id": "deepinfer-runtime-update-20261201",
+          "title": "DeepInfer 更新 NVIDIA、昇腾推理路径，并说明完整服务的部署边界",
+          "summary": "DeepSeek 的 DeepInfer 仓库在12月1日提交中更新 NVIDIA 与昇腾推理路径、公开依赖、基准及部署文档。仓库说明覆盖 DeepSeek V4.1 Flash 的离线推理运行时及相关优化，也明确完整服务所需的 KV 缓存存储、预填充与解码分离和服务负载均衡等组件仍需另行建设。本条记录这次运行时与文档更新，不将其描述为项目首次开源。",
+          "whyItMatters": "解读：对希望评估国产硬件适配和自建推理服务的团队，依赖清单与服务边界往往比单一吞吐量数字更有实际价值。",
+          "context": "近期精选补充。原文提交作者时间：2026-12-01 11:03:19 UTC，提交7008148。读取范围：该提交说明、仓库 README 全文及部署问答前约1.3万字符；未审计全部代码、未部署或复测性能。README 部分历史工作记录早于本次提交。",
+          "url": "https://github.com/deepseek-ai/DeepInfer/commit/700814822b63fd04b73146b7deb346380cd90351",
+          "publisher": "DeepSeek / GitHub",
+          "publishedAt": "2026-12-01T11:03:19Z",
+          "category": "opensource",
+          "tags": [
+            "DeepSeek",
+            "昇腾",
+            "推理部署"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-02T11:06:55Z"
+        },
+        {
+          "id": "aisi-zero-energy-evaluation-20261201",
+          "title": "英国 AISI 公布复杂网络靶场结果，同时列出关键测试限制",
+          "summary": "英国 AI 安全研究所报告，GPT-6.2 Astra 与 GPT-6 Astra 在 Zero Energy 模拟企业网络靶场中完成了测试目标。实验关闭模型网络安全防护、隔离互联网，也没有主动防守团队；一处配置错误给予模型额外的初始内部访问权限。机构据此讨论模型执行长链网络操作的能力，结果不能直接解释为可攻破任意真实企业。",
+          "whyItMatters": "解读：评估呈现了网络操作能力的进展，也说明初始权限、防护开关和防守条件会显著改变安全结论。",
+          "context": "近期精选补充。原文发布日期：2026-12-01。读取范围：AISI 官方靶场博客全文及配套研究页面；交叉核对其对关闭防护、初始访问权限及模拟环境的说明，未取得完整测试日志或独立复现。",
+          "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+          "publisher": "英国 AI Security Institute",
+          "publishedAt": "2026-12-01",
+          "category": "policy",
+          "tags": [
+            "AI安全",
+            "网络安全",
+            "能力评估"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-02T11:06:55Z"
+        },
+        {
+          "id": "cirg-ai-lattice-assessment-20261130",
+          "title": "密码学评审组评估 Claude 格密码结果：渐近进展尚未攻破现行标准",
+          "summary": "密码学影响评审组 CIRG 就 Anthropic 的格密码研究发表评估：针对某些模格问题的新量子算法具有渐近意义，但在当前标准参数下，其成本仍极其高昂，不能据此声称 ML-KEM、ML-DSA 已被实用攻破。Anthropic 同步公开论文及 Lean 形式化材料；CIRG 仍建议继续推进后量子密码迁移。",
+          "whyItMatters": "解读：AI 辅助数学研究可以产生值得审查的算法进展；区分渐近复杂度与实际攻击成本，有助于避免把研究突破误读成当前加密失效。",
+          "context": "近期精选补充。原文发布日期：2026-11-30。读取范围：CIRG 声明全文，并交叉读取 Anthropic formal-math/lattices 的 README；未通读四篇论文、未构建 Lean 证明或验证量子硬件可行性。",
+          "url": "https://cirg.org/statements/1/",
+          "publisher": "Cryptography Impact Review Group（CIRG）",
+          "publishedAt": "2026-11-30",
+          "category": "research",
+          "tags": [
+            "AI数学",
+            "后量子密码",
+            "形式化验证"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-02T11:06:55Z"
+        },
+        {
+          "id": "kernel-series-b-20261201",
+          "title": "Kernel 宣布6000万美元 B轮融资，继续建设智能体浏览器基础设施",
+          "summary": "Kernel 创始人公告称，公司完成由 Lightspeed 领投的6000万美元 B轮融资，估值6亿美元，累计融资8200万美元。公司计划扩展供智能体使用的云浏览器运行时，以及身份、登录、支付和运行可观测性能力。这是公司披露的融资与建设方向，不代表上述服务已具备普遍可靠性。",
+          "whyItMatters": "解读：浏览器智能体要进入业务流程，稳定会话、权限与操作追踪都是基础需求，这笔融资反映基础设施层的投入方向。",
+          "context": "近期精选补充。原文发布日期：2026-12-01。读取范围：创始人融资公告全文；金额和估值为公司自述，未审阅融资文件或独立审计客户与收入数据。",
+          "url": "https://www.kernel.sh/blog/series-b-announcement",
+          "publisher": "Kernel",
+          "publishedAt": "2026-12-01",
+          "category": "business",
+          "tags": [
+            "浏览器智能体",
+            "基础设施",
+            "融资"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-02T11:06:55Z"
+        },
+        {
+          "id": "insightpro-paper-20261130",
+          "title": "InsightPro 将论文整理为可追溯洞见与开放问题，公布研究想法评测",
+          "summary": "InsightPro 论文提出把科研文献组织成与来源论文关联的洞见和未解问题，为研究想法生成提供结构化材料。作者在38个领域、五种生成模型上开展比较，并由两个独立大模型评审；项目仓库保留中文实验材料，并补充英文资源。评审分数反映模型判断，尚不能证明生成的想法已通过真实科学实验。",
+          "whyItMatters": "解读：将研究建议对应到来源与未解问题，便于研究者检查证据、定位空白，也为比较知识组织方法提供了可检查材料。",
+          "context": "近期精选补充。论文首发：2026-11-30 11:40:51 UTC。读取范围：arXiv 摘要、提交记录及 Einsia/InsightPro README 全文；未读论文全文或复跑评测。论文为预印本，仓库存在更早材料，不将其写成项目首次上线。",
+          "url": "https://arxiv.org/abs/2611.40962",
+          "publisher": "InsightPro 作者团队 / arXiv",
+          "publishedAt": "2026-11-30T11:40:51Z",
+          "category": "research",
+          "tags": [
+            "科研工具",
+            "中文研究资源",
+            "文献分析"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-02T11:06:55Z"
+        },
+        {
+          "id": "gemini-maria-chemistry-20261130",
+          "title": "Gemini 与 Maria 连接化学假说和机器人实验，披露31天研发案例",
+          "summary": "Molecule.one 与 Google DeepMind 的联合文章介绍，将 Gemini 生成和修订的化学假说接入 Maria 实验平台，在31天内推进到一锅反应方案的实验验证。流程包含失败诊断与条件修订，也持续由人类化学家审核实验和安全问题。因此该案例说明的是有人监督的研究协作，尚不是完全自主实验室或药物研发成功。",
+          "whyItMatters": "解读：把假说、失败反馈和真实实验串起来，能更具体地检验科研智能体的作用，也暴露其需要专业审核的环节。",
+          "context": "近期精选补充。原文发布日期：2026-11-30。读取范围：联合博客的方法流程、结果、安全与局限部分；未读链接的 ChemRxiv 预印本及谱图，未独立复现实验。实验活动早于公告日期，不将公告时间冒充实验发生时间。",
+          "url": "https://molecule.one/posts/near-autonomous-chemical-reaction-discovery-with-gemini-and-maria",
+          "publisher": "Molecule.one / Google DeepMind",
+          "publishedAt": "2026-11-30",
+          "category": "research",
+          "tags": [
+            "AI化学",
+            "机器人实验",
+            "人机协作"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-02T11:06:55Z"
+        },
+        {
+          "id": "hume-symbolic-behaviour-20261201",
+          "title": "HUME 用协作智能体寻找行为方程，测试交通与群体动态迁移",
+          "summary": "HUME 预印本提出协作智能体与人机验证结合的符号方程发现流程。作者在六个方程基准上与13种方法比较，并研究跟车方程对交通波动的重建及向行人动态的迁移，也探索棋类行动时间等模式。这些结果属于作者报告的特定数据和评测，不构成适用于所有人类行为的普遍定律或因果证明。",
+          "whyItMatters": "解读：可读的方程能让研究者直接检查假设；跨场景迁移测试也为评估 AI 是否只拟合单一数据提供了线索。",
+          "context": "原文首发：2026-12-01 13:03:43 UTC。读取范围：arXiv 摘要及提交记录；未读论文全文、未检查原始数据或复跑方法。该文为预印本，实验结论待进一步验证。",
+          "url": "https://arxiv.org/abs/2612.01742",
+          "publisher": "HUME 作者团队 / arXiv",
+          "publishedAt": "2026-12-01T13:03:43Z",
+          "category": "research",
+          "tags": [
+            "符号发现",
+            "科研智能体",
+            "行为建模"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-02T11:06:55Z"
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-01T23:11:32.454Z"
+  "updatedAt": "2026-12-02T11:08:06.844Z"
 }
