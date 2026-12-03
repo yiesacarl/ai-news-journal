@@ -192,7 +192,198 @@
           "importance": 3
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-03T11:02:07Z",
+      "searchCount": 51,
+      "collectionWindow": {
+        "start": "2026-11-30T11:00:00Z",
+        "end": "2026-12-03T11:02:07Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "molmoweb2-open-visual-agents-20261202",
+          "title": "Ai2 开放 MolmoWeb 2，将真实网页强化学习与拒答训练一起公开",
+          "summary": "Ai2 发布4B至27B的三档视觉网页智能体，开放权重、训练数据、数据生成与评测代码。模型先接受两阶段监督训练，再在真实网站异步强化学习；27B模型在团队评测中，Online-Mind2Web成功率由64.8%提高到75.3%。这些结果使用模型裁判，网站状态和判分方式会影响比较，不能直接当作任意业务流程的可靠性。",
+          "whyItMatters": "解读：公开训练配方与浏览轨迹，让开发者能研究长流程网页操作如何改进，并分别检查任务完成与安全拒答。",
+          "context": "原文发布日期：2026-12-02（未给出时分）。读取范围：Ai2 官方博客全文，含训练、拒答消融及评测限制；未通读技术报告或运行模型。指标为发布方测试结果。",
+          "url": "https://allenai.org/blog/molmoweb2",
+          "publisher": "Allen Institute for AI（Ai2）",
+          "publishedAt": "2026-12-02",
+          "category": "opensource",
+          "tags": [
+            "网页智能体",
+            "强化学习",
+            "可复现工具"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-03T11:02:07Z"
+        },
+        {
+          "id": "ai-robot-vdw-heterostructures-20261201",
+          "title": "山西大学等团队用 AI 机器人堆叠二维材料，并测量魔角器件超导行为",
+          "summary": "Nature Sensors 论文介绍结合机器视觉、精密运动与温控的二维材料组装系统，并利用操作记录开展强化学习。作者解读称，约200小时组装100个封装双层石墨烯结构；另有44次魔角转移尝试，16个器件经过筛选和加工完成毫开尔文测量，其中9个表现出超导行为。后一个比例针对完成测量的器件，不能理解为全部制造尝试的成功率。",
+          "whyItMatters": "解读：将精细手工步骤转成带过程记录的自动实验，有助于提高材料研究的重复性，扩大可探索的结构范围。",
+          "context": "近期精选补充。论文发表：2026-12-01；作者解读发表：2026-12-02。读取范围：论文摘要及山西大学作者 Zheng Vitto Han 的研究解读全文；未通读方法、补充材料或复核原始测量。作者解读：https://communities.springernature.com/posts/a-spinning-jenny-for-van-der-waals-heterostructures?channel_id=behind-the-paper 。",
+          "url": "https://www.nature.com/articles/s44460-026-00144-x",
+          "publisher": "山西大学等团队 / Nature Sensors",
+          "publishedAt": "2026-12-01",
+          "category": "research",
+          "tags": [
+            "国内科研",
+            "AI材料",
+            "机器人实验"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-03T11:02:07Z"
+        },
+        {
+          "id": "linkee-os-v1-release-20261201",
+          "title": "灵玑 OS 发布 V1.0，围绕软件接入、组织记忆与多智能体协同建设底座",
+          "summary": "北京通明湖信息技术应用创新中心在12月1日大会发布灵玑 OS V1.0，并推进白皮书、联合实验室和社区建设。发布内容聚焦存量软件接入、组织记忆、安全边界、算力协同与功能扩展；它定位于基础操作系统之上的智能体公共支撑层。插件和智能体市场仍有后续建设计划，本次发布不等于全部生态功能已经可用。",
+          "whyItMatters": "解读：企业智能体落地需要连接已有软件，并统一管理记忆和权限。这类公共底座是否可用，最终仍需通过公开实现和实际场景验证。",
+          "context": "近期精选补充。事件日期：2026-12-01；所链报道发布于2026-12-02 09:54北京时间。读取范围：政府门户报道全文、通明湖中心官网及官方大会议程；未审计源码、开源许可或验证部署。官网记录显示框架此前已亮相，本条仅记录V1.0发布，不称项目首次出现。",
+          "url": "https://www.beijing.gov.cn/ywdt/yaowen/202612/t20261202_4962264.html",
+          "publisher": "北京市人民政府门户网站（来源：人民网）",
+          "publishedAt": "2026-12-02T09:54:00+08:00",
+          "category": "product",
+          "tags": [
+            "国内资讯",
+            "灵玑OS",
+            "多智能体"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-03T11:02:07Z"
+        },
+        {
+          "id": "claude-aws-onpremises-20261202",
+          "title": "Claude 可经 AWS AI Factories 部署到客户机房，由 AWS 建设与运维",
+          "summary": "Anthropic 公布 Claude 经 AWS AI Factories 本地部署的方式：客户提供机房、电力和冷却，AWS 建设并运营专用基础设施，通过 Amazon Bedrock 提供模型。公告称推理及输入输出留在客户机房，但仅在获批地区提供，部分模型的可用性因地区而异。这属于托管基础设施部署，不是开放模型权重供任意离线安装。",
+          "whyItMatters": "解读：对有数据驻留要求的机构，选择开始从云区域扩展到自有机房；同时仍需明确服务商运维权限和具体部署范围。",
+          "context": "原文发布日期：2026-12-02。读取范围：Anthropic 官方产品公告正文及地区限制说明；未核查客户合同、安全审计或实际部署。公告未给出统一价格或所有地区可用清单。",
+          "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+          "publisher": "Anthropic",
+          "publishedAt": "2026-12-02",
+          "category": "product",
+          "tags": [
+            "企业AI",
+            "本地部署",
+            "数据驻留"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-03T11:02:07Z"
+        },
+        {
+          "id": "meta-unlabeled-ai-recommendations-20261202",
+          "title": "Meta 收紧逼真 AI 内容推荐资格，可补充披露或申请复核",
+          "summary": "Meta 在12月2日的规则更新中表示，Instagram和Facebook将开始限制未标注的逼真AI内容进入推荐，部分发布此类内容的账号也可能受影响。收到通知后，创作者可补充AI使用披露，或在认为判定有误时申请复核。适用范围包括逼真图像、视频及音频；公司同时承认，无法标出所有AI生成内容。",
+          "whyItMatters": "解读：内容来源披露正直接影响分发资格。创作者需要关注标注与申诉流程，读者也不能将没有标签视为真人创作证明。",
+          "context": "本次实质更新：2026-12-02 08:00太平洋标准时间，即16:00 UTC。读取范围：Meta 官方规则页本次更新段落及历史规则背景，并对照 TechCrunch 报道；未测试平台实际判定与申诉结果。链接初建于2024年，记录的是2026年的规则变更。",
+          "url": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
+          "publisher": "Meta",
+          "publishedAt": "2026-12-02T16:00:00Z",
+          "category": "policy",
+          "tags": [
+            "内容标注",
+            "平台治理",
+            "生成式AI"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-03T11:02:07Z"
+        },
+        {
+          "id": "perplexity-autonomous-attack-postmortem-20261202",
+          "title": "Perplexity 公开自主 AI 攻击复盘，强调基础访问控制与持续监测",
+          "summary": "Perplexity 在12月2日公开此前数周攻击活动的复盘：攻击者使用自主智能体寻找云端及模型服务凭据，并不断更换账号和探测路径。公司称自身访问控制阻止了针对内部服务、客户数据和凭据的尝试；从暴露的攻击工作区还发现其他目标，并通知相关团队。对其他公司的影响主要来自攻击智能体记录，Perplexity未在第三方系统验证所得凭据。",
+          "whyItMatters": "解读：事件提供了持续自动探测与防守响应的具体案例，也表明基础权限隔离和连接目标校验仍是关键防线。",
+          "context": "披露日期：2026-12-02；攻击发生于2026年10月下旬至11月上旬。读取范围：官方技术复盘全文，含时间线、控制措施和范围限制，并读取 TechCrunch 报道交叉核对披露背景；公司陈述及其他受害者影响未经独立取证确认。",
+          "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+          "publisher": "Perplexity",
+          "publishedAt": "2026-12-02",
+          "category": "policy",
+          "tags": [
+            "智能体安全",
+            "网络安全",
+            "事件复盘"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-03T11:02:07Z"
+        },
+        {
+          "id": "profluent-design-studio-20261201",
+          "title": "Profluent 开放蛋白质设计工具研究预览，用实验反馈做多目标后训练",
+          "summary": "Profluent 推出 Design Studio 研究预览，让科研团队提供蛋白序列、目标性质或已有测量表，审核设计流程后开展实验，再把结果反馈给模型。公司同时披露六类蛋白的两轮设计实验，以实验测量对模型进行多目标后训练。相关比较针对活性、稳定性等实验指标，不能据此认定新设计具有优于已批准药物的临床效果。",
+          "whyItMatters": "解读：从一次性生成序列转向利用实验反馈持续优化，可能让模型更贴近各实验室自己的测定方法；研究预览也提供了外部评估入口。",
+          "context": "近期精选补充。原文发布日期：2026-12-01。读取范围：公司官网发布摘要及其 Business Wire 官方完整新闻稿，含实验范围和预览方式；未读新生物预印本全文、未申请服务或复现实验。结果为发布方报告，模型并未因此被证实已开放权重。",
+          "url": "https://www.profluent.bio/media/profluent-launches-design-studio-an-autopilot-for-protein-engineering",
+          "publisher": "Profluent",
+          "publishedAt": "2026-12-01",
+          "category": "research",
+          "tags": [
+            "蛋白质设计",
+            "AI科学",
+            "实验反馈"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-03T11:02:07Z"
+        },
+        {
+          "id": "amazon-discovery-labs-20261201",
+          "title": "Amazon 承诺最多1亿美元建设 Discovery Labs，联手 Lila 做材料实验",
+          "summary": "Amazon 宣布 Discovery Labs 计划，承诺投入最多1亿美元，与 Lila Sciences 的AI和机器人实验室合作。首批方向包括数据中心冷却、低碳燃料、包装涂层及量子材料缺陷，并把真实使用条件下的稳定性和可制造性纳入目标。面向其他公司、在其自有AWS账户内运行的服务路径仍在建设，初始可用时间计划为2027年下半年。",
+          "whyItMatters": "解读：把大规模实际需求与自动实验结合，为AI材料发现提供了从实验室指标走向工程验证的场景；资金承诺仍需后续成果检验。",
+          "context": "近期精选补充。原文发布日期：2026-12-01。读取范围：Amazon 官方新闻稿全文，含初始研究任务与外部服务时间表；未见本计划已完成的材料成果或独立效果评估。“最多”是投入上限，不是已支出金额。",
+          "url": "https://press.aboutamazon.com/2026/12/amazon-launches-discovery-labs-to-find-new-materials-faster",
+          "publisher": "Amazon",
+          "publishedAt": "2026-12-01",
+          "category": "business",
+          "tags": [
+            "AI材料",
+            "自动实验室",
+            "科研投入"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-03T11:02:07Z"
+        },
+        {
+          "id": "green-ci-swallowed-errors-20261201",
+          "title": "Green CI 研究：消除告警、测试变绿，仍可能保留异常处理缺陷",
+          "summary": "一项预印本用隐藏测试检查代码智能体是否遵守文档约定的异常传播行为。真实代码任务中的七种智能体，在原有CI下有9.7%至51.5%的陷阱仍吞掉应抛出的异常；增加文档审查回合能降低该类错误，但也增加工具调用。研究针对特定构造的异常处理问题，不能把比例泛化为所有代码修复的失败率。",
+          "whyItMatters": "解读：团队接受自动修复时，除了告警消失，还应直接测试文档描述的错误路径。这提供了比单看CI通过更具体的检查方法。",
+          "context": "近期精选补充。论文首发：2026-12-01 18:54:17 UTC。读取范围：arXiv 摘要、研究范围说明及提交记录；未读45页正文与附加资源、未运行代码。该文为预印本，比例保留其陷阱测试条件。",
+          "url": "https://arxiv.org/abs/2612.02421",
+          "publisher": "Xiaobo Chen、Yan Mo、Sihong He / arXiv",
+          "publishedAt": "2026-12-01T18:54:17Z",
+          "category": "research",
+          "tags": [
+            "代码智能体",
+            "软件测试",
+            "可靠性"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-03T11:02:07Z"
+        },
+        {
+          "id": "quantum-mechanics-autoformalisation-20261201",
+          "title": "研究用智能体形式化量子力学教材，显式区分物理公设与数学推导",
+          "summary": "研究者提出由智能体规划、编写、审查和修复Lean 4库的流程，并用知识图谱协调任务。作者报告，在指定范围内完成 Nielsen 与 Chuang 教材509个条目中的505个形式化项目，随后用于研究论文与定理。形式检查能够约束已编码的推导，却不能自动保证原文语义、公设选择与现实物理完全对应；这些报告仍待独立复核。",
+          "whyItMatters": "解读：为AI生成的物理推导增加可检查的假设层，可能帮助定位隐含前提与数学错误，是科研工具链的一条具体方向。",
+          "context": "近期精选补充。论文首发：2026-12-01 18:11:44 UTC。读取范围：arXiv 摘要及提交记录；未读论文全文、未构建Lean库，也未独立核验作者所称的教材错误修正。该文为预印本。",
+          "url": "https://arxiv.org/abs/2612.02353",
+          "publisher": "Weichen Winston Yin 等 / arXiv",
+          "publishedAt": "2026-12-01T18:11:44Z",
+          "category": "research",
+          "tags": [
+            "量子物理",
+            "形式化验证",
+            "科研智能体"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-03T11:02:07Z"
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-02T23:12:32.447Z"
+  "updatedAt": "2026-12-03T11:02:25.865Z"
 }
