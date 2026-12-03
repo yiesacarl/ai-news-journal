@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-03T23:07:50Z",
+      "searchCount": 34,
+      "collectionWindow": {
+        "start": "2026-11-30T23:03:00Z",
+        "end": "2026-12-03T23:07:50Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "google-medgemma2-20261203",
+          "title": "Google发布MedGemma 2，加入医疗工具调用与带来源的回答",
+          "summary": "Google发布基于Gemma 4的MedGemma 2，提供E4B和26B MoE两种规模。新能力围绕病历检索、医疗计算、来源引用等多步骤工作流；开发者可按服务器或端侧需求适配，模型本身并非可直接用于诊疗的成品。",
+          "whyItMatters": "医疗AI的实用性取决于能否查询更新中的记录、调用工具并核对依据，开放模型让这些环节更便于独立测试。",
+          "context": "原文发布：2026-12-03，仅标日期。已读Google Research公告的工具调用、部署、评测与免责声明，并核对官方模型卡的规模和发布记录（https://developers.google.com/health-ai-developer-foundations/medgemma/model-card）。26B为总参数规模，每词元约激活4B；端侧量化与全精度需求不同。评测来自公开及内部去标识数据，不代表已完成具体临床用途的安全验证。未下载权重或运行。解读：入选理由是工作流能力与可适配性，不能把基准提升当作诊断有效性证明。",
+          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+          "publisher": "Google Research",
+          "publishedAt": "2026-12-03",
+          "retrievedAt": "2026-12-03T23:07:50Z",
+          "category": "product",
+          "tags": [
+            "医疗AI",
+            "工具调用",
+            "开放权重"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "paddleocr-vl18-release-20261203",
+          "title": "PaddleOCR-VL 1.8开放：把版面矫正、阅读顺序和长尾文字一起改进",
+          "summary": "PaddleOCR项目12月3日公布VL 1.8，保持0.9B识别模型与两阶段设计，引入PP-DocLayoutV4：直接预测四边形区域、估计页面变形，并联合局部与全局关系恢复阅读顺序。识别训练侧补充生僻字、少数民族文字、复杂表格与公式。",
+          "whyItMatters": "扫描件、手机拍照和复杂文档的错误常来自布局与顺序，改进完整解析管线对知识库和科研文献处理更有实际价值。",
+          "context": "仓库发布记录：2026-12-03；技术报告v1提交：2026-12-02T17:32:17Z。已读原仓库README发布说明，以及论文摘要、评测设置、结果来源说明和结论（https://arxiv.org/abs/2612.04209），未安装或复测。作者报告OmniDocBench v1.6综合分97.44，该分综合文本、公式与表格指标，不是整页无误率；对照混有公开榜单与本地评测，内部块级评测与完整页面评测配置不同。解读：可按真实版式测试新管线，不应把单个综合分视为所有文档准确率。",
+          "url": "https://github.com/PaddlePaddle/PaddleOCR",
+          "publisher": "PaddlePaddle / PaddleOCR",
+          "publishedAt": "2026-12-03",
+          "retrievedAt": "2026-12-03T23:07:50Z",
+          "category": "opensource",
+          "tags": [
+            "中国AI",
+            "文档解析",
+            "可复现工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "aikido-series-c-20261203",
+          "title": "Aikido宣布3.7亿美元C轮，继续投入从发现漏洞到修复的自动化",
+          "summary": "Aikido Security宣布以40亿美元估值完成3.7亿美元C轮融资，资金将用于团队扩充、企业云基础设施、终端及员工安全等方向。公司强调把代码、云与运行时信息放到同一平台，缩短漏洞发现到修复上线之间的时间。",
+          "whyItMatters": "AI降低漏洞发现成本后，验证补丁、部署修复与治理审批成为同样重要的工程环节，这笔融资体现了对完整修复流程的投入。",
+          "context": "公司原文发布：2026-12-03。已读融资公告正文，并阅读交易顾问Clifford Chance同日公告，交叉核对金额、估值与PSG Equity领投信息（https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-aikido-security-on-us370-million-series-c-fundraising.html）。这是参与方披露，未审计融资文件；自主修复属于产品方向，未独立验证其全面效果。计划明年扩员不写成已实现人数。解读：投入规模不等于修复正确性，落地仍需明确验证与权限边界。",
+          "url": "https://www.aikido.dev/blog/funding-series-c",
+          "publisher": "Aikido Security",
+          "publishedAt": "2026-12-03",
+          "retrievedAt": "2026-12-03T23:07:50Z",
+          "category": "business",
+          "tags": [
+            "融资",
+            "网络安全",
+            "自动修复"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "pqc-joint-statements-20261202",
+          "title": "美国机构与八家科技公司呼吁加速密码迁移，同时称不存在即时广泛威胁",
+          "summary": "ONCD、NSA与CISA发布联合声明，称AI企业近期披露的发现影响部分在用密码技术，但其当前评估并非即时且广泛的威胁。Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI和Oracle另发联合声明，支持尽快迁移至NIST后量子密码标准。",
+          "whyItMatters": "企业需要把密码资产盘点与迁移纳入工程计划，同时避免把未公开的研究进展误传为现行加密已被普遍攻破。",
+          "context": "近期精选补充。政府声明与科技公司声明均发布于2026-12-02，仅标日期。已读政府联合声明全文，并读OpenAI承载的八家公司声明全文交叉核对（https://openai.com/index/joint-statement-post-quantum-cryptography/）。披露未给出具体攻击算法、受影响参数或可复现攻击，故不推断RSA-2048等标准已被攻破；也不把本次声明与此前某篇格密码论文自动等同。解读：迁移紧迫性与当前可实施攻击范围是两件需要分别核验的事。",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+          "publisher": "ONCD / NSA / CISA",
+          "publishedAt": "2026-12-02",
+          "retrievedAt": "2026-12-03T23:07:50Z",
+          "category": "policy",
+          "tags": [
+            "近期精选补充",
+            "密码迁移",
+            "AI安全"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "crashtral-full-vehicle-2612-04257",
+          "title": "Crashtral用大规模仿真预训练加速整车正面碰撞建模，适用工况仍有限",
+          "summary": "Crashtral研究以约5.5万次整车碰撞仿真构建数据集，其中约4万次用于预训练，通过多尺度Transformer学习不同车辆设计的响应，再用少量新仿真适配更细网格或新车型。研究将通用预训练思路带入高成本工程计算。",
+          "whyItMatters": "若能迁移到企业自己的车辆与求解器数据，预训练可能减少新设计所需的昂贵仿真量，值得工程团队检查复现条件。",
+          "context": "近期精选补充。arXiv v1提交：2026-12-02T18:02:05Z。已读摘要、数据工况与验证、数据局限及适配结果说明，未通读所有附录或复现。全部数据为56.3公里/小时正面撞刚性墙，基车型多为十年以上的简化公开模型，不含电动车，各设计变体未逐一实车验证。文中18倍数据效率对应特定细网格位移误差目标及学习曲线比较，不是所有车型的求解加速比。解读：这是仿真代理模型进展，不能替代整车安全认证或实车碰撞验证。",
+          "url": "https://arxiv.org/abs/2612.04257",
+          "publisher": "arXiv（Crashtral团队）",
+          "publishedAt": "2026-12-02T18:02:05Z",
+          "retrievedAt": "2026-12-03T23:07:50Z",
+          "category": "research",
+          "tags": [
+            "近期精选补充",
+            "科学计算",
+            "工程仿真"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "fantasticml-expert-benchmark-2612-03329",
+          "title": "FantasticML由领域专家核验48项研究任务，区分基准改进与原创突破",
+          "summary": "FantasticML将48个活跃机器学习研究问题放入统一评测环境，重现已有方法，并让至少两名相关领域专家参与每个任务。作者报告智能体在多数任务上改进了基准成绩，但专家审阅发现，领先方案多为现有技术的组合，深层机制创新仍较少。",
+          "whyItMatters": "科研智能体需要可靠的比较对象与防投机评分，专家如何判断结果比单纯的“超过人类”标题更有参考价值。",
+          "context": "近期精选补充。arXiv v1提交：2026-12-02T07:38:38Z。已读摘要、结果、行为分析及讨论和结论，未审计全部48项任务、代码或附录。成绩来自固定代码可编辑范围、计算预算和评测设置；作者报告45项任务至少一个智能体超过重现的人类方法基线，不代表已在45个领域完成全新发现。部分行为标注由模型完成，推理轨迹可能经过改写。解读：该研究提供评估科研增量的具体框架，开放科学问题的定义能力仍不能由固定任务分数替代。",
+          "url": "https://arxiv.org/abs/2612.03329",
+          "publisher": "arXiv（FantasticML团队）",
+          "publishedAt": "2026-12-02T07:38:38Z",
+          "retrievedAt": "2026-12-03T23:07:50Z",
+          "category": "research",
+          "tags": [
+            "近期精选补充",
+            "科研智能体",
+            "评测可靠性"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "openai-foundation-frontier-for-all-20261203",
+          "title": "OpenAI基金会承诺1亿美元，结合驻场工程师与资助支持公益组织",
+          "summary": "OpenAI Foundation推出Frontier for All，承诺投入1亿美元，将两年期驻场工程师、技术能力资助与专家协作结合。首批邀请30家组织承接Fellows，组织负责最终聘用决定及日常工作方向；技术资助初期围绕入选承接方开展。",
+          "whyItMatters": "公益AI落地的瓶颈不仅是模型访问，还包括能持续维护系统的团队与基础设施，这一计划把支持延伸到组织能力。",
+          "context": "原文发布：2026-12-03，仅标日期。已读基金会公告全文的三类支持、首批范围与申请说明。1亿美元为项目承诺，不是已拨付总额；预计支持数百家组织属于规划，首批30家与未来扩展范围分开记录。案例中的用户覆盖与参与提升为发布方及受助方叙述，未作独立因果验证。解读：可关注后续资助分配、工程成果与公开评估，不能仅凭投入规模推断社会成效。",
+          "url": "https://openaifoundation.org/news/introducing-frontier-for-all",
+          "publisher": "OpenAI Foundation",
+          "publishedAt": "2026-12-03",
+          "retrievedAt": "2026-12-03T23:07:50Z",
+          "category": "community",
+          "tags": [
+            "公益AI",
+            "技术人才",
+            "能力建设"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "eu-nudification-ban-effective-20261202",
+          "title": "欧盟宣布非自愿色情深伪工具禁令开始适用，并向平台索取信息",
+          "summary": "欧盟委员会宣布，自12月2日起，《AI法案》有关生成非自愿露骨及私密内容、以及儿童性虐待材料的相关AI系统禁令开始适用。委员会同时依据《数字服务法》向Google Play、Apple App Store、Google Search与Meta索取相关传播风险及缓解措施信息。",
+          "whyItMatters": "生成工具、应用分发与搜索传播同时进入监管视野，平台需要区分风险调查、禁令适用与已经作出的执法决定。",
+          "context": "近期精选补充。委员会原文发布及最近更新均为2026-12-02，禁令适用日期另行明确为同日。已读原新闻稿全文，未逐条审阅法规整合文本或征求意见指南草案。信息请求不等于已认定某家平台违法；草案反馈期限为2027-01-08，草案不写成最终解释。解读：本条报道官方宣布的执行进展，不构成对具体产品适用范围的个案判断。",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+          "publisher": "欧盟委员会",
+          "publishedAt": "2026-12-02",
+          "retrievedAt": "2026-12-03T23:07:50Z",
+          "category": "policy",
+          "tags": [
+            "近期精选补充",
+            "深度伪造",
+            "平台治理"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "embodiverse-benchmark-2612-04362",
+          "title": "EmbodiVerse覆盖143种具身形态，把传感器与执行器故障纳入评测",
+          "summary": "EmbodiVerse提出1000项任务、143种具身形态的仿真基准，覆盖操控与移动，并测试配置文件缺失、传感器故障及执行器故障下的适应。作者观察到模型对不同形态的理解，但精确接触控制、连续稳定与安全恢复仍是瓶颈。",
+          "whyItMatters": "跨形态理解与真实闭环执行并不等同，加入故障条件有助于发现理想设置下不明显的脆弱性。",
+          "context": "近期精选补充。arXiv v1提交：2026-12-02T18:59:55Z。已读摘要、讨论、局限和结论，未执行基准或核验所有资产。评测只在仿真完成，部分物理交互使用启发式近似；模型推理时仿真暂停，因此未验证真实连续环境下的推理延迟影响。解读：覆盖范围扩大有助于比较，不能由此推断同样成绩能迁移到实体机器人。",
+          "url": "https://arxiv.org/abs/2612.04362",
+          "publisher": "arXiv（EmbodiVerse团队）",
+          "publishedAt": "2026-12-02T18:59:55Z",
+          "retrievedAt": "2026-12-03T23:07:50Z",
+          "category": "research",
+          "tags": [
+            "近期精选补充",
+            "具身智能",
+            "故障适应"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "diffusionpond-few-step-rl-2612-03900",
+          "title": "DiffusionPOND直接优化少步生成器，减少强化学习后再蒸馏的依赖",
+          "summary": "DiffusionPOND把在线生成样本按黑盒奖励划分为正负分布，通过分布匹配提高少步图像及视频生成的奖励表现。方法不要求奖励可微或显式策略似然，作者在多个模型规模与生成方式上报告实验结果。",
+          "whyItMatters": "少步生成降低采样成本，但蒸馏可能损失奖励优化收益，直接优化少步模型为生成系统提供另一条训练路线。",
+          "context": "近期精选补充。arXiv v1提交：2026-12-02T14:18:52Z。已读摘要、视频实验的奖励、训练、评测条件及结论，未读全部推导或复现。Wan2.1-T2V-1.3B实验在4次函数评估、81帧及指定提示集下得到VBench 84.25；该分不是通用视频正确率。更大模型部分比较使用Gemini裁判，奖励与裁判局限仍需考虑。“不依赖教师”针对该在线RL阶段，不能理解为初始化模型从未经过蒸馏。解读：收益需连同训练成本、基础模型与评估口径比较。",
+          "url": "https://arxiv.org/abs/2612.03900",
+          "publisher": "arXiv（Zhenglin Cheng等）",
+          "publishedAt": "2026-12-02T14:18:52Z",
+          "retrievedAt": "2026-12-03T23:07:50Z",
+          "category": "research",
+          "tags": [
+            "近期精选补充",
+            "生成模型",
+            "强化学习"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-03T23:07:50.281Z"
+}
