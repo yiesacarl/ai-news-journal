@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-04T23:05:00Z",
+      "searchCount": 32,
+      "collectionWindow": {
+        "start": "2026-12-01T22:59:44Z",
+        "end": "2026-12-04T23:05:00Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "codex-cloud-terminal-0174-20261204",
+          "title": "Codex CLI支持从终端启动Cloud会话，并统一查看本地与云端任务",
+          "summary": "Codex CLI 0.174.0加入codex --cloud与云端会话恢复入口，可为新会话选择环境，并记住项目的环境选择。Agent Command Center可同时浏览本地与已连接的Cloud任务；断线恢复、只读权限保留与沙箱路径处理也有修正。",
+          "whyItMatters": "混合使用终端与云端的开发者可以减少任务切换成本；会话恢复与权限保持直接影响长任务的可用性。",
+          "context": "原发布记录：2026-12-04T02:05:06Z，读取时为正式版而非预发布。已读官方GitHub Release的New Features、Bug Fixes、Documentation和Chores，未逐项审计完整提交列表或安装运行。侧边任务列表布局需要启用features.tui_workspace；云端入口仍依赖有效连接与环境权限，不能由此推断任意本地任务都会自动转入云端。解读：这是工作流入口与可靠性更新，不是模型能力升级。",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+          "publisher": "OpenAI / Codex",
+          "publishedAt": "2026-12-04T02:05:06Z",
+          "retrievedAt": "2026-12-04T23:05:00Z",
+          "category": "opensource",
+          "tags": [
+            "开发工具",
+            "云端会话",
+            "权限保持"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "tensorlean-kernel-verification-2612-05654",
+          "title": "TensorLean公开GPU内核验证方法，在PTX层检查竞态、终止与数值正确性",
+          "summary": "TensorLean把GPU内核编译后的PTX与张量级规格比较，结合Lean 4语义、SMT求解和浮点误差界推断进行形式化验证。论文评估2078个内核实例，作者报告证明1180个实例正确，并在其余部分发现66种此前未知的正确性缺陷。",
+          "whyItMatters": "训练与推理底层内核的静默错误难以靠普通测试穷尽，公开规格与机械化证明为检查优化代码提供了另一条路线。",
+          "context": "近期精选补充。arXiv v1提交：2026-12-03T13:13:12Z。已读摘要、局限与后续工作，并读原仓库README的发布范围及缺陷表开头（https://github.com/TensorLean/TensorLean），未运行证明或逐项核对缺陷修复。证明以规格前提成立为条件，当前限单GPU、确定性函数和受支持PTX控制流；不覆盖多GPU通信、随机采样或整个训练流水线。66为论文内核缺陷种类，不是66个内核实例；仓库另含编译器缺陷，口径不混用。解读：验证通过不等于所有输入调用都符合前提，无法证明也不必然意味着存在错误。",
+          "url": "https://arxiv.org/abs/2612.05654",
+          "publisher": "arXiv / TensorLean团队",
+          "publishedAt": "2026-12-03T13:13:12Z",
+          "retrievedAt": "2026-12-04T23:05:00Z",
+          "category": "opensource",
+          "tags": [
+            "近期精选补充",
+            "形式化验证",
+            "GPU内核"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "dream-folding-bench-2612-05675",
+          "title": "Dream-Folding-Bench评估编码智能体折叠蛋白质，数据库与模板影响显著",
+          "summary": "Dream-Folding-Bench让12种编码智能体在固定预算下从序列预测全原子结构，不允许调用或训练辅助神经网络。作者比较有无序列、结构数据库的设置：最强受测智能体的平均GDT_TS分别为56.9与24.1，拥有近似结构模板时收益尤其明显。",
+          "whyItMatters": "把“智能体会折叠蛋白质”拆成资源可用性与目标难度，有助于判断进展来自检索、模板使用还是对全新结构的推断。",
+          "context": "近期精选补充。arXiv v1提交：2026-12-03T13:26:12Z。已读摘要、任务设置、实验配置及结论，未复现或审计全部目标。实验覆盖53个CASP16目标、75个评估单元，每次会话3小时和一个物理CPU核心；开放书设置仍无互联网，PDB资源按目标发布日期限制。56.9为结构相似性分数而非成功率；无匹配模板时，智能体均分仍明显落后AlphaFold 3。解读：不能把特定模板条件下的接近表现外推为全面替代专用折叠模型。",
+          "url": "https://arxiv.org/abs/2612.05675",
+          "publisher": "arXiv（Tong Zheng等）",
+          "publishedAt": "2026-12-03T13:26:12Z",
+          "retrievedAt": "2026-12-04T23:05:00Z",
+          "category": "research",
+          "tags": [
+            "近期精选补充",
+            "蛋白质结构",
+            "科研智能体"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "prismguard-stateful-safety-2612-06137",
+          "title": "PrismGuard把安全监测拆成状态、风险信号与规则，披露端到端延迟边界",
+          "summary": "PrismGuard分别维护用户目标限制与带来源的执行状态，再对待执行工具调用同时评分多个安全问题，交由确定性规则决定是否拦截。作者在离线与闭环智能体基准中报告攻击成功率和误报改善，并测试冻结监测器添加新风险问题。",
+          "whyItMatters": "长任务中的早期限制容易在截断上下文时丢失，显式保存目标与证据来源有助于研究监测器究竟依据什么判断。",
+          "context": "近期精选补充。arXiv v1提交：2026-12-03T17:38:23Z。已读摘要、局限及未来工作，未通读所有实验表或复现。约140毫秒仅为Guard评分等待时间，同步状态压缩每次5.76至7.94秒且主导端到端延迟，异步调度评测仍属后续工作。状态跟踪器可能漏掉限制或混淆来源；门控只覆盖暴露的工具边界，不覆盖所有自然语言输出。解读：模块评分快不等于整个安全流程低延迟，改进也不构成防提示注入的绝对保证。",
+          "url": "https://arxiv.org/abs/2612.06137",
+          "publisher": "arXiv（PrismGuard团队）",
+          "publishedAt": "2026-12-03T17:38:23Z",
+          "retrievedAt": "2026-12-04T23:05:00Z",
+          "category": "research",
+          "tags": [
+            "近期精选补充",
+            "智能体安全",
+            "状态管理"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "cognition-funding-78b-20261203",
+          "title": "Cognition宣布逾30亿美元融资，继续投入Devin协作与软件安全",
+          "summary": "Cognition宣布以780亿美元估值获得超过30亿美元融资，由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures与Avenir领投。公司将多智能体协作和软件安全列为两项主要投入方向，并披露约五分之一的Devin会话涉及安全工作。",
+          "whyItMatters": "编码智能体的商业投入正延伸到持续维护与漏洞处理，资金流向值得与实际部署、验证和维护成本一起观察。",
+          "context": "近期精选补充。公司公告发布：2026-12-03，仅标日期。已读公司公告全文，并阅读SiliconANGLE同日原报道，交叉核对融资额、估值和领投方（https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/）。收入run-rate与使用占比为公司自报，未经财务审计，不等于全年已确认收入；客户效率与投资回报宣传未作为普遍效果引用。解读：融资体现投入预期，不证明智能体可在所有软件工程任务上可靠替代人员。",
+          "url": "https://cognition.com/blog/cognition-at-78b",
+          "publisher": "Cognition",
+          "publishedAt": "2026-12-03",
+          "retrievedAt": "2026-12-04T23:05:00Z",
+          "category": "business",
+          "tags": [
+            "近期精选补充",
+            "融资",
+            "软件工程"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "baseten-series-g-20261203",
+          "title": "Baseten完成30亿美元G轮，两批融资估值分别为260亿与300亿美元",
+          "summary": "Baseten宣布完成Sands Capital与Altimeter Capital领投的30亿美元G轮，分两批以260亿美元和300亿美元估值募集。公司计划扩展推理平台、算力覆盖，以及企业市场和驻场工程团队，产品覆盖模型路由、后训练与隔离智能体执行。",
+          "whyItMatters": "开放权重模型进入生产后，推理调度、训练反馈与隔离执行需要共同运维，基础设施投入反映了这类持续交付需求。",
+          "context": "近期精选补充。投资方General Atlantic转载的公司原始新闻稿发布于2026-12-03。已读该新闻稿全文，并读Bloomberg Law可见报道导语，交叉核对金额、两批估值及领投方（https://news.bloomberglaw.com/private-equity/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai）；Bloomberg余文受订阅限制。公司增长、可靠性和客户效果为发布方声明，未独立验证，也不把两批融资都写成同一估值。解读：应以具体工作负载检查成本与服务边界，资金规模不能替代性能验证。",
+          "url": "https://www.generalatlantic.com/media-article/baseten-raises-3-billion-to-help-companies-build-durable-intelligence/",
+          "publisher": "Baseten / General Atlantic",
+          "publishedAt": "2026-12-03",
+          "retrievedAt": "2026-12-04T23:05:00Z",
+          "category": "business",
+          "tags": [
+            "近期精选补充",
+            "融资",
+            "推理基础设施"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "dumfries-house-principles-20261204",
+          "title": "Ditchley发布以人为中心的AI原则，强调审慎、问责与公平分担",
+          "summary": "Ditchley Foundation发布Dumfries House Principles，回应AI发展中的人类尊严、环境影响、前沿风险和责任归属问题。框架源于9月会议后的持续讨论，科技公司、政府、学术与社会组织代表参与相关交流。",
+          "whyItMatters": "AI能力快速变化时，明确问责、测试与人类价值边界有助于讨论如何把宽泛承诺落实为可检查的实践。",
+          "context": "原文发布：2026-12-04，仅标日期。已读Ditchley官方发布说明全文，未读取外链原则完整文本、未观看接待活动录像。发布方明确其目标不是规定一套监管制度，故本条不将其写成新法律、强制标准或所有参加企业均已实施的约束。解读：后续应观察参与方如何落实并接受检验，原则发布本身不代表风险已获控制。",
+          "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
+          "publisher": "Ditchley Foundation",
+          "publishedAt": "2026-12-04",
+          "retrievedAt": "2026-12-04T23:05:00Z",
+          "category": "policy",
+          "tags": [
+            "AI治理",
+            "人类问责",
+            "自愿原则"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "salesforce-sov-omni-mini-20261203",
+          "title": "Salesforce开放SOV-Omni-1-Mini，让语音直接进入工具调用流程",
+          "summary": "Salesforce发布Apache 2.0许可的SOV-Omni-1-Mini，将语音编码器与Gemma 4 31B结合，输出文字回复或结构化工具调用。模型面向英文语音任务与多轮客服工作流，部署方可选用独立语音合成模型生成声音。",
+          "whyItMatters": "保留音频输入并在自有环境运行，为需要控制语音数据与工具权限的团队提供了可检查的模型选择。",
+          "context": "近期精选补充。官方Hugging Face公告发布：2026-12-03。已读公告全文与模型卡的规模、输入输出及限制（https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini），未下载或运行。模型不直接生成语音，也非全双工；多语言及全双工版本为后续计划。公告的τ-Voice 2.0与模型卡列出的Sierra τ-Voice不是同一评测口径，故不混合分数或据此宣称全面领先。解读：完整语音助手仍依赖周边会话、合成与执行框架。",
+          "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+          "publisher": "Salesforce Missionforce Sovereign AI",
+          "publishedAt": "2026-12-03",
+          "retrievedAt": "2026-12-04T23:05:00Z",
+          "category": "opensource",
+          "tags": [
+            "近期精选补充",
+            "语音智能体",
+            "开放权重"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "google-pillowfort-20261203",
+          "title": "Google Labs推出Pillowfort，可在游戏画布上圈画修改并导出项目",
+          "summary": "Pillowfort是基于Gemini 4的实验性网页游戏创作工具，可从想法、草图或已有作品混编开始生成2D与3D游戏，暂停试玩后直接在画面上圈画或标注意见。创作者可分享试玩链接，也可将完整项目导出为ZIP继续开发。",
+          "whyItMatters": "把自然语言、画面反馈与可导出工程放在同一迭代流程，能帮助检查游戏生成工具是否支持持续编辑而不只是一次性演示。",
+          "context": "近期精选补充。官方公告发布：2026-12-03，仅标日期。已读Google Labs公告正文的创作流程、导出与开放范围，未登录试玩或核验生成工程。首批面向美国、印度、日本等七国18岁以上用户，其他地区进入候补名单；直接发布到Playground仍为未来数月的计划。解读：项目导出便于后续维护，但不能由此推断生成游戏的质量、资产许可或商业可用性已获保证。",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "publisher": "Google Labs",
+          "publishedAt": "2026-12-03",
+          "retrievedAt": "2026-12-04T23:05:00Z",
+          "category": "product",
+          "tags": [
+            "近期精选补充",
+            "游戏创作",
+            "可编辑工程"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "probformer-uncertainty-2612-05810",
+          "title": "ProbFormer以辅助不确定性状态分析生成图像与视频，无需额外训练",
+          "summary": "ProbFormer将词元表征建模为以原始确定性表征为中心的高斯变量，近似传播其方差，提供局部不稳定性信号。研究探索用这些信号细化图像、视频并增加生成多样性，同时保持原模型的确定性计算路径。",
+          "whyItMatters": "生成画面的局部伪影往往难以从整体分数定位，不确定性辅助状态提供了更细粒度的检查与调整方向。",
+          "context": "近期精选补充。arXiv v1提交：2026-12-03T14:31:53Z。已读摘要、不确定性传播方法与附录局限，未逐项审阅实验或复现。传播使用一阶近似及对角协方差等假设，不是精确概率推断；无需额外训练也不等于没有推理开销。作者承认方法依赖基础模型能力，不能补偿系统性错误。解读：不确定性与视觉伪影的对应不应泛化为事实正确性或安全性置信度。",
+          "url": "https://arxiv.org/abs/2612.05810",
+          "publisher": "arXiv（Hyunsoo Lee等）",
+          "publishedAt": "2026-12-03T14:31:53Z",
+          "retrievedAt": "2026-12-04T23:05:00Z",
+          "category": "research",
+          "tags": [
+            "近期精选补充",
+            "生成模型",
+            "不确定性"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-04T23:05:00.636Z"
+}
