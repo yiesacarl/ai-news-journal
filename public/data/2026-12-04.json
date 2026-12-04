@@ -192,7 +192,198 @@
           "importance": 3
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-04T11:04:13Z",
+      "searchCount": 44,
+      "collectionWindow": {
+        "start": "2026-12-01T11:00:00Z",
+        "end": "2026-12-04T11:04:13Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "qwen4-35b-a3b-release-20261204",
+          "title": "千问开放 Qwen4-35B-A3B，原生支持图像、视频与百万上下文",
+          "summary": "千问发布 Qwen4 系列可下载模型 Qwen4-35B-A3B，采用线性与稀疏注意力混合架构，支持文本、图像和视频输入及原生百万词元上下文，权重按Apache 2.0许可提供。模型卡列出约350亿主干参数，另有约200亿n-gram嵌入和20亿MTP参数，因此名称中的35B并不是全部权重规模。实际部署资源还取决于量化、上下文和推理框架。",
+          "whyItMatters": "解读：开放权重及多种运行时支持，给长文档、多模态分析和自建智能体提供了可检查的新底座；评估时应同时计算完整存储与缓存成本。",
+          "context": "原文发布：2026-12-04，日期由官方仓库News核对。读取范围：官方模型卡全文、Qwen4仓库README及Hugging Face集成文章；未下载、运行或复测榜单。参数按官方模型卡口径分项记录，不把主干规模当作总存储量。",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "publisher": "阿里巴巴 Qwen团队",
+          "publishedAt": "2026-12-04",
+          "category": "opensource",
+          "tags": [
+            "中国AI",
+            "开放权重",
+            "多模态"
+          ],
+          "importance": 5,
+          "retrievedAt": "2026-12-04T11:04:13Z"
+        },
+        {
+          "id": "minimax-m4-release-20261204",
+          "title": "MiniMax 披露 M4 与异构算力设计，服务已可用、权重仍待发布",
+          "summary": "MiniMax公布M4：总参数2.74万亿、每词元激活660亿，支持百万词元上下文。官方重点介绍稀疏注意力MSA2与MFlashKV，将大部分KV缓存转移到SSD，并通过预取配合不同芯片部署。模型已提供API和MiniMax Code入口；仓库仍写明权重即将发布，官网称需先完成安全评估，不能按“已可下载的开放模型”理解。",
+          "whyItMatters": "解读：在显存受限条件下联合设计模型与存储，是国产算力适配值得关注的路径；实际收益仍需要相同硬件与任务下的独立比较。",
+          "context": "官方研究文章及IR索引标为2026-12-04；服务于12月3日已开始提供。读取范围：官方M4博客全文、IR发布索引及原仓库README；未读技术报告PDF全文或复测性能。厂商跨芯片吞吐比较没有当作通用实测结论；权重状态以读取时仓库说明为准。",
+          "url": "https://www.minimax.io/blog/m4",
+          "publisher": "MiniMax",
+          "publishedAt": "2026-12-04",
+          "category": "product",
+          "tags": [
+            "中国AI",
+            "混合专家",
+            "算力效率"
+          ],
+          "importance": 5,
+          "retrievedAt": "2026-12-04T11:04:13Z"
+        },
+        {
+          "id": "molmo3-spatial-models-20261203",
+          "title": "Ai2 发布 Molmo 3，统一空间定位、分割与三维几何理解",
+          "summary": "Ai2推出4B和8B的Molmo 3视觉语言模型，支持深度、表面方向、多视角点对应、分割掩码及三维框等输出。官方报告其在多类空间任务上提高表现，长视频任务则略有下降。博客宣布开放权重、数据与训练实现，但实际GitHub仓库仍标注“Code coming soon”；本条不将计划中的代码开放写成已经完整交付。",
+          "whyItMatters": "解读：从描述画面转向输出可用于几何处理的位置和掩码，为机器人及三维重建研究提供了更具体的模型接口。",
+          "context": "原文发布日期：2026-12-03。读取范围：Ai2博客全文及allenai/molmo3仓库README；未通读技术报告或运行权重。机器人比较为将模型用作策略骨干的仿真测试，不等于实体机器人效果；新基准和结果主要来自发布方。",
+          "url": "https://allenai.org/blog/molmo3",
+          "publisher": "Allen Institute for AI（Ai2）",
+          "publishedAt": "2026-12-03",
+          "category": "research",
+          "tags": [
+            "空间智能",
+            "视觉语言模型",
+            "开放权重"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-04T11:04:13Z"
+        },
+        {
+          "id": "mai-transcribe25-20261203",
+          "title": "微软发布 MAI Transcribe 2.5，扩展术语提示与说话人归属识别",
+          "summary": "微软发布MAI Transcribe 2.5，覆盖65种语言，支持最多一万个偏置关键词，并改进词级时间戳和说话人归属。公司报告其在FLEURS测试中，64种语言的平均逐样本词错误率为4.5%；塞尔维亚语因文字系统输出差异未纳入该平均值。服务提供公开预览，复杂会议中的实际表现仍需用目标音频测试。",
+          "whyItMatters": "解读：专业词汇和“谁说了什么”会直接影响会议检索与行动项提取；词错误率和说话人归属应分别核验。",
+          "context": "原文发布日期：2026-12-03。读取范围：Microsoft AI公告全文及Azure官方预览说明；未调用服务、未独立复测。FLEURS均值范围与65种语言支持数不同；速度、吞吐及部分误差改善为微软报告，不作为所有音频的保证。",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "publisher": "Microsoft AI",
+          "publishedAt": "2026-12-03",
+          "category": "product",
+          "tags": [
+            "语音识别",
+            "多语言",
+            "会议转写"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-04T11:04:13Z"
+        },
+        {
+          "id": "meituan-aide-practice-20261203",
+          "title": "美团公开 AIDE 数据研发实践，把业务确认与平台权限校验分开",
+          "summary": "美团技术团队披露AIDE的数据研发流程：把表结构、依赖、权限与操作前置条件封装为工具，连接需求澄清、设计、开发、测试与上线。方案及关键变更保留人工确认，权限与执行状态由平台验证；写操作超时后先查询状态，再决定是否重试。历史经验可辅助理解业务，但不能替代当前权限和资产事实。",
+          "whyItMatters": "解读：这类具体工程边界，比单独展示生成SQL更有助于团队建设可追踪、可恢复的数据智能体。",
+          "context": "原文发布日期：2026-12-03。读取范围：美团官方文章的背景、架构、交付校验、有限重试和知识治理章节；未审计内部系统或复测效果。文章整理自QCon分享，记录的是实践披露，不写成当天首次部署或对外开源。",
+          "url": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
+          "publisher": "美团技术团队",
+          "publishedAt": "2026-12-03",
+          "category": "community",
+          "tags": [
+            "中国AI",
+            "数据研发",
+            "工程实践"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-04T11:04:13Z"
+        },
+        {
+          "id": "anthropic-logic-bug-review-20261202",
+          "title": "Anthropic 比较逻辑缺陷发现方法，简单代码审查在特定测试中领先",
+          "summary": "Anthropic以21个历史逻辑缺陷比较多种LLM辅助方法。在不提供缺陷线索的条件下，Claude Mythos 5的智能体代码审查累计重现11个，测试中的模糊测试与符号执行组合均未重现。每种方法对每个缺陷运行三次，成绩是合并发现数；部分模型可能记得旧缺陷，不能将该结果概括为所有漏洞场景下审查都优于传统工具。",
+          "whyItMatters": "解读：逻辑错误常不会触发崩溃，模型推断程序应遵守的规则可能补足工具盲区；研究也提示应检查是否真正需要复杂的固定流程。",
+          "context": "近期精选补充。原文发布日期：2026-12-02。读取范围：Anthropic原文引言、历史缺陷测试方法、评分及结果和记忆污染分析；未独立运行、未逐一审计新漏洞案例。基准来自SQLite、zstd、brotli及image-png的旧版本，结论保留模型、预算和三次合并口径。",
+          "url": "https://www.anthropic.com/research/finding-logic-bugs",
+          "publisher": "Anthropic Frontier Red Team",
+          "publishedAt": "2026-12-02",
+          "category": "research",
+          "tags": [
+            "代码审查",
+            "逻辑缺陷",
+            "AI安全"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-04T11:04:13Z"
+        },
+        {
+          "id": "evipilot-evidence-training-261205163",
+          "title": "EviPilot 从静态视觉问答训练证据使用，再测试闭环具身任务迁移",
+          "summary": "EviPilot研究通过持久化Python工作区，让视觉语言模型调用感知工具、保存中间结果并根据执行反馈修订计算。训练主要结合固定图像问答的监督学习和可验证答案奖励，再在VIGIL与EmbodiedBench测试迁移；作者报告相对同一工具框架下的基础模型有所改进。这里的闭环验证为基准环境，尚不能推导实体机器人部署效果。",
+          "whyItMatters": "解读：若视觉证据获取策略能从静态任务迁移到交互环境，可能减少部分后训练阶段对昂贵环境采样的依赖。",
+          "context": "近期精选补充。arXiv首发：2026-12-03 07:41:55 UTC。读取范围：原论文摘要及提交记录；未读全文、检查训练数据或复跑。论文报告的无模拟器采样指主要后训练迁移设置，另有在VIGIL训练任务上继续强化学习的实验，二者不混为一谈。",
+          "url": "https://arxiv.org/abs/2612.05163",
+          "publisher": "Zhe Hu等 / arXiv",
+          "publishedAt": "2026-12-03T07:41:55Z",
+          "category": "research",
+          "tags": [
+            "具身智能",
+            "工具调用",
+            "训练迁移"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-04T11:04:13Z"
+        },
+        {
+          "id": "quantum-automated-learning-20261203",
+          "title": "清华等团队提出量子自动学习，将训练转为量子态制备",
+          "summary": "Nature Communications提前公开一项已接受研究：将训练数据编码为酉操作，以迭代量子态演化替代变分参数的梯度优化。作者在明确假设下证明向损失全局最小值对应状态收敛，并以图像和量子数据的数值模拟展示可行性。这是带条件的理论与模拟结果，尚非大型量子硬件上已实现的通用训练优势。",
+          "whyItMatters": "解读：绕开梯度估计为量子机器学习提供了另一种训练框架，后续关键是检查其假设、资源成本及硬件实现。",
+          "context": "原文发表：2026-12-03。读取范围：期刊页面摘要、作者机构与提前公开状态；未读完整PDF、补充证明或复现实验。作者机构包括清华大学与上海期智研究院等；不将有条件收敛证明泛化为任意数据均能高效求解。",
+          "url": "https://www.nature.com/articles/s41467-026-79780-3",
+          "publisher": "清华大学等团队 / Nature Communications",
+          "publishedAt": "2026-12-03",
+          "category": "research",
+          "tags": [
+            "国内科研",
+            "量子机器学习",
+            "科学计算"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-04T11:04:13Z"
+        },
+        {
+          "id": "lai-release-equation-20261203",
+          "title": "药物释放建模研究生成可读候选方程，并明确高拟合分数的适用边界",
+          "summary": "一项研究结合机制特征、XGBoost与符号回归，预测长效注射制剂在不同时间点的累计释放比例。XGBoost在随机划分测量点时达到R² 0.9862，但留出完整释放曲线或药物—聚合物组合后精度下降；显式符号方程的R²为0.5449。研究将方程定位为待独立验证的候选表达，不能把高分当作新配方预测性能或机制证明。",
+          "whyItMatters": "解读：同时报告数据划分与可解释方程的精度代价，有助于区分对已有曲线的插值和真正的配方外推。",
+          "context": "原文发表：2026-12-03，为已接受论文的提前公开版本。读取范围：期刊页面摘要及版本说明；未读完整方法、数据或复跑。预测对象为释放曲线，不是临床疗效；SHAP等解释呈现模型关联，未建立释放机制的因果证据。",
+          "url": "https://www.nature.com/articles/s41598-026-82943-3",
+          "publisher": "Kamal Y. Thajudeen等 / Scientific Reports",
+          "publishedAt": "2026-12-03",
+          "category": "research",
+          "tags": [
+            "AI制药",
+            "符号回归",
+            "评测方法"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-04T11:04:13Z"
+        },
+        {
+          "id": "method-security-seriesb-20261203",
+          "title": "Method Security 宣布1.4亿美元 B轮，扩大安全平台与驻场团队",
+          "summary": "Method Security创始人宣布，公司以14亿美元估值完成1.4亿美元B轮融资，由Elad Gil与Thrive Capital领投，资金用于平台建设和驻场工程团队扩充。公司强调由客户决定系统部署位置、操作对象与允许行为，并将AI用于受控压力测试、修复及威胁排查。这是参与方披露的融资和产品方向，不等于独立验证的防御成效。",
+          "whyItMatters": "解读：AI安全投入正从单次扫描工具扩展到客户可控制的持续运行系统，部署权限和工程交付成为竞争重点。",
+          "context": "原文发布日期：2026-12-03。读取范围：创始人融资公告全文；未审计融资文件或测试平台。融资规模不代表安全效果，客户覆盖与能力范围属于公司自述。",
+          "url": "https://www.method.security/blog/series-b",
+          "publisher": "Method Security",
+          "publishedAt": "2026-12-03",
+          "category": "business",
+          "tags": [
+            "融资",
+            "网络安全",
+            "企业AI"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-04T11:04:13Z"
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-03T23:07:50.281Z"
+  "updatedAt": "2026-12-04T11:04:41.213Z"
 }
