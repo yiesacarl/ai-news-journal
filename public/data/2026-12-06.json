@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-06",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-05T23:05:59Z",
+      "searchCount": 29,
+      "collectionWindow": {
+        "start": "2026-12-02T23:01:19Z",
+        "end": "2026-12-05T23:05:59Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "openai-anthropic-crypto-followup-20261205",
+          "title": "OpenAI与Anthropic说明密码学发现边界，将自身迁移目标提前至2027年上半年",
+          "summary": "两家公司进一步披露，未发布模型发现的弱点与此前公开的格密码论文无关，也不影响NIST后量子标准。双方称将自身系统的迁移提前至2027年上半年，关键系统更早完成，并加强内部及商业模型的相关防护。",
+          "whyItMatters": "这是此前迁移倡议之后的实质补充：明确区分两类研究、给出自身时间表，并说明披露与访问限制。",
+          "context": "原文发布：2026-12-05，仅标日期。已读联合声明全文，并读Reuters经The Guardian刊载的同日完整报道交叉核对迁移时间和防护措施（https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards）。发现发生于此前数月，不是当天才发现；方法和准确时间线仍未公开，不能推断某个具体算法或参数已被攻破。声明称对公众不构成立即威胁，不等于所有未来风险消失。解读：本条收录新披露及时间表，不重复12月2日倡议本身。",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "publisher": "OpenAI / Anthropic",
+          "publishedAt": "2026-12-05",
+          "retrievedAt": "2026-12-05T23:05:59Z",
+          "category": "policy",
+          "tags": [
+            "密码迁移",
+            "风险披露",
+            "AI安全"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "anthropic-loss-pacing-20261204",
+          "title": "Anthropic公开预训练损失曲线，主张用多项指标衡量前沿能力与风险",
+          "summary": "Jared Kaplan公开Anthropic损失趋势，分析单靠预训练损失设定发展门槛的局限：它难以反映后训练能力提升，可受训练和测量选择影响，还可能把投入转向强化学习。文章建议结合整体能力、监测规避和AI加速研发程度等指标。",
+          "whyItMatters": "把可预测的训练指标与实际能力、安全测量分开，有助于避免把一条损失曲线直接当作统一能力榜或监管刻度。",
+          "context": "近期精选补充。官方文章发布：2026-12-04。已读正文及图注、建议部分，未提取图中坐标或复测内部评估。两家公司损失数据集与单位不同，曲线高度不能横向比较；Anthropic能力图中自家模型使用内部设置，对照模型使用公开设置，也非严格同条件比较。文章对训练路线安全性的讨论属于作者基于有限观察提出的判断，并非因果结论。解读：新增价值在于数据披露和测量方法讨论，不能据此推断未发布模型的实际能力。",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "publisher": "Anthropic（Jared Kaplan）",
+          "publishedAt": "2026-12-04",
+          "retrievedAt": "2026-12-05T23:05:59Z",
+          "category": "research",
+          "tags": [
+            "近期精选补充",
+            "能力评估",
+            "透明度"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "openai-math-four-sphere-materials-20261204",
+          "title": "OpenAI新增六份四维流形数学手稿，反例主张仍需独立检验",
+          "summary": "OpenAI数学仓库12月4日新增六份相关手稿及证明材料，涉及异质四维球面、光滑纽结、Yamabe不变量与连通和。主手稿提出反驳光滑四维庞加莱猜想的构造；本期报道的是研究材料公开，不将其写成数学界已确认的定理。",
+          "whyItMatters": "公开源文件、手稿和形式化材料让外部研究者有条件检查推导与定义，也凸显“模型给出论证”与“结论获验证”的区别。",
+          "context": "近期精选补充。版本日期依据仓库history.md及单篇README：2026-12-04。已读仓库说明、更新记录、单篇README，并阅读177页主手稿前2页的摘要、引言与定理陈述；未通读六篇论文、核验推导或编译Lean库。仓库将输出定位为原始研究资料，承认部分结果可能有问题，材料含形式化文件不等于本期已验证顶层数学结论。解读：不能把四维光滑版本与已解决的三维庞加莱猜想混同，也不据此推断其他复杂性问题已解决。",
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/README.md",
+          "publisher": "OpenAI Math Release",
+          "publishedAt": "2026-12-04",
+          "retrievedAt": "2026-12-05T23:05:59Z",
+          "category": "research",
+          "tags": [
+            "近期精选补充",
+            "数学研究",
+            "待独立验证"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "agentic-geometric-perception-2612-06322",
+          "title": "几何感知研究让编码智能体按样本编写推理程序，而非固定调用流水线",
+          "summary": "Agentic Geometric Perception将现有视觉方法作为工具，让通用编码智能体为每组图像或视频编写、执行和调整程序。论文在相机与物体姿态、点跟踪、视图合成等12类任务中评估这种推理时搜索路线，无需任务专用训练。",
+          "whyItMatters": "不同画面可能需要不同证据与几何约束，动态组合方法为处理遮挡、透明表面和视角变化提供了可检查的研究方向。",
+          "context": "近期精选补充。arXiv v1提交：2026-12-03T18:59:57Z。已读摘要及未来工作中的算力分配、验证信号与专用化讨论，未复现或逐项审查16个评测设置。作者报告15个设置优于所列最强基线，属于其工具、模型与搜索预算下的结果。论文指出效果依赖基础模型，可靠验证信号不足时仍会失败，低延迟部署与蒸馏为后续方向。解读：不能把推理时较高计算预算下的准确性收益直接写成实时通用感知能力。",
+          "url": "https://arxiv.org/abs/2612.06322",
+          "publisher": "arXiv（Seokju Cho等）",
+          "publishedAt": "2026-12-03T18:59:57Z",
+          "retrievedAt": "2026-12-05T23:05:59Z",
+          "category": "research",
+          "tags": [
+            "近期精选补充",
+            "三维视觉",
+            "科研工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "flung-language-flow-2612-06003",
+          "title": "Black Forest Labs开放FLUNG研究模型，探索整块并行细化文本",
+          "summary": "FLUNG 8B以流匹配方式从头训练，在约一万亿文本词元上学习从噪声逐步细化128词元块，并提供非商业研究权重。论文比较语言流与离散扩散的并行解码表现，探索逐词自回归之外的语言生成路线。",
+          "whyItMatters": "并行文本生成需要同时衡量质量、计算和实际延迟，公开模型为研究训练方式与解码权衡提供了实验对象。",
+          "context": "近期精选补充。论文v1提交：2026-12-03T16:17:19Z；此处不把后续报道日期当作首发日。已读摘要、部分结果与模型卡的训练、采样和限制（https://huggingface.co/black-forest-labs/flung-8b），未运行。卡片标注7.9B参数、含嵌入9.0B，权重和代码为CC BY-NC 4.0，非商业及生产用途。最高6.5词元/前向计算依赖32步与提前停止，不是6.5倍实际吞吐；训练数据来源公开不等于随权重重新分发。解读：这是一项生成范式研究，不是即插即用的商用聊天替代品。",
+          "url": "https://arxiv.org/abs/2612.06003",
+          "publisher": "arXiv / Black Forest Labs",
+          "publishedAt": "2026-12-03T16:17:19Z",
+          "retrievedAt": "2026-12-05T23:05:59Z",
+          "category": "opensource",
+          "tags": [
+            "近期精选补充",
+            "语言流模型",
+            "非商业研究"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "sis-ai-evaluation-speech-20261205",
+          "title": "英国SIS负责人呼吁发布前独立评估、优先防御与人类问责",
+          "summary": "英国SIS负责人Blaise Metreweli在多哈论坛讲话中，向AI开发者提出三项要求：发布前开放独立测试、优先支持防御者，以及在重大后果的决策点保留人类责任。她也提出就危机热线、事件报告和测试评估保持国际对话。",
+          "whyItMatters": "公开讲话把独立评估访问与事件沟通机制放到安全合作议程，后续是否形成具体安排值得追踪。",
+          "context": "政府原文发布与讲话日期：2026-12-05。已读GOV.UK原文AI及相关国际合作段落、核对发布元数据，未观看现场录像。以上为官员公开呼吁与立场，不是已通过法规、已签署跨国协议或已证明的技术风险数量；讲话中的投资与预算比较未作独立统计核验，因此不引用。解读：测试访问和问责机制需用后续协议及实施情况评估，不能以讲话代替落地证据。",
+          "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+          "publisher": "英国政府 / Secret Intelligence Service",
+          "publishedAt": "2026-12-05",
+          "retrievedAt": "2026-12-05T23:05:59Z",
+          "category": "policy",
+          "tags": [
+            "独立评估",
+            "人类问责",
+            "国际合作"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "wbench-long-2612-05396",
+          "title": "WBench-Long把交互世界模型测试延长至一小时，检查转向和地点恢复",
+          "summary": "WBench-Long提供120个环境、840段第一视角导航会话，时长从一分钟到一小时。作者用相同动作脚本比较17款开放权重模型，观察到持续控制、长时间返回先前地点及模型重启后的记忆恢复仍存在明显困难。",
+          "whyItMatters": "短视频质量不能直接代表长时交互可靠性，固定指令和不同返回间隔有助于把画面连续与空间记忆分开测量。",
+          "context": "近期精选补充。arXiv v1提交：2026-12-03T10:08:36Z。已读摘要、局限，并读原仓库README的WBench-Long范围（https://github.com/meituan-longcat/WBench），未运行基准。场景为合成静态环境，不涵盖动态物体交互；返回指标主要衡量地点恢复而非精确视点一致，几何估计和视觉裁判均有误差。本条为Long新评测，不将同仓库较早WBench当作新发布。解读：结论应限于这些模型、脚本和测量条件。",
+          "url": "https://arxiv.org/abs/2612.05396",
+          "publisher": "arXiv / 美团LongCat团队",
+          "publishedAt": "2026-12-03T10:08:36Z",
+          "retrievedAt": "2026-12-05T23:05:59Z",
+          "category": "research",
+          "tags": [
+            "近期精选补充",
+            "世界模型",
+            "长时记忆"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "nethack-plus-2612-06161",
+          "title": "NetHack+加入存档分支与可调难度，为长任务智能体提供实验环境",
+          "summary": "NetHack+重构游戏环境，支持保存、恢复和分支探索，自定义观测与动作接口，并提供17项设置调整难度。论文还提出兼顾地下城深度和经验等级的BAL_min指标，减少只快速下潜却没有均衡成长的评分偏差。",
+          "whyItMatters": "可恢复环境允许控制起点与探索预算，研究者能更清楚地区分模型、接口和搜索策略分别带来多少收益。",
+          "context": "近期精选补充。arXiv v1提交：2026-12-03T17:48:01Z。已读摘要、讨论与结论，并读原仓库README（https://github.com/liujonathan24/NetHack-hub），未部署或运行。存档搜索与单次生命试验的资源条件不同，BAL_min百分值是进度评分而非通关率；全图可见与战争迷雾也不能混比。仓库示例依赖外部运行环境及凭据，公开代码不代表零成本运行。解读：游戏评测可帮助研究长时规划，但不能直接证明真实任务安全性。",
+          "url": "https://arxiv.org/abs/2612.06161",
+          "publisher": "arXiv（Jonathan Liu等）",
+          "publishedAt": "2026-12-03T17:48:01Z",
+          "retrievedAt": "2026-12-05T23:05:59Z",
+          "category": "opensource",
+          "tags": [
+            "近期精选补充",
+            "长任务评测",
+            "可复现环境"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "liteca-feature-cache-2612-06318",
+          "title": "LiteCa以低秩表示压缩扩散特征缓存，90%以上降幅针对缓存部分",
+          "summary": "LiteCa利用扩散Transformer调制参数的低秩结构构建紧凑缓存，并在推理时作误差修正。作者在图像和视频生成模型上测试不同缓存预算，报告相对模块级缓存显著减少持久特征存储，同时维持所测生成质量。",
+          "whyItMatters": "缓存加速可能转而受显存限制，单独压缩这部分状态为显存紧张的生成任务提供了另一种权衡方式。",
+          "context": "近期精选补充。arXiv v1提交：2026-12-03T18:59:52Z。已读摘要、实验设置、结果和局限，未复现。约90%—99%的降幅针对特征缓存，不是模型权重、总显存或整体成本；速度比较需区分缓存宿主与不跳步的完整推理。当前要求预测器对缓存特征为线性，修正系数仅在锚点估计；图像和视频配置、秩与跳步策略不同。解读：应同时测量总显存和实际延迟，不能从缓存压缩比推出同倍硬件节省。",
+          "url": "https://arxiv.org/abs/2612.06318",
+          "publisher": "arXiv（LiteCa团队）",
+          "publishedAt": "2026-12-03T18:59:52Z",
+          "retrievedAt": "2026-12-05T23:05:59Z",
+          "category": "research",
+          "tags": [
+            "近期精选补充",
+            "扩散模型",
+            "显存优化"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "self-reinforcing-creativity-2612-06302",
+          "title": "扩散创作研究用模型自身的新颖性信号微调，同时约束分布偏移",
+          "summary": "研究提出用模型内部导出的距离衡量生成结果相对原模型的偏离，以此奖励新颖样本，并用KL约束保持与原分布的联系。方法完成一次微调后采用普通采样，作者在二维分布、手写数字和文本生成图像中评估效果。",
+          "whyItMatters": "把新颖性目标与质量约束显式分开，有助于研究生成工具如何增加变化，同时避免仅凭主观示例宣称“更有创造力”。",
+          "context": "近期精选补充。arXiv v1提交：2026-12-03T18:58:47Z。已读摘要及量化评估、用户研究设置，未运行训练或审查全部示例。主比较涉及20类对象、每提示8张图；新颖性另以部分类别的分布距离衡量，人工比较为34人、16对样本。不同基线使用各自模型和提示配置，不能视为完全同条件的创造力排名。解读：分布偏离与人的创造力不是同义词，结果不证明审美或所有使用场景都改善。",
+          "url": "https://arxiv.org/abs/2612.06302",
+          "publisher": "arXiv（Maya Vishnevsky等）",
+          "publishedAt": "2026-12-03T18:58:47Z",
+          "retrievedAt": "2026-12-05T23:05:59Z",
+          "category": "research",
+          "tags": [
+            "近期精选补充",
+            "生成创作",
+            "评估方法"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-05T23:05:59.407Z"
+}
