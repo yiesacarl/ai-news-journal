@@ -192,7 +192,198 @@
           "importance": 3
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-05T11:06:51Z",
+      "searchCount": 24,
+      "collectionWindow": {
+        "start": "2026-12-02T11:02:36Z",
+        "end": "2026-12-05T11:06:51Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "openbmb-minicpm5-15b-a25b",
+          "title": "MiniCPM5开放15B端侧智能体模型，提供工具调用与部署指南",
+          "summary": "OpenBMB发布MiniCPM5-15B-A2.5B，采用15B总参数、2.5B激活参数的MoE架构，支持混合思考、524,288 token上下文和工具调用。仓库提供vLLM、SGLang及量化部署路径；最长上下文仍受设备内存约束。",
+          "whyItMatters": "解读：国内端侧模型把权重与接入方法一起公开，便于开发者检验本地工作流；总参数、激活参数与实际内存需求应分别评估。",
+          "context": "近期精选补充。仓库发布记录为2026-12-03；官方知识库记为12月4日，采用较早的仓库日期。已读README发布记录、模型规格、训练与部署段落；未下载权重、未运行评测，不沿用第三方的发布日期或排名推断。",
+          "url": "https://github.com/OpenBMB/MiniCPM",
+          "publisher": "OpenBMB",
+          "publishedAt": "2026-12-03",
+          "retrievedAt": "2026-12-05T11:06:51Z",
+          "category": "opensource",
+          "tags": [
+            "国内AI",
+            "端侧模型",
+            "工具调用"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "tencent-apexio-10-release",
+          "title": "腾讯开放Apexio分层具身框架，按需唤醒认知层以降低持续运行成本",
+          "summary": "腾讯Robotics X、福田实验室与混元团队公开Apexio代码及预训练权重，将常驻感知行动、按需认知和底层执行分开。作者四轮真实机器人任务报告95%成功率；相对每5秒轮询，Sys2每分钟输入token约减少74%。",
+          "whyItMatters": "解读：把高频控制与昂贵规划分层，为机器人持续运行提供可复核的工程方案；节省的是指定基线下的认知输入量，不能直接等同总能耗下降。",
+          "context": "近期精选补充。中文README记载代码与权重于2026-12-03发布。已读中英文README的架构、快速上手、结果及模型表；未读技术报告全文、未运行机器人。95%来自作者四轮任务测试，不代表任意开放环境成功率。",
+          "url": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/README_zh.md",
+          "publisher": "腾讯Robotics X／福田实验室／混元团队",
+          "publishedAt": "2026-12-03",
+          "retrievedAt": "2026-12-05T11:06:51Z",
+          "category": "opensource",
+          "tags": [
+            "国内AI",
+            "具身智能",
+            "机器人"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "google-commitment-tuning-garl",
+          "title": "Google提出commitment tuning，仅凭问答对训练推理模型",
+          "summary": "Google Research介绍用承诺参数q连接强化学习与对数似然目标，按样本成功概率放大训练梯度。GARL在无任务提示、无人工推理轨迹的冷启动问答实验中取得进展；实验覆盖Qwen 3 0.6B、8B及Gemma 4 E4B，尚未验证机器人或化学任务。",
+          "whyItMatters": "解读：这为缺少推理过程标注的训练提供另一条路径，也明确暴露冷启动速度与标签噪声鲁棒性的取舍。",
+          "context": "近期精选补充。官方文章发布日期2026-12-04，未标时分。已读研究博客正文、实验条件和图注；未读所链接论文全文或复现实验。博客中较大模型多为单次运行，结果不能泛化到所有模型。",
+          "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+          "publisher": "Google Research",
+          "publishedAt": "2026-12-04",
+          "retrievedAt": "2026-12-05T11:06:51Z",
+          "category": "research",
+          "tags": [
+            "后训练",
+            "推理模型",
+            "标注效率"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "ibm-cofrnets-open-release",
+          "title": "IBM开放CoFrNets，将连分数网络层接入PyTorch与生成模型实验",
+          "summary": "IBM发布CoFrNets仓库，提供可替换前馈层的PyTorch模块及函数拟合、表格和语言建模示例。官方介绍通过代数改写减少除法，并用重参数化改善稳定性；部分语言模型配置以较少参数达到有竞争力的结果。",
+          "whyItMatters": "解读：可直接试验的模块与示例，比单独宣称新架构更有复核价值；参数收益仍需在相同训练预算与任务下独立比较。",
+          "context": "近期精选补充。开源公告日期2026-12-04；连分数网络思想及部分论文早已存在，本条报道此次仓库开放。已读IBM公告正文与仓库README的实现、安装及示例说明；未运行代码，也未审阅全部论文。",
+          "url": "https://research.ibm.com/blog/ibm-is-open-sourcing-cofrnets",
+          "publisher": "IBM Research",
+          "publishedAt": "2026-12-04",
+          "retrievedAt": "2026-12-05T11:06:51Z",
+          "category": "opensource",
+          "tags": [
+            "神经网络架构",
+            "PyTorch",
+            "可复现工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "ibm-benign-steering-safety-externalities",
+          "title": "IBM与港中文研究发现：良性激活引导也可能削弱模型拒答边界",
+          "summary": "团队测试旨在改善真实性、推理、无害服从及JSON格式的激活引导，在Llama-2-7B-Chat、Llama-3-8B-Instruct与Gemma-7B-it上发现安全退化。攻击者仅通过黑盒提示交互；加入安全数据等缓解措施仍存在效用与成本取舍。",
+          "whyItMatters": "解读：推理时不改权重，并不意味着可以沿用原模型的安全评估；每种引导配置都应检查功能收益与副作用。",
+          "context": "近期精选补充。IBM研究解读发布于2026-12-04。已读官方正文的模型、攻击设置、机制分析与缓解段落；未读关联论文全文、未复现。结论针对受测模型和干预方法，不推断所有激活引导必然失效。",
+          "url": "https://research.ibm.com/blog/a-lightweight-way-to-steer-ai-models-carries-a-hidden-safety-cost",
+          "publisher": "IBM Research／香港中文大学",
+          "publishedAt": "2026-12-04",
+          "retrievedAt": "2026-12-05T11:06:51Z",
+          "category": "research",
+          "tags": [
+            "模型安全",
+            "激活引导",
+            "评测"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "notetaker-experiential-knowledge-261206319",
+          "title": "NoteTaker训练独立笔记模型，用后续任务结果学习保留哪些经验",
+          "summary": "NoteTaker先用教师生成的笔记更新做监督训练，再用后续任务奖励训练记忆更新策略。在AppWorld、ALFWorld和MiniGrid的40任务流中，固定Qwen3.5-9B解题、配合训练后的9B笔记模型，作者报告平均留出成功率由33.6%升至53.8%。",
+          "whyItMatters": "解读：研究把记忆价值放在能否帮助后续任务上衡量，为持续学习型智能体提供可检验的训练目标。",
+          "context": "近期精选补充。arXiv首版提交于2026-12-03T18:59:55Z。仅阅读摘要、作者信息与提交历史，未读论文全文、未审查训练材料或复现。上述提升属于论文指定基准和模型组合，不代表生产任务收益；摘要页未据此证明独立复现。",
+          "url": "https://arxiv.org/abs/2612.06319",
+          "publisher": "Tong Chen等／arXiv",
+          "publishedAt": "2026-12-03T18:59:55Z",
+          "retrievedAt": "2026-12-05T11:06:51Z",
+          "category": "research",
+          "tags": [
+            "智能体记忆",
+            "强化学习",
+            "研究精选"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "aws-iam-agent-workload-identity-preview",
+          "title": "AWS详解智能体与工作负载身份预览，以短期凭据连接权限和审计",
+          "summary": "AWS介绍IAM agent and workload identity预览，为EKS、AgentCore Runtime和Gateway上的工作负载分配身份。STS核验工作负载事实后签发短期凭据；SPIFFE标识可进入角色会话、JWT或X.509凭据，并用于访问策略与CloudTrail追踪。",
+          "whyItMatters": "解读：智能体规模扩大后，明确区分每个工作负载的权限与审计主体，有助于减少共享长期密钥带来的治理负担。",
+          "context": "近期精选补充。官方技术博客发布于2026-12-04，称能力于本周推出，不能把文章日期当作首次预览时刻。已读正文的支持范围、核心组件和身份签发流程；未创建AWS资源或实测权限配置，仍为预览能力。",
+          "url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
+          "publisher": "AWS Security Blog",
+          "publishedAt": "2026-12-04",
+          "retrievedAt": "2026-12-05T11:06:51Z",
+          "category": "product",
+          "tags": [
+            "智能体",
+            "身份与权限",
+            "云基础设施"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "claude-enterprise-file-checks-beta",
+          "title": "Claude Enterprise文件检查进入测试，可在部分上传文件存储前执行组织判定",
+          "summary": "Claude发布日志宣布Inference hooks文件检查beta。对覆盖范围内的claude.ai上传，组织安全服务可接收文件元数据、敏感标签及按配置发送的内容，返回允许或拒绝；启用相应执行设置后，拒绝的上传不会被存储或传给Claude。",
+          "whyItMatters": "解读：组织可把文件进入模型前的策略检查纳入现有安全流程，但应逐项核对覆盖范围和超时处理。",
+          "context": "近期精选补充。官方发布日志日期2026-12-04。已读当日日志与File checks文档的流程、覆盖及排除项；未测试企业组织配置。文档明确不是强制隔离边界，Files API、部分项目体验及转为文本的内容等不在完整覆盖之内。",
+          "url": "https://platform.claude.com/docs/en/manage-claude/inference-hooks-file-checks",
+          "publisher": "Anthropic／Claude Platform Docs",
+          "publishedAt": "2026-12-04",
+          "retrievedAt": "2026-12-05T11:06:51Z",
+          "category": "product",
+          "tags": [
+            "企业AI",
+            "文件安全",
+            "数据治理"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "multiverse-ash-robot-models",
+          "title": "Ash发布两款压缩机器人模型，展示8GB Jetson离线运行与仿真评测",
+          "summary": "Multiverse Computing基于π0.5推出Ash-Droid与Ash-Libero，分别约1.51B和1.46B参数，并公开下载入口。公司报告可在8GB Jetson Orin Nano Super离线运行；其官方基准代码复测中，Ash-Droid在MolmoSpaces九项任务平均成功率为30.8%，原DROID版本为20.5%。",
+          "whyItMatters": "解读：模型压缩与任务后训练结合，有望降低边缘机器人部署门槛；仿真成功率和设备运行能力仍需分开验证。",
+          "context": "近期精选补充。公司公告发布日期2026-12-04。已读正文的模型来源、参数、硬件条件、基准及可用性段落；未读技术文全文、未下载实测。比较由发布方执行，模型采用各自专用许可，不能把可下载等同无限制开源。",
+          "url": "https://multiversecomputing.com/resources/ash-first-optimized-model-physical-ai-robotics",
+          "publisher": "Multiverse Computing",
+          "publishedAt": "2026-12-04",
+          "retrievedAt": "2026-12-05T11:06:51Z",
+          "category": "product",
+          "tags": [
+            "机器人",
+            "模型压缩",
+            "边缘计算"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "museum-model-guided-virus-discovery-78789",
+          "title": "机器学习引导博物馆样本筛查，研究用既有馆藏补充病毒宿主知识",
+          "summary": "Nature Communications研究用蝙蝠宿主适宜性模型指导冷冻馆藏筛查。团队分别在1330份与491份组织样本中获得16条冠状病毒和3条副黏病毒序列，并确认三种预测冠状病毒宿主及一种预测副黏病毒宿主。结果展示模型选样与实际检测结合的科研流程。",
+          "whyItMatters": "解读：已有馆藏可与预测模型互补，用有限检测资源填补知识空白；发现序列与确认宿主并不等于证明对人传播风险。",
+          "context": "近期精选补充。期刊发布日期2026-12-04。已读摘要、发表信息及模型预测和样本选择的部分方法段落，未通读全文或补充材料。结果受馆藏可用性和筛查设计影响，不能据此估计总体病毒流行率。",
+          "url": "https://www.nature.com/articles/s41467-026-78789-y",
+          "publisher": "Nature Communications／Maya M. Juman等",
+          "publishedAt": "2026-12-04",
+          "retrievedAt": "2026-12-05T11:06:51Z",
+          "category": "research",
+          "tags": [
+            "AI科学发现",
+            "生态研究",
+            "机器学习"
+          ],
+          "importance": 4
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-04T23:05:00.636Z"
+  "updatedAt": "2026-12-05T11:08:06.980Z"
 }
