@@ -192,7 +192,198 @@
           "importance": 3
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-06T11:06:06Z",
+      "searchCount": 38,
+      "collectionWindow": {
+        "start": "2026-12-03T10:58:53Z",
+        "end": "2026-12-06T11:06:06Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "kr-moe-student-ai-joint-subscriptions-20261206",
+          "title": "韩国公布大学生AI共同订阅计划，拟于2027年3月启动",
+          "summary": "韩国教育部计划由大学组成联盟共同采购生成式AI付费服务，2027年政府预算约200亿韩元，学校配套分担。203所应答大学中有167所表达参与意愿；具体支持规模仍待申请、协商和合同确定。",
+          "whyItMatters": "解读：把个人订阅转为高校联合采购，为缩小AI使用机会差距提供了具体政策路径；参与意愿与正式获批应分别统计。",
+          "context": "原文网上公开时间为2026-12-06 09:00（韩国时间），附件另列12月4日分发及12月7日报纸刊发时间。已读教育部网页与所附HWPX新闻稿、项目概要全文。支持面向参与大学在校本科及研究生，不是今天起所有学生自动免费；预算不等于已支出。",
+          "url": "https://moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108000&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+          "publisher": "韩国教育部",
+          "publishedAt": "2026-12-06T09:00:00+09:00",
+          "retrievedAt": "2026-12-06T11:06:06Z",
+          "category": "policy",
+          "tags": [
+            "教育AI",
+            "公共投入",
+            "共同采购"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "minimax-finance-last-exam-20261205",
+          "title": "MiniMax发布Finance Last Exam，把金融工作流的关键红线纳入评分",
+          "summary": "MiniMax与约40名金融从业者共建FLE v1.0，覆盖28个长流程任务、1335项检查和89条硬性红线。发布方对8种模型的测试中，简短任务指令下的平均分由不设红线时49.8降至27.6；公开方法、脱敏任务介绍和榜单，原始可执行包仍私有。",
+          "whyItMatters": "解读：金融智能体需要交付互相一致的表格与报告，评分中的关键错误门槛比单项问答更贴近实际复核要求。",
+          "context": "近期精选补充。官方研究博客发布于2026-12-05，仅标日期。已读原文的任务构造、核心结果、评分表与材料公开范围，未运行评测或审阅全部任务。数字为发布方指定沙箱及评审设置下的结果，不是机构实际采用率，也不证明所有金融场景表现相同。",
+          "url": "https://www.minimax.io/blog/finance-last-exam",
+          "publisher": "MiniMax Financial Research Team",
+          "publishedAt": "2026-12-05",
+          "retrievedAt": "2026-12-06T11:06:06Z",
+          "category": "research",
+          "tags": [
+            "国内AI",
+            "金融智能体",
+            "评测方法"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "google-deepmind-formal-papers-paperlib-20261204",
+          "title": "DeepMind公开Formal Papers与PaperLib，提示机器检查仍需核对定义和公理",
+          "summary": "Google DeepMind仓库提供AI生成的Lean 4数学与计算机科学形式化材料，以及可复用的PaperLib。项目说明，部分文献结果以带标签的未证明公理承接，可用工具追踪依赖；即使证明通过内核检查，定义和定理表述仍可能偏离原论文。",
+          "whyItMatters": "解读：共享背景理论可降低形式化起步成本，显式追踪公理也让使用者更容易区分已检查的推导与仍依赖假设的部分。",
+          "context": "近期精选补充。仓库最早可见导入提交为2026-12-04T23:10:12Z，作为本次公开材料的版本日期，不是源论文发表日。已读官方README的说明、局限、构建与依赖检查段落，并核验提交记录；未编译或逐篇审查。不采用未经核算的论文总数或所谓纠错比例。",
+          "url": "https://github.com/google-deepmind/formal-papers",
+          "publisher": "Google DeepMind",
+          "publishedAt": "2026-12-04T23:10:12Z",
+          "retrievedAt": "2026-12-06T11:06:06Z",
+          "category": "opensource",
+          "tags": [
+            "数学形式化",
+            "Lean",
+            "可复现工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "pretrainbench-autonomous-pretraining-mats-20261205",
+          "title": "PreTrainBench评估从零预训练自动化，让智能体自主选择数据与架构",
+          "summary": "研究团队介绍PreTrainBench：给智能体固定计算预算，目标是从零训练尽可能好的基础语言模型，并允许自主选择数据、架构、规模、优化方法及实验与训练的资源分配。结果按未见文本预测和下游任务评估。",
+          "whyItMatters": "解读：把研究过程中的决策空间纳入评测，有助于区分遵循既定训练配方与自主开展预训练研究的能力。",
+          "context": "近期精选补充。MATS原始研究项目页列日期2026-12-05。已读该页摘要、作者和日期；项目主站访问失败，未读完整报告或排行榜，因此不采用具体GPU预算、模型排名及提速结论。本条仅概述作者公开的评测设计。",
+          "url": "https://www.matsprogram.org/research/pretrainbench",
+          "publisher": "MATS／Aniketh Garikaparthi等",
+          "publishedAt": "2026-12-05",
+          "retrievedAt": "2026-12-06T11:06:06Z",
+          "category": "research",
+          "tags": [
+            "AI科研智能体",
+            "预训练",
+            "评测设计"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "synthetic-augmentation-multilingual-sentiment-83420",
+          "title": "多语情感分类研究：合成数据收益取决于配置，F1提升可能来自阈值变化",
+          "summary": "研究在英语、韩语、孟加拉语、豪萨语和马拉雅拉姆语五个二分类数据集中，进行50次配对重复，比较真实数据、等量真实数据与混合合成数据。作者未发现跨语言稳定增益；部分F1提升在阈值校准后消失，验证集筛选策略仅带来有限的总体收益。",
+          "whyItMatters": "解读：合成数据评估应控制样本数量，并同时观察区分能力和决策阈值，避免把数量增加或阈值移动当成内容质量提升。",
+          "context": "原文发表于2026-12-06，仅标日期；出版商标为已接受、后续仍会编辑的早期版本。仅阅读原文摘要、作者和版本信息，未读PDF全文或复现。结论针对所测有限数据与二分类配置，不能推广为合成数据普遍无效。",
+          "url": "https://www.nature.com/articles/s41598-026-83420-7",
+          "publisher": "Scientific Reports／Jungyeol Ko等",
+          "publishedAt": "2026-12-06",
+          "retrievedAt": "2026-12-06T11:06:06Z",
+          "category": "research",
+          "tags": [
+            "合成数据",
+            "多语言",
+            "研究可靠性"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "ai-saxs-lipid-nanoparticle-02379",
+          "title": "AI-SAXS加速脂质纳米颗粒散射拟合，同时揭示结构反演的不唯一性",
+          "summary": "研究把核壳与随机场模型接入神经网络代理，构建可微分的小角X射线散射分析流程。作者报告前向模型计算成本约降低四个数量级；在合成数据和MC3脂质颗粒实验中，多组参数仍能拟合近乎相同的曲线，准确拟合并不等于唯一结构。",
+          "whyItMatters": "解读：学习式代理的价值不只在加速，还在于让多起点搜索和敏感性分析变得可行，从而展示哪些结构推断稳定、哪些仍有歧义。",
+          "context": "近期精选补充。期刊日期2026-12-05。已读摘要、引言及结果前部，并读作者AI-SAXS仓库README，确认论文代码指向aisaxs-poly与v1.0.0归档；未运行代码、未通读全文。成本降幅针对该前向计算，不代表完整研发流程同倍提速或药物效果改善。",
+          "url": "https://www.nature.com/articles/s41524-026-02379-1",
+          "publisher": "npj Computational Materials／Maria Bånkestad等",
+          "publishedAt": "2026-12-05",
+          "retrievedAt": "2026-12-06T11:06:06Z",
+          "category": "research",
+          "tags": [
+            "AI科学发现",
+            "散射分析",
+            "可复现研究"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "radar-kidney-screening-00223",
+          "title": "RADAR在3999人外部筛查数据中识别13例确诊肾癌，仍需进一步验证",
+          "summary": "Nature Health论文提出利用配对多期CT信息进行RADAR预训练，再从非增强CT检测肾脏病灶。在Yorkshire Kidney Screening Trial的3999名参与者外部验证中，作者报告检出全部13例病理确诊肾癌，特异度93.4%；成本和辐射减少则来自经济学模拟。",
+          "whyItMatters": "解读：外部筛查数据比仅在内部影像集上比较更接近应用问题，但确诊病例仍少，前瞻部署效果需要另行验证。",
+          "context": "近期精选补充。期刊发表日期2026-12-04。已读论文摘要、引言及结果前部的训练和内外部测试设计，未通读全文或复核原始影像。不把13例全部检出写成普遍100%准确率，亦不把模拟节省视为已实现的临床收益。",
+          "url": "https://www.nature.com/articles/s44360-026-00223-w",
+          "publisher": "Nature Health／William C. McGough等",
+          "publishedAt": "2026-12-04",
+          "retrievedAt": "2026-12-06T11:06:06Z",
+          "category": "research",
+          "tags": [
+            "医学影像AI",
+            "外部验证",
+            "科学应用"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "dp-bits-bounded-untrusted-guidance-261205556",
+          "title": "DP-Bits给不可信数据的提示设置比特预算，研究安全与任务效用的取舍",
+          "summary": "DP-Bits让规划智能体通过多选问题向读取模型索取信息，根据答案偏离预期的程度计费，为每个不可信来源设置比特预算。作者在AgentDojo与AgentDyn上评估这一受约束的信息通道，提出对提示影响的形式化界限，并观察不同模型和预算的任务效用。",
+          "whyItMatters": "解读：把外部信息对规划器的影响变成可限制的量，为提示注入防御提供了不同于自由文本提示过滤的研究方向。",
+          "context": "近期精选补充。arXiv首版提交2026-12-03T12:09:39Z，仍在本次72小时窗口内。仅读摘要及提交历史，未读证明、实验细节或复现。形式化保证属于作者协议与假设下的主张，不等同任意智能体、任意攻击下的零风险保证。",
+          "url": "https://arxiv.org/abs/2612.05556",
+          "publisher": "Nils Lukas、Tameem Bakr／arXiv",
+          "publishedAt": "2026-12-03T12:09:39Z",
+          "retrievedAt": "2026-12-06T11:06:06Z",
+          "category": "research",
+          "tags": [
+            "提示注入",
+            "智能体安全",
+            "信息边界"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "youtube-ai-music-subscription-policy-20261204",
+          "title": "YouTube调整AI音乐订阅分成，并推出歌声仿冒检测工具",
+          "summary": "YouTube宣布逐步将完全由AI生成的曲目排除出音乐订阅分成，并开始向艺人及其代表推出歌声相似性检测。参与艺人可决定是否请求删除匹配内容；平台同时称会降低低质AI曲目的推荐，并标记AI显著参与制作的歌曲。",
+          "whyItMatters": "解读：平台把收益分配、身份仿冒处理与内容发现分别调整，AI音乐产品和创作者需要逐项核对适用范围。",
+          "context": "近期精选补充。官方公告发布日期2026-12-04，仅标日期。已读公告全文，包括逐步推出措辞。订阅分成调整不等于平台全面禁止AI音乐或所有变现渠道关闭；未测试检测准确率，也未将分阶段推出写成已全量生效。",
+          "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+          "publisher": "YouTube Blog",
+          "publishedAt": "2026-12-04",
+          "retrievedAt": "2026-12-06T11:06:06Z",
+          "category": "policy",
+          "tags": [
+            "生成式音乐",
+            "创作者权益",
+            "平台规则"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "riingvo-angel-round-20261206",
+          "title": "蓝戒科技获千万级天使融资，计划将智能饰品数据接入AI陪伴服务",
+          "summary": "36氪／硬氪采访报道，Riingvo品牌所属蓝戒科技近期完成千万级人民币天使融资，投资方为希扬资本，资金拟用于研发、产能和AI能力建设。公司已推出智能戒指产品，创始人称后续将重点投入基于长期佩戴数据的算法与智能体体验。",
+          "whyItMatters": "解读：这一融资案例反映消费硬件向持续服务延伸的路线，后续值得检验的是AI服务交付、长期使用价值和数据授权实践。",
+          "context": "原始采访发表于2026-12-06 09:00（北京时间），交割日未披露。已在云端读取36氪正文、创始人问答和投资方陈述。融资依媒体原始采访归因，算法效果及AI陪伴属于公司规划，未取得独立验证，不将情绪监测宣传视作医疗诊断能力。",
+          "url": "https://www.36kr.com/p/4099771664581636",
+          "publisher": "36氪／硬氪",
+          "publishedAt": "2026-12-06T09:00:00+08:00",
+          "retrievedAt": "2026-12-06T11:06:06Z",
+          "category": "business",
+          "tags": [
+            "国内AI",
+            "智能穿戴",
+            "融资"
+          ],
+          "importance": 3
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-05T23:05:59.407Z"
+  "updatedAt": "2026-12-06T11:06:16.553Z"
 }
