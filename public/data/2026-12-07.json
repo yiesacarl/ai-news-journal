@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-06T23:14:55Z",
+      "searchCount": 44,
+      "collectionWindow": {
+        "start": "2026-12-03T23:02:29Z",
+        "end": "2026-12-06T23:14:55Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "amazon-chronos3-text-forecasting-20261204",
+          "title": "Chronos-3开放五档预测模型，把文字事件说明接入时序预测",
+          "summary": "Amazon发布Chronos-3，支持单变量、多变量及协变量预测，也能将节假日、运维计划等文字条件转为预测输入。新增聚合层可直接预测一段时间内的总量、最大值或最小值，权重采用Apache 2.0许可。",
+          "whyItMatters": "解读：把数字序列与业务事件连接起来，能减少手工构造特征的工作；公开权重和示例有助于研究者复核。",
+          "context": "近期精选补充。官方博客发布日期为2026-12-04，仓库README的News条目另标2026-12-06，分别记录，不把仓库日期代替公告日期。本次读取博客正文、评测图注及仓库README的模型表和使用示例，未运行模型。约30%误差下降是作者在其fev-text真实与模拟场景基准中加入文字上下文后的平均结果，不能外推至任意业务。文字先经LLM翻译为受限表达；示例使用Bedrock并需凭据，开放权重不代表该路径无服务成本。",
+          "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+          "publisher": "Amazon Science",
+          "publishedAt": "2026-12-04",
+          "retrievedAt": "2026-12-06T23:13:29Z",
+          "category": "product",
+          "tags": [
+            "时序预测",
+            "开放权重",
+            "可复现工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "fbi-agentic-intrusions-guidance-20261205",
+          "title": "FBI更新智能体攻击防护公告，强调短期凭据与快速遏制",
+          "summary": "FBI发布I-120526-PSA，称至少自2026年10月起观察到利用AI框架串联侦察、凭据滥用和数据外传的攻击。公告给出行为线索，建议减少互联网暴露面，使用短期、按任务限权的机器身份，并加快失陷凭据撤销和系统隔离。",
+          "whyItMatters": "解读：智能体安全需要同时处理工具权限、机器身份和响应速度，而不只是检查模型回答。",
+          "context": "近期精选补充。原文发布日期为2026-12-05，未标具体时刻；本次读取IC3公告的技术说明、指标使用注意事项及防护建议。攻击活动时间与公告日期不同；活动归因和规模依照FBI陈述，未获得独立取证数据。原文用SI命名相关工具，不据此认定已证明通用超智能。公告特别要求结合当前遥测核查历史IP指标，不能仅凭名单阻断共享或已重新分配的云地址。",
+          "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+          "publisher": "FBI / IC3",
+          "publishedAt": "2026-12-05",
+          "retrievedAt": "2026-12-06T23:13:29Z",
+          "category": "policy",
+          "tags": [
+            "智能体安全",
+            "网络防御",
+            "身份权限"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "bcacad-multicenter-breast-pathology-20261205",
+          "title": "BCaCAD把乳腺病理分区、分型与分级串联，开展七组外部验证",
+          "summary": "研究以病理基础模型构建BCaCAD，将上皮区域标注、肿瘤分型和分级接入同一流程。建模数据涉及994名患者，七组外部数据涉及1563名患者；另比较11名病理医生及AI辅助策略，报告辅助收益随任务和经验而变化。",
+          "whyItMatters": "解读：同时检查外部数据和人机协作，比仅报告切片分类分数更接近实际部署需要。",
+          "context": "近期精选补充。期刊原文发表于2026-12-05，为已接收的Article in Press。本次读取摘要、PDF的研究设计、主要结果、医生辅助比较及局限段落，未审阅全部补充数据。外部评估包含六组回顾性数据和一组前瞻性队列；医生对比使用选出的100名患者，不能与全部外部队列混为一谈。分级仍比分型困难，资深医生未一致获益；辅助策略的误诊下降主要来自模拟临床比较，不能写成已证实改善患者结局。",
+          "url": "https://www.nature.com/articles/s41467-026-79748-3",
+          "publisher": "Nature Communications",
+          "publishedAt": "2026-12-05",
+          "retrievedAt": "2026-12-06T23:13:29Z",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "数字病理",
+            "外部验证"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "emergent-weight-morphologies-20261206",
+          "title": "神经网络权重形态研究，从梯度更新推导周期性通道结构",
+          "summary": "研究借鉴凝聚态物理，将节点连接强度视为相互作用系统，推导训练中均匀权重状态失稳、形成通道结构的机制，并在多个小型网络与数据集上做数值检查。作者还分析了结构与网络表现及嵌入维度的关联。",
+          "whyItMatters": "解读：把“涌现”落到可测量的权重组织与明确假设上，为理解训练动态提供了可检验路径。",
+          "context": "原文发表于2026-12-06。本次读取HTML摘要、理论设定、主要结果、讨论及方法和代码可用性说明，未逐式复算或执行公开代码。推导主要针对低方差初始化的前馈ReLU网络，并讨论其他激活、多输出和卷积情形；实验有意使用较小网络与简单数据。对Transformer的推广仍是后续方向，不能据此声称解释了大型语言模型的新能力或意识。权重结构与性能有关联，也不等于普遍提高性能的因果证据。",
+          "url": "https://www.nature.com/articles/s41467-026-79714-z",
+          "publisher": "Nature Communications",
+          "publishedAt": "2026-12-06",
+          "retrievedAt": "2026-12-06T23:13:29Z",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "学习理论",
+            "训练动态"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "gaia-api026-resumable-agent-runtime-20261205",
+          "title": "GAIA 0.26重构智能体运行与记忆存储，加入等待后续答复的恢复机制",
+          "summary": "GAIA的api-v0.26.0发布说明列出破坏性架构变更：统一API进程、托管记忆嵌入及Postgres向量存储。智能体需要用户提供信息时可进入等待状态，再由实际答复或接入事件恢复同一任务；相关改动也处理时限暂停、检查点与重复副作用。",
+          "whyItMatters": "解读：长任务能否正确暂停、恢复并避免重复执行，是助手从演示走向可靠工作流的关键。",
+          "context": "近期精选补充。GitHub正式发布日期为2026-12-05T17:25:15Z。本次读取该版本发布说明的架构与运行机制条目、相关提交1b623bf的说明及部分差异，并检查项目README，未安装或验证升级。README注明PolyForm Noncommercial许可，商业使用需另行授权，不能将源码公开等同于无限制商用；发布说明含破坏性存储变更，升级需按项目文档核对。此项目为theexperiencecompany/gaia，与此前报道的AMD GAIA不同。",
+          "url": "https://github.com/theexperiencecompany/gaia/releases/tag/api-v0.26.0",
+          "publisher": "The Experience Company / GitHub",
+          "publishedAt": "2026-12-05T17:25:15Z",
+          "retrievedAt": "2026-12-06T23:13:29Z",
+          "category": "opensource",
+          "tags": [
+            "可复现工具",
+            "智能体运行时",
+            "任务恢复"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "cnipa-ai-bci-patent-guidance-20261204",
+          "title": "国家知识产权局发布脑机接口专利指引，细化客体与充分公开边界",
+          "summary": "国家知识产权局发布“人工智能+”脑机接口专利申请指引，围绕伦理、动物品种、疾病诊疗方法、外科手术方法和说明书充分公开五类问题，以案例解释现行审查标准。涉及高级认知解析的方案，需要给出具体可实现的技术手段。",
+          "whyItMatters": "解读：对神经信号解码、康复设备和相关AI研发，明确保护对象与技术公开要求有助于改进成果表达。",
+          "context": "近期精选补充。官方页面发布日期为2026-12-04，12月6日媒体再次报道；本期采用官方日期，不将报道日当成新规出台日。本次读取官方发布页及所附PDF的五类问题、申请注意事项和部分案例，未逐案审查。这是现行专利法律框架下的申请指引，并非新专利法；不同权利要求的目的和实际技术内容会影响判断，不能概括成脑机接口诊疗相关技术一律可授予或一律不可授予专利。",
+          "url": "https://www.cnipa.gov.cn/art/2026/12/4/art_66_209563.html",
+          "publisher": "国家知识产权局",
+          "publishedAt": "2026-12-04",
+          "retrievedAt": "2026-12-06T23:13:29Z",
+          "category": "policy",
+          "tags": [
+            "脑机接口",
+            "知识产权",
+            "科研转化"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "protein-design-synthetic-biology-review-20261206",
+          "title": "蛋白质设计综述提出四层框架，连接分子生成与细胞系统集成",
+          "summary": "新综述将从头设计蛋白质按输入、处理、执行和基础设施四层组织，串联识别、信号逻辑、细胞控制与空间支撑。文章梳理AI结构预测及生成设计工具如何成为合成生物系统的部件，并讨论模块间兼容与实验验证。",
+          "whyItMatters": "解读：研究重点从“生成一个分子”扩展到“部件如何协作”，便于按系统功能组织实验和评估。",
+          "context": "原文发表于2026-12-06，类型为Review Article。本次读取摘要、框架与图1说明、输入层的识别及信号转导部分，未通读全部章节、补充材料或逐篇核验所引研究。这里的新内容是综述和组织框架，不是同日完成一套新细胞系统的实验；文中列举的工具和案例来自此前研究。文章明确指出设计可靠性、复杂细胞环境中的表现和系统级验证仍是限制。",
+          "url": "https://www.nature.com/articles/s41467-026-80023-8",
+          "publisher": "Nature Communications",
+          "publishedAt": "2026-12-06",
+          "retrievedAt": "2026-12-06T23:13:29Z",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "蛋白质设计",
+            "合成生物学"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "peer-review-ai-human-complementarity-20261206",
+          "title": "21篇论文审稿比较：AI更关注技术细节，人类更强调实际应用",
+          "summary": "研究比较Reviewer 3、Gemini与专家对21篇主要涉及眼科和视觉研究论文的审稿意见。AI意见更集中于方法、统计与可复现性，专家更关注应用、实施和创新语境，作者据此提出互补式审稿流程。",
+          "whyItMatters": "解读：将技术检查与领域判断分工，可能比仅比较意见数量更有助于设计AI辅助科研流程。",
+          "context": "原文发表于2026-12-06，为已接收的Brief Communication。本次读取网页摘要及PDF的方法、结果表和局限讨论，未复核附录逐篇材料。AI审阅已发表版本，人类意见对应更早版本，因此并非严格同稿对照；样本小，研究未按检测差异所需效能设计，也未系统测量幻觉。意见更多不等于更正确，更不能据此证明AI可替代专家；论文质量和效率收益仍需进一步实验。",
+          "url": "https://www.nature.com/articles/s41746-026-03489-2",
+          "publisher": "npj Digital Medicine",
+          "publishedAt": "2026-12-06",
+          "retrievedAt": "2026-12-06T23:13:29Z",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "同行评审",
+            "人机协作"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "clinical-ai-monitoring-people-records-pipelines-20261206",
+          "title": "临床AI监测观点提出：同时检查使用者、病历来源与工作流",
+          "summary": "观点文章指出，AI不仅输出预测，也会影响医生判断、病历撰写及哪些病例进入监测。作者提出把人员能力与责任、参考记录的独立性、选择性使用造成的样本偏差一起纳入持续监督，并讨论任务授权、来源记录和失败复盘。",
+          "whyItMatters": "解读：当AI参与生成评估它自己的“标准答案”，单看模型与病历的一致率可能掩盖错误。",
+          "context": "原文发表于2026-12-06，类型为Perspective。本次读取摘要、PDF的三类结构问题、监督方案及结论，未逐项核验所引外部研究。文中方案属于治理与研究建议，没有提供新随机试验证明能降低临床风险。作者也指出来源标记和水印仍有局限，额外记录可能增加医护负担；针对离散病灶的监督建议不能直接推广到整体诊断推理。",
+          "url": "https://www.nature.com/articles/s41746-026-03550-0",
+          "publisher": "npj Digital Medicine",
+          "publishedAt": "2026-12-06",
+          "retrievedAt": "2026-12-06T23:13:29Z",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "临床AI",
+            "持续监测"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "cmr-grounded-left-ventricle-screening-20261206",
+          "title": "胸片与临床变量联合筛查研究，以心脏磁共振测量作为参考",
+          "summary": "研究结合nnU-Net胸片分割、心影几何特征与临床变量，评估左心室扩大筛查。初始254名心血管疾病患者中，排除两例无法可靠分割者后分析252人；部分组合模型在同中心留出测试中取得约0.93的平均AUC。",
+          "whyItMatters": "解读：使用独立影像测量定义目标，并披露分割失败与数据划分，有助于判断筛查指标究竟代表什么。",
+          "context": "原文发表于2026-12-06，为已接收的Article in Press。本次读取摘要及PDF的样本、图像处理、划分与评估方法、局限和结论。每次分层划分为201人训练验证、51人测试，训练内五折调参，重复50次；这是同一队列的重复留出评估，不是50组独立外部验证。研究为单中心回顾性、尚无外部验证，仅评估站立正位胸片；AUC不是准确率，也不能外推到一般人群筛查或其他投照方式。",
+          "url": "https://www.nature.com/articles/s41598-026-83000-9",
+          "publisher": "Scientific Reports",
+          "publishedAt": "2026-12-06",
+          "retrievedAt": "2026-12-06T23:13:29Z",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "医学影像",
+            "评估方法"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-06T23:14:55.933Z"
+}
