@@ -192,7 +192,198 @@
           "importance": 3
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-07T11:10:51Z",
+      "searchCount": 24,
+      "collectionWindow": {
+        "start": "2026-12-04T11:05:21Z",
+        "end": "2026-12-07T11:10:51Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "mini-frontier-lab-release-20261206",
+          "title": "Mini-Frontier-Lab开放29项训练研究任务，检查智能体能否完成完整模型开发链",
+          "summary": "Meta研究团队等公开Mini-Frontier-Lab，覆盖预训练、中训练、强化学习、智能体与对齐部署。任务以复现的强参考配方作为Frontier标准，也支持把一个模型从随机权重连续推进五个阶段；各阶段通过检查点和笔记交接。",
+          "whyItMatters": "解读：把研究结果与同预算参考配方比较，并保留跨阶段交接，有助于检验智能体能否稳定完成研究流程。",
+          "context": "近期精选补充。官方仓库最早可见提交为2026-12-06T03:14:18Z。已读README全部任务表、评分与运行说明并核验提交记录，未读完整报告或执行任务。不采用未核实的榜单成功率；多数任务需要8张H100/H200与数小时预算，不能称为普通电脑可复现。",
+          "url": "https://github.com/facebookresearch/Mini-Frontier-Lab",
+          "publisher": "Meta FAIR等／Mini-Frontier-Lab作者团队",
+          "publishedAt": "2026-12-06T03:14:18Z",
+          "retrievedAt": "2026-12-07T11:10:51Z",
+          "category": "opensource",
+          "tags": [
+            "AI科研智能体",
+            "训练评测",
+            "可复现工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "electrocatalyst-gnn-rule-reasoning-79906",
+          "title": "北师大与奥克兰团队结合GNN和规则约束推理，实验验证铜铪催化剂",
+          "summary": "研究把预测吸附能的图神经网络与遵循物理化学合成规则的语言模型连接，在3927种双金属表面中优先选择CuHf并推断合成路线。作者在酸性电解液、300 mA/cm²条件下报告乙烯法拉第效率63%±2%、能量效率21%±1%。",
+          "whyItMatters": "解读：把候选筛选与可实施的合成路径连接，再通过实验检查，是缩小计算设计与材料制备差距的具体案例。",
+          "context": "期刊发表于2026-12-07，仅标日期；作者来自北京师范大学与奥克兰大学。仅读原文摘要、作者和版本说明，未读PDF或补充实验。出版商标为接受后早期版本；效率限于所述电极及测试条件，不等于工业产率或长期耐久性结论。",
+          "url": "https://www.nature.com/articles/s41467-026-79906-7",
+          "publisher": "Nature Communications／Xingyu Wang、Xinyue Wang等",
+          "publishedAt": "2026-12-07",
+          "retrievedAt": "2026-12-07T11:10:51Z",
+          "category": "research",
+          "tags": [
+            "中国科研",
+            "AI科学发现",
+            "电催化"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "tooluniverse-nature-methods-publication-03412",
+          "title": "ToolUniverse期刊通信介绍科研工具标准接口，区分目录名与上游资源数量",
+          "summary": "Nature Methods通信介绍ToolUniverse，通过自然语言用途说明、输入输出模式和统一调用方式连接科研API、软件与模型。论文按2026年7月快照区分目录工具名、454项上游API或服务条目及167类软件、模型或方法，避免把不同计数口径混为一谈。",
+          "whyItMatters": "解读：标准接口与版本化资源清单便于检查科研智能体实际调用了什么，也有助于复用与追踪结果来源。",
+          "context": "期刊发布日期2026-12-07；平台及预印本更早存在，本条记录期刊发表而非首次开源。已读免费正文预览、图1图注和数据代码可用性，完整正文受订阅限制；未读取付费全文、补充材料或运行工具。代码公开为Apache 2.0，目录规模不等于全部工具已独立验证。",
+          "url": "https://www.nature.com/articles/s41592-026-03412-3",
+          "publisher": "Nature Methods／Shanghua Gao等",
+          "publishedAt": "2026-12-07",
+          "retrievedAt": "2026-12-07T11:10:51Z",
+          "category": "research",
+          "tags": [
+            "科研工具",
+            "接口标准",
+            "期刊精选"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "amazon-far1-robotics-base-20261204",
+          "title": "Amazon介绍FAR-1机器人基础模型，将视觉理解与生成纳入统一表征",
+          "summary": "Amazon FAR介绍62B参数FAR-1，结合视觉编码解码组件与60B MoE，处理图像、分割、深度和文本等输入输出。系统按不同推理预算运行；公司称已与Amazon Robotics将其用于约500台生产机器人，下一年扩张仍是计划。",
+          "whyItMatters": "解读：同一基础模型兼顾几何感知、视觉推理与未来画面生成，为动作系统提供更统一的底座；基础模型表现和整机任务可靠性仍需分别评估。",
+          "context": "近期精选补充。官方博客日期2026-12-04，未标时分。已读博客正文的架构、推理预算、生产应用与后续计划；未读技术报告全文或复测。部署数及性能为公司披露，不推断所有Amazon机器人均使用该模型，也不将未来普遍开放计划写成权重已可下载。",
+          "url": "https://far.amazon/blog/far-1-base/",
+          "publisher": "Amazon Frontier AI & Robotics",
+          "publishedAt": "2026-12-04",
+          "retrievedAt": "2026-12-07T11:10:51Z",
+          "category": "product",
+          "tags": [
+            "机器人",
+            "多模态模型",
+            "生产部署"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "zeromax-robot-joint-financing-20261207",
+          "title": "零差云控获报数亿元融资，投入机器人关节研发与产能建设",
+          "summary": "36氪／硬氪原始报道及采访称，零差云控近日完成数亿元C++++轮融资，投资方包括鲁信创投、海汇投资、国元创新和唐兴资本。资金拟用于核心技术、产能及自动化升级和海外渠道，产品面向工业及人形、具身机器人等场景。",
+          "whyItMatters": "解读：具身智能落地还依赖关节、编码器和控制等硬件供应链，融资之后的产能、可靠性与实际交付值得继续观察。",
+          "context": "原始报道发布于2026-12-07 14:28（北京时间），实际交割日未披露。已读36氪正文的融资、业务与采访部分；未审计财务或测试硬件。融资按媒体采访归因，营收增长、客户量及性能自评不作为独立核实结果，不把融资规模等同技术领先。",
+          "url": "https://www.36kr.com/p/4085007142038147",
+          "publisher": "36氪／硬氪",
+          "publishedAt": "2026-12-07T14:28:00+08:00",
+          "retrievedAt": "2026-12-07T11:10:51Z",
+          "category": "business",
+          "tags": [
+            "国内AI",
+            "具身智能",
+            "供应链融资"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "anything-app-builder-closure-20261206",
+          "title": "Anything公布应用构建与托管退出时间表，提供迁移和完整导出路径",
+          "summary": "Anything官方通知称，12月11日关闭编辑器，2027年1月4日停止托管，用户须在3月4日前迁移或导出项目。通知提供转移至Replit及导出代码、数据库、资源和配置的路径，并说明域名迁移事项。",
+          "whyItMatters": "解读：使用托管式AI编程平台时，代码可导出之外，还需要检查数据库、域名、运行配置和实际服务迁移是否齐全。",
+          "context": "链接原始报道发表于2026-12-06 13:42 PST。技术事实另依据已实际打开的官方通知全文：https://www.anything.com/docs/closure；官方通知本身未署日期，不将报道时间冒充通知首发时间。未登录、导出或迁移任何账户，不推测停办原因；次年日期按通知跨年时间表理解。",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "publisher": "Anything官方通知／TechCrunch原始报道",
+          "publishedAt": "2026-12-06T13:42:00-08:00",
+          "retrievedAt": "2026-12-07T11:10:51Z",
+          "category": "business",
+          "tags": [
+            "AI编程",
+            "服务退出",
+            "数据可迁移性"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "owid-compute-transparency-comment-20261207",
+          "title": "Our World in Data呼吁公开训练算力，并区分服务、训练和研发投入",
+          "summary": "Our World in Data作者提出，AI公司应公开已掌握的训练计算量，并进一步披露内部模型以及客户服务、模型训练和研发之间的算力分配。文章认为，仅依赖非公开数字或自愿披露，不足以让公众核查前沿AI发展。",
+          "whyItMatters": "解读：清楚区分算力使用口径，有助于比较技术投入与发展趋势；这是一项透明度倡议，不能当作已经生效的新规。",
+          "context": "原文日期2026-12-07。已在发布方官方当日存档中读取结尾建议、注释与署名日期，未复核交互图表和全部底层数据；实时页面访问受限。官方存档：https://archive.ourworldindata.org/20261207-060043/ai-leaders-say-they-want-transparency-heres-one-metric-they-could-start-with.html。不采用算力排名或法律适用范围等未进一步核验的细节。",
+          "url": "https://ourworldindata.org/ai-leaders-say-they-want-transparency-heres-one-metric-they-could-start-with",
+          "publisher": "Our World in Data／Hannah Ritchie等",
+          "publishedAt": "2026-12-07",
+          "retrievedAt": "2026-12-07T11:10:51Z",
+          "category": "community",
+          "tags": [
+            "AI透明度",
+            "算力数据",
+            "研究讨论"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "aqi-temporal-validation-79599",
+          "title": "空气质量研究展示：随机划分与标签循环会制造近乎完美的模型分数",
+          "summary": "研究以意大利单站9357条历史小时记录比较AQI分类与预测，指出同一时刻标签由输入浓度计算而来。随机划分表现近乎完美，按时间划分后指标明显下降；1小时和24小时预测中，测试期最佳学习模型仍低于保持当前状态的简单基线。",
+          "whyItMatters": "解读：在传感器预测任务中，先明确预测时点、标签来源与时间隔离，比单独增加模型复杂度更影响评测是否可信。",
+          "context": "期刊发布日期2026-12-07，接受后早期版本。仅读原文摘要及版本信息，未读PDF或复现。数据来自2004—2005年一个站点，AQI类别为作者定义的CO与NO₂派生类别，不能外推为所有城市或实时业务模型的表现。",
+          "url": "https://www.nature.com/articles/s41598-026-79599-4",
+          "publisher": "Scientific Reports／Dharmendra Kumar等",
+          "publishedAt": "2026-12-07",
+          "retrievedAt": "2026-12-07T11:10:51Z",
+          "category": "research",
+          "tags": [
+            "数据泄漏",
+            "时间序列",
+            "评测可靠性"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "phototherapy-sensor-physics-ml-03488",
+          "title": "光疗剂量研究融合穿戴传感与物理约束学习，开展9名新生儿试点",
+          "summary": "研究把多位置光照、温度和倾角传感与解析模拟、空间重建及物理约束机器学习结合，估计全身累计光疗暴露。台架与假人实验中，选定传感布局相对五传感器重建参考的平均误差约5.4%；9名新生儿试点显示连续测量可行性。",
+          "whyItMatters": "解读：把学习模型与实际传感、物理约束结合，为连续剂量研究提供了具体工具，也便于明确测量参考和真实生理结局的差别。",
+          "context": "期刊发表于2026-12-07，接受后早期版本。仅读出版商摘要、作者和利益声明，未读全文或补充材料。5.4%针对所述重建参考，不是临床疗效误差；小样本关联不能证明治疗获益，部分作者与相关设备公司存在利益关系。",
+          "url": "https://www.nature.com/articles/s41746-026-03488-3",
+          "publisher": "npj Digital Medicine／Hsin-er Kuo等",
+          "publishedAt": "2026-12-07",
+          "retrievedAt": "2026-12-07T11:10:51Z",
+          "category": "research",
+          "tags": [
+            "物理约束学习",
+            "传感器融合",
+            "科学应用"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "multimodal-clinical-cases-benchmark-00175",
+          "title": "3505例多模态病例评测研究，区分模型答题与模拟人机投票",
+          "summary": "研究整理三本医学期刊的3505个图文病例题，对ChatGPT-5.4运行10次，报告平均答题准确率85.2%及其置信区间。作者分析图像、文本和任务类型关联，并用历史在线投票构建模拟人机集成；多模态输入较文本输入有改善。",
+          "whyItMatters": "解读：结构化病例与重复运行让模型评估更可比较，但历史投票模拟和真实临床协作是不同的证据层级。",
+          "context": "期刊发表日期2026-12-07。已读原文摘要、引言及结果前部的样本构成，未审查原始病例标注、全文全部结果或复现。85.2%限于公开期刊多选挑战题与该模型版本；历史网上投票者不代表同条件临床专家，更不能据此推断患者结局。",
+          "url": "https://www.nature.com/articles/s44401-026-00175-z",
+          "publisher": "npj Health Systems／Yuhang Guo等",
+          "publishedAt": "2026-12-07",
+          "retrievedAt": "2026-12-07T11:10:51Z",
+          "category": "research",
+          "tags": [
+            "多模态评测",
+            "医疗AI",
+            "基准方法"
+          ],
+          "importance": 3
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-06T23:14:55.933Z"
+  "updatedAt": "2026-12-07T11:11:05.678Z"
 }
