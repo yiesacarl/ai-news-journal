@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-08",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-07T23:03:22Z",
+      "searchCount": 36,
+      "collectionWindow": {
+        "start": "2026-12-06T22:57:46Z",
+        "end": "2026-12-07T23:03:22Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "anthropic-social-science-rct-20261207",
+          "title": "社会科学随机试验：Claude Code增加项目启动，六个月内论文产出未显著增加",
+          "summary": "研究将960名尚未使用编程智能体的社会科学研究者随机分组，400人获两个月Claude Code访问，560人为对照。六个月后，获访问者启动的实证项目多14%，但提交或公开论文的数量未显著增加，自动评估的论文质量也未检出明显差异。",
+          "whyItMatters": "解读：代码环节变快不一定立即转为更多研究成果，数据获取、写作及完整工作流仍可能限制产出。",
+          "context": "原文发表于2026-12-07。本次读取Anthropic研究博客正文、方法说明、图注和讨论；工作论文PDF不可访问，未声称读过该PDF。项目和论文数量依赖问卷报告，质量由Claude Opus 5.5按多维标准评分，并非独立同行评议。观察窗口只有六个月，不能把未检出差异解读为永远无效。另跟踪的248名早期采用者并未随机分配，其较高产出不能直接归因为使用AI。",
+          "url": "https://www.anthropic.com/research/social-science-rct",
+          "publisher": "Anthropic Research",
+          "publishedAt": "2026-12-07",
+          "retrievedAt": "2026-12-07T23:01:36Z",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "随机试验",
+            "科研工作流"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "rfdpoly-journal-rna-nucleoprotein-20261207",
+          "title": "RFDpoly研究发表于Nature Methods，将扩散设计扩展到RNA与核蛋白复合体",
+          "summary": "研究以RFDpoly统一处理RNA、DNA和蛋白质设计，用化学探测与电子显微镜检查部分RNA构型，并对一个蛋白质–DNA复合体设计进行晶体结构验证。论文报告了240核苷酸RNA结构的冷冻电镜验证，配套仓库提供代码、权重链接和教程。",
+          "whyItMatters": "解读：将生成模型与结构实验相连，可为核酸架构和多类生物聚合物联合设计提供研究工具。",
+          "context": "期刊原文发表于2026-12-07；仓库关联的预印本来自2025年，本期收录的是期刊发表进展，不是声称工具今天首次公开。本次读取期刊摘要、实验验证相关段落、讨论与代码说明，并读取RFDpoly仓库README，未运行模型或通读全部补充材料。实验验证针对选出的构型，不代表全部生成设计都成功；静态结构吻合也不能证明治疗有效性，RNA动态与功能设计仍需进一步实验。",
+          "url": "https://www.nature.com/articles/s41592-026-03340-2",
+          "publisher": "Nature Methods",
+          "publishedAt": "2026-12-07",
+          "retrievedAt": "2026-12-07T23:01:36Z",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "RNA设计",
+            "可复现工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "meta-muse-eu-rollout-20261207",
+          "title": "Meta宣布Muse进入欧盟，将云端任务、连接器与用户授权整合到同一助手",
+          "summary": "Meta宣布个人智能体Muse在欧盟可用，可通过独立应用或WhatsApp处理任务，并连接邮件、日历及当地服务。官方称任务可在关闭应用后继续，发送邮件或购买等重要动作前会征求用户同意，也提供个性化空间和记忆控制。",
+          "whyItMatters": "解读：面向消费者的智能体正在把任务执行、账号访问和长期状态放进同一个产品，权限边界会直接影响实际使用。",
+          "context": "原文发表于2026-12-07。本次读取Meta公告正文的欧盟开放、连接器、控制与隐私段落，未注册或实测服务。免费与可选订阅、云端运行及隐私隔离均为Meta所述产品安排，不是本期独立安全审计的结论。用户可选择是否允许部分交互用于训练；公告称私人消息类交互不用于改进模型，不能简化成所有数据完全不被处理或所有任务均可自主执行。",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          "publisher": "Meta Newsroom",
+          "publishedAt": "2026-12-07",
+          "retrievedAt": "2026-12-07T23:01:36Z",
+          "category": "product",
+          "tags": [
+            "个人智能体",
+            "云端任务",
+            "欧盟"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "delssome-journal-brain-modeling-20261207",
+          "title": "DELSSOME期刊论文用学习式代价预测加速脑回路参数搜索",
+          "summary": "DELSSOME让神经网络直接预测候选脑回路参数与真实fMRI统计量的匹配代价，减少优化阶段反复数值积分的需要。研究测试三类大尺度回路模型，并在14个数据集、12005名个体上估计皮层兴奋与抑制比的年龄轨迹。",
+          "whyItMatters": "解读：替代搜索中最昂贵的评价步骤，有助于把生物物理建模扩展到大样本，同时保留最终模拟核验。",
+          "context": "期刊原文发表于2026-12-07；相关代码和预印本已有早期版本，本期不把旧代码重新包装为首次开放。本次读取摘要、讨论、关键评估与代码说明，并检查CBIG项目README，未运行流程或核验全部补充数据。E/I比是模型推断值，不能当作直接测得的神经活动或诊断结果；方法缺乏形式化不确定性量化。验证和测试仍用数值模拟，预训练与数据生成也有成本；README示例使用合成数据，完整数据集复现流程尚待后续发布。",
+          "url": "https://www.nature.com/articles/s41592-026-03292-7",
+          "publisher": "Nature Methods",
+          "publishedAt": "2026-12-07",
+          "retrievedAt": "2026-12-07T23:01:36Z",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "计算神经科学",
+            "可复现工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "california-mcnerney-rsi-bills-20261207",
+          "title": "加州参议员提出暂停自我改进AI与独立持续监督的立法方案",
+          "summary": "Jerry McNerney公布拟议立法组合：SB 11主张在防护措施完善前暂时暂停具有严重风险的递归自我改进AI，SB 13拟加强独立评估机构持续监督，并要求安全标准和紧急关闭、遏制预案。",
+          "whyItMatters": "解读：监管讨论从发布前评估进一步延伸到开发过程和应急能力，但提案最终范围仍取决于立法程序。",
+          "context": "官方新闻稿发表于2026-12-07。本次读取参议员办公室新闻稿，并与同日KTVU报道正文交叉核对方案内容；未逐条阅读正式法案全文或确认后续表决。本条是立法倡议，不是已生效的暂停令。稿件中关于未来能力、风险时点和潜在网络危害的判断属于提案方论证，不能作为已验证技术事实；也不据此声称加州已暂停所有AI研发。",
+          "url": "https://sd05.senate.ca.gov/news/mcnerney-introduce-bills-pause-self-improving-ai-strengthen-human-oversight-ai-development",
+          "publisher": "加州参议员Jerry McNerney办公室",
+          "publishedAt": "2026-12-07",
+          "retrievedAt": "2026-12-07T23:01:36Z",
+          "category": "policy",
+          "tags": [
+            "AI治理",
+            "立法提案",
+            "独立评估"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "kairos-materials-prea-20261207",
+          "title": "开物纪宣布近1亿美元Pre-A轮，投入AI材料研发装备与产业化",
+          "summary": "开物纪宣布完成近1亿美元Pre-A轮，由北京市人工智能基金和北京市新材料产业基金领投，多家机构参与。作为财务顾问和早期投资方，光源资本称资金将用于AI4Materials技术、AI原生研发装备及高价值材料研发和产业化。",
+          "whyItMatters": "解读：材料AI融资正连接模型、实验装备和工艺放大；价值能否落地仍需看真实材料性能与制造验证。",
+          "context": "原文由光源资本于2026-12-07 14:38在36氪发布，本次读取全文，并与第一财经同日12:21快讯核对融资规模、轮次和领投方。近1亿美元是披露口径，未获得交易合同、到账证明或独立技术审计；不将“近”写成精确1亿美元。文中的榜单领先、数据规模和模型优越性为发布方主张，本条不据此作技术排名，也不把融资金额当作已实现商业收入。",
+          "url": "https://eu.36kr.com/zh/p/4101671594890887",
+          "publisher": "光源资本（36氪发布）",
+          "publishedAt": "2026-12-07T14:38:00+08:00",
+          "retrievedAt": "2026-12-07T23:01:36Z",
+          "category": "business",
+          "tags": [
+            "AI for Science",
+            "新材料",
+            "融资"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "alphafold3-msa-depth-pairing-20261207",
+          "title": "439种异二聚体评测：AlphaFold3输入的序列深度可能比精细配对更关键",
+          "summary": "期刊分析比较多种多序列比对构造策略。作者在439种异二聚体中发现，精细配对仅带来有限增益，打乱配对后的测试提示部分收益来自序列深度；优先纳入更多同源序列的策略在所测若干复合体类别中表现更好。",
+          "whyItMatters": "解读：这为蛋白复合物预测提供了值得复核的输入构造思路，提示不要把复杂配对流程默认等同于更好的结果。",
+          "context": "原文发表于2026-12-07。本次仅读取摘要、网页公开图注以及数据和代码可用性说明；订阅正文未读取，未重新运行预测。结论限于作者所测策略、模型及复合体集合，不能推广为配对信息普遍无用或所有蛋白复合物都会改善。摘要还指出大尺寸复合物、较小界面及较低实验结构分辨率会限制准确性；结构评分也不是湿实验功能验证。",
+          "url": "https://www.nature.com/articles/s41594-026-01951-z",
+          "publisher": "Nature Structural & Molecular Biology",
+          "publishedAt": "2026-12-07",
+          "retrievedAt": "2026-12-07T23:01:36Z",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "蛋白质结构",
+            "评估方法"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "suno-human-artistry-labels-plan-20261207",
+          "title": "Suno计划推出Liner Notes与人类创作标记，披露音乐中的人工贡献",
+          "summary": "Suno提出未来数周推出Liner Notes，让创作者生成可自行分享的私密只读链接，说明作品中的人工投入。公司还计划为达到最低可验证人工创作要求的歌曲提供自选标记，并主张变现资格应考虑创作过程，而不只看是否使用AI工具。",
+          "whyItMatters": "解读：AI音乐的透明度正在从二元标签转向创作过程记录，但实际判定标准和平台互认仍是关键。",
+          "context": "原文发表于2026-12-07。本次读取Suno官方公告全文，未实测尚待推出的功能。公告使用“未来数周”的计划表述，不代表本日全部上线；最低人工贡献门槛、验证方法和具体执行细则未在该文完整说明。Suno自选标记不等于流媒体已认可的变现资格，也不代表版权归属已经确定。与12月6日晚报收录的YouTube政策相关但属于Suno新增回应与产品计划。",
+          "url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+          "publisher": "Suno",
+          "publishedAt": "2026-12-07",
+          "retrievedAt": "2026-12-07T23:01:36Z",
+          "category": "community",
+          "tags": [
+            "AI音乐",
+            "内容标记",
+            "创作者"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "slotkin-federal-ai-plan-20261207",
+          "title": "美国参议员Slotkin提出AI监督计划，主张设跨院联合委员会",
+          "summary": "Elissa Slotkin公布AI政策计划，倡议建立两党、两院联合特别委员会，并推动AI权利保障和企业问责。她还呼吁暂停前沿模型及递归自我改进研发、在各州建立护栏前暂停数据中心扩建，并暂停向中国出售最高性能芯片。",
+          "whyItMatters": "解读：这显示联邦层面的治理讨论正把模型开发、基础设施与出口管制联系起来，但仍需观察跨党派支持及正式立法。",
+          "context": "官方新闻稿发表于2026-12-07。本次读取其办公室新闻稿，并与TIME同日采访正文交叉核对；未逐项阅读链接中的完整计划。TIME采访发生于前一日，不能把采访日、公告日混为一谈。这是参议员个人政策主张，不是已通过的联邦法律、政府暂停令或全体民主党共识；委员会也尚不能按该稿视为已经成立。与加州方案层级和提出主体不同，分开记录。",
+          "url": "https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/",
+          "publisher": "美国参议员Elissa Slotkin办公室",
+          "publishedAt": "2026-12-07",
+          "retrievedAt": "2026-12-07T23:01:36Z",
+          "category": "policy",
+          "tags": [
+            "AI治理",
+            "联邦政策",
+            "问责"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "min-maxent-generative-principle-20261207",
+          "title": "Min-MaxEnt探索熵最小化生成路线，在小型手写数字实验中测试后置引导",
+          "summary": "论文提出最小化最大熵模型熵的生成原则，在数据空间定义可调整的能量景观，并用外部偏置引导训练后的采样。研究用简单概率分布与小型手写数字实验检查异常值、生成类别偏差及无需重新训练的引导方式。",
+          "whyItMatters": "解读：把生成控制写成明确的统计物理目标，有助于分析机制；当前证据主要支持方法探索。",
+          "context": "原文发表于2026-12-07，为Article in Press。本次读取摘要及PDF的核心原理、数字图像实验、图6说明、讨论和方法，未逐式验证或运行代码。图像训练仅用200张8×8数字图，文中称其为MNIST，不能混同常见完整28×28 MNIST评测或现代高分辨率生成基准。作者明确指出Monte Carlo采样随图像尺寸增大会成为瓶颈；因此不能据此宣称已替代扩散模型或证明大规模生成更快。代码需向作者索取，未验证公开可复现性。",
+          "url": "https://www.nature.com/articles/s42005-026-02945-5",
+          "publisher": "Communications Physics",
+          "publishedAt": "2026-12-07",
+          "retrievedAt": "2026-12-07T23:01:36Z",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "生成模型",
+            "统计物理"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-07T23:03:22.825Z"
+}
