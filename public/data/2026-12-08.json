@@ -192,7 +192,198 @@
           "importance": 3
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-08T11:06:51Z",
+      "searchCount": 24,
+      "collectionWindow": {
+        "start": "2026-12-05T11:00:49Z",
+        "end": "2026-12-08T11:06:51Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "cohere-transcribe-2-nano-20261207",
+          "title": "Cohere 开放 Transcribe 2 与 Nano 权重，支持普通话等14种语言",
+          "summary": "Cohere 发布20亿参数 Transcribe 2 和4.5亿参数 Nano，采用 Apache 2.0 许可，并提供词级时间戳、自动语言识别及逐字或清理转录模式。官方在七个英语公开数据集上报告 Transcribe 2 平均词错误率4.39%；这是其指定评测条件下的结果。",
+          "whyItMatters": "解读：可下载权重与较小模型给本地听写、会议转录和私有部署提供了新选择，普通话场景仍应使用自己的录音测试。",
+          "context": "近期精选补充；原文发布2026-12-07。已读官方博客的发布说明、模型规格、语言与性能表；未运行权重或复现评测。",
+          "url": "https://cohere.com/blog/transcribe-2",
+          "publisher": "Cohere",
+          "publishedAt": "2026-12-07",
+          "retrievedAt": "2026-12-08T11:06:51Z",
+          "category": "opensource",
+          "tags": [
+            "语音识别",
+            "开放权重",
+            "普通话"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "alibaba-happywan-fal-launch-20261207",
+          "title": "阿里 HappyWan 在 fal 上线，支持最长45秒音画生成与多参考编辑",
+          "summary": "fal 的开发指南宣布提供阿里 HappyWan，覆盖文生视频、图生视频、参考生成、编辑与延长五类接口。指南列出2至45秒时长、480p或720p输出，参考素材最多包括50张图、10段视频和10段音频，并支持原生音频。",
+          "whyItMatters": "解读：把参考素材、编辑和延长放在同一工具链，有利于短片制作流程衔接；成片一致性和音画质量需要实际样片检验。",
+          "context": "近期精选补充；原文发布2026-12-07。已读 fal 开发指南正文与产品页面；依据服务提供方公布的可用参数，未调用付费接口，未独立验证生成质量。",
+          "url": "https://fal.ai/learn/devs/happywan",
+          "publisher": "fal",
+          "publishedAt": "2026-12-07",
+          "retrievedAt": "2026-12-08T11:06:51Z",
+          "category": "product",
+          "tags": [
+            "中国AI",
+            "视频生成",
+            "多模态"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "reflection-beam2-pretraining-20261208",
+          "title": "Reflection 披露 Beam 2 预训练完成及训练设计，尚不等于成品发布",
+          "summary": "Reflection 公布 Beam 2 的预训练信息：8390亿总参数、每次激活390亿参数，训练使用30.7万亿 token。公告介绍残差流、优化器和负载均衡设计，并以代码、近期论文及网页的留出数据评估基础模型；当前披露的是预训练阶段。",
+          "whyItMatters": "解读：训练架构和评估口径比单一聊天榜单更便于研究者分析扩展效率。对比中部分模型经过基础能力恢复处理，不能当作所有模型原始检查点的严格同条件排名。",
+          "context": "原文发布2026-12-08。已读官方博客的主要结论、预训练规格和评估方法；未复现实验，不将本公告写成最终模型、权重或正式API已开放。",
+          "url": "https://reflection.ai/blog/pretraining-beam2",
+          "publisher": "Reflection AI",
+          "publishedAt": "2026-12-08",
+          "retrievedAt": "2026-12-08T11:06:51Z",
+          "category": "research",
+          "tags": [
+            "基础模型",
+            "预训练",
+            "MoE"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "ailsynbio-financing-interview-20261208",
+          "title": "昂心生物披露累计数千万美元融资，聚焦 AI 原生口服环肽",
+          "summary": "36氪对昂心生物创始人的原创采访披露，公司成立以来累计完成数千万美元融资，并于上月与翰森制药达成口服环肽合作，潜在合作款最高3.17亿元人民币。公司称其流程结合生成式设计、物理计算和湿实验反馈，目前自研项目仍在先导分子等研发阶段。",
+          "whyItMatters": "解读：这提供了国内 AI 制药从模型工具走向联合管线开发的案例；累计融资并非一轮新融资，合作金额上限也不能视为已到账收入或临床成功。",
+          "context": "原文发布2026-12-08 13:08（北京时间）。已读36氪欧洲中文站同篇原创采访全文；平台效率和分子活性来自受访公司陈述，未独立验证，未据此推断人体疗效。",
+          "url": "https://eu.36kr.com/zh/p/4097338439418881",
+          "publisher": "36氪",
+          "publishedAt": "2026-12-08T13:08:00+08:00",
+          "retrievedAt": "2026-12-08T11:06:51Z",
+          "category": "business",
+          "tags": [
+            "中国AI",
+            "AI制药",
+            "口服环肽"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "aws-hyperpod-eks-studio-workflows-20261207",
+          "title": "AWS 将 HyperPod EKS 训练、部署和故障观测接入 Studio",
+          "summary": "AWS 宣布在 SageMaker Studio 中集成 HyperPod EKS 工作流：通过表单提交 PyTorch、Ray 训练与模型部署，并实时预览 YAML；任务详情同时显示指标、日志、Kubernetes 状态和事件，还提供可复用计算配置与统一任务队列。",
+          "whyItMatters": "解读：减少训练团队在清单文件、命令行和监控控制台之间切换，实际价值在于运维流程整合；使用前仍需配置对应集群、操作器、观测附加组件与权限。",
+          "context": "近期精选补充；原文发布2026-12-07。已读 AWS 官方公告的功能说明与前置条件；未部署集群，未验证性能或成本收益。",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+          "publisher": "AWS",
+          "publishedAt": "2026-12-07",
+          "retrievedAt": "2026-12-08T11:06:51Z",
+          "category": "product",
+          "tags": [
+            "模型训练",
+            "MLOps",
+            "可观测性"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "macnica-cognichip-japan-aci-20261208",
+          "title": "Macnica 开始在日本提供 Cognichip 芯片设计 AI 系统",
+          "summary": "Macnica 宣布与 Cognichip 签订日本总代理协议，开始在当地提供 ACI Enterprise，并配套日语技术支持、评估与培训。系统据公告基于物理信息基础模型，涵盖需求生成 RTL、既有设计修改、验证、PPA优化及 FPGA 实现支持。",
+          "whyItMatters": "解读：本次新进展是日本市场的销售与技术落地，有助于观察专用 AI 如何进入硬件设计流程。最终设计仍需工程验证，不能用厂商效率案例替代真实项目测试。",
+          "context": "原文发布2026-12-08。已读 Macnica 日文官方新闻稿全文；ACI Enterprise 本身于2026-09-14发布，本条不将地区上市写成首次产品发布，也不采用未经独立核验的降本百分比。",
+          "url": "https://www.macnica.co.jp/public-relations/news/2026/150890/",
+          "publisher": "Macnica",
+          "publishedAt": "2026-12-08",
+          "retrievedAt": "2026-12-08T11:06:51Z",
+          "category": "business",
+          "tags": [
+            "芯片设计",
+            "专用AI",
+            "日本"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "aim-indic-token-tax-benchmark-20261208",
+          "title": "AIM 发布印度语言 token 基准，开放数据与方法",
+          "summary": "AIM Research 的 Indic Token Tax v0.7 比较19类分词器处理12种印度语言相对英语的 token 数。方法使用 FLORES-200 每语言1012条对应句，按人口加权汇总；研究页面提供结果与数据下载，并明确没有测试模型回答质量。",
+          "whyItMatters": "解读：多语言选型除了答案质量，还应测量上下文占用和分词开销。相对英语的倍数受英语基线影响，实际账单另取决于单价，不能把分词排名直接当作综合模型排名。",
+          "context": "原文发布2026-12-08；基准测量区间2026-12-06至08。已读 AIM 原创发布报道、基准页面榜单和方法段；未下载运行代码或调用任何模型API。",
+          "url": "https://aimresearch.co/benchmarks/indic-token-tax",
+          "publisher": "AIM Research",
+          "publishedAt": "2026-12-08",
+          "retrievedAt": "2026-12-08T11:06:51Z",
+          "category": "research",
+          "tags": [
+            "多语言",
+            "评测",
+            "可复现数据"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "climate-impact-ensemble-perspective-20261208",
+          "title": "气候研究观点：AI 影响模拟也要传递内部变率，而非只看单次预测",
+          "summary": "Nature Communications 的观点文章指出，气候影响中的阈值、记忆和复合事件可能放大气候内部变率，应把初始条件大集合继续输入影响模型。文章援引机器学习玉米产量模拟等既有研究，说明气候驱动的不确定性不能直接代表产量或风险的不确定性。",
+          "whyItMatters": "解读：用 AI 做气候风险、农业和洪水影响模拟时，需要检验整个模型链的不确定性传播。该文提出方法论主张，并非发布新的预测模型或完成全球统一验证。",
+          "context": "原文发布2026-12-08。已读摘要、引言、模型链配置说明及玉米产量模拟讨论段；未逐一核验其全部参考文献，文中引用的案例不表述为本篇新实验。",
+          "url": "https://www.nature.com/articles/s41467-026-80535-3",
+          "publisher": "Nature Communications",
+          "publishedAt": "2026-12-08",
+          "retrievedAt": "2026-12-08T11:06:51Z",
+          "category": "research",
+          "tags": [
+            "AI科学",
+            "气候风险",
+            "不确定性"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "quantum-liouvillian-estimation-20261208",
+          "title": "量子反演研究提醒：特定结构下，最小二乘可胜过机器学习",
+          "summary": "Scientific Reports 研究比较3至8量子比特可交换 Lindblad 模型的耗散率恢复。在无噪声模拟谱及特定结构条件下，最小二乘在部分系统规模达到可辨识下界，且六量子比特实验精度优于四种表格学习器；加入谱噪声或破坏可交换结构后优势缩小。",
+          "whyItMatters": "解读：科学机器学习应与利用领域结构的简单估计器比较，避免把学习方法默认当作更优方案。这个结论适用于文中小规模模拟问题，不能外推到实际量子设备或全部量子学习任务。",
+          "context": "原文发布2026-12-08。仅读论文摘要及出版信息，未阅读全文、补充材料或复现；摘要明确结论围绕无噪声模拟谱，噪声和结构扰动仅作为受限测试报告。",
+          "url": "https://www.nature.com/articles/s41598-026-83121-1",
+          "publisher": "Scientific Reports",
+          "publishedAt": "2026-12-08",
+          "retrievedAt": "2026-12-08T11:06:51Z",
+          "category": "research",
+          "tags": [
+            "科学机器学习",
+            "量子计算",
+            "基线比较"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "cfg-attgcn-malware-paper-20261208",
+          "title": "CFG-AttGCN 用控制流图与注意力图网络识别 Windows 恶意软件",
+          "summary": "论文将 Windows PE 文件的静态控制流图、Node2Vec 表征和注意力图卷积结合，并使用 SHAP 选择特征。作者在20450个良性与恶意样本组成的数据集上报告96.8%准确率和99.2% AUC，另设置家族不重叠的混淆样本评测。",
+          "whyItMatters": "解读：结构表征为恶意软件检测提供了不同于字节和字符串特征的路线；论文中的受控数据划分不等于发现真实未知零日攻击，部署价值还取决于误报率、样本分布及持续评测。",
+          "context": "原文发布2026-12-08。已读论文摘要与引言，未阅读全文、代码或下载恶意样本；指标为作者在 VirusShare、MalwareBazaar、Dike 和 SourceForge 等来源构建数据上的报告，未独立复现。",
+          "url": "https://www.nature.com/articles/s41598-026-68953-1",
+          "publisher": "Scientific Reports",
+          "publishedAt": "2026-12-08",
+          "retrievedAt": "2026-12-08T11:06:51Z",
+          "category": "research",
+          "tags": [
+            "图神经网络",
+            "网络安全",
+            "静态分析"
+          ],
+          "importance": 3
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-07T23:03:22.825Z"
+  "updatedAt": "2026-12-08T11:06:52.612Z"
 }
