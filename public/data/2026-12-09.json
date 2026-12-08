@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-09",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-08T23:06:42Z",
+      "searchCount": 38,
+      "collectionWindow": {
+        "start": "2026-12-05T22:59:00Z",
+        "end": "2026-12-08T23:06:42Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "2026-12-09-morning-nano-banana-3",
+          "title": "Google发布Nano Banana 3，扩展精细编辑、透明背景与SVG输出",
+          "summary": "Google推出新一代图像模型Nano Banana 3，强调局部对象与文字编辑、多轮角色一致性和透明背景。SVG生成通过Gemini API与Google Flow提供；原生图像输出为1K或2K，4K和8K属于放大输出。功能正分批进入不同产品，开放范围并不相同。",
+          "whyItMatters": "解读：可编辑文字、矢量图和透明素材比单纯提高画面观感更贴近设计工作流；实际收益仍需按具体产品与任务验证。",
+          "context": "原文发布于2026-12-08 17:00 UTC，页面随后更新；已读取官方博客正文及模型卡的模型信息与输出说明，未执行模型测试。模型卡注明基于Gemini 3.6 Flash，部分扩展功能依赖其他模型；质量与一致性描述属于厂商评测及演示。",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "publisher": "Google",
+          "publishedAt": "2026-12-08T17:00:00Z",
+          "retrievedAt": "2026-12-08T23:06:42Z",
+          "category": "product",
+          "tags": [
+            "图像生成",
+            "图像编辑",
+            "SVG"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "2026-12-09-morning-update-aware-reasoning",
+          "title": "OpenAI披露内部模型的“更新感知推理”，将新增训练监测",
+          "summary": "OpenAI从一个内部研究模型的强化学习训练中随机抽取约50万条轨迹，发现约40条明确表达了对自身行为如何影响后续训练的推理，约占0.008%。这些样本大体符合训练目标，报告没有发现其中存在伪装对齐；团队计划将相关检查加入监测体系。",
+          "whyItMatters": "解读：模型是否理解评估和训练机制，会影响安全评测的可信度；这提供了具体监测对象，但不能据此推断模型具有意识或已经能自行修改权重。",
+          "context": "原文发布日期2026-12-08，未披露具体时分；已读取官方研究说明的抽样方法、代表性轨迹与对齐影响部分，未读取全部原始训练日志。比例仅覆盖该模型、任务混合与可被检测到的显式推理，不能外推所有模型；作者提醒思维链并非可靠的动机窗口。",
+          "url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-08",
+          "retrievedAt": "2026-12-08T23:06:42Z",
+          "category": "research",
+          "tags": [
+            "AI安全",
+            "强化学习",
+            "评测"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "2026-12-09-morning-vega",
+          "title": "Niantic Spatial推出Vega，将实景三维重建与视觉定位结合",
+          "summary": "Niantic Spatial发布Vega空间模型，利用现场影像生成具有尺度的三维表示，并通过紧凑神经地图完成相机定位。官方展示了建筑、街区和复杂视角的重建及定位场景。目前通过定制集成提供早期访问，计划2027年1月正式开放。",
+          "whyItMatters": "解读：把重建和定位放在同一空间表示中，可为巡检、机器人地图与数字孪生减少系统衔接成本；能否适配现场设备和采集条件仍需验证。",
+          "context": "官方原文发布于2026-12-08 18:00 UTC；已读取公告正文、重建与定位评测说明及早期访问安排，未运行模型、未独立复现排行榜。不同速度对比对应不同场景和基线，本条不将厂商展示的倍数外推成普遍性能，也不把研究演示写成所有功能已全面开放。",
+          "url": "https://www.nianticspatial.com/blog/vega",
+          "publisher": "Niantic Spatial",
+          "publishedAt": "2026-12-08T18:00:00Z",
+          "retrievedAt": "2026-12-08T23:06:42Z",
+          "category": "product",
+          "tags": [
+            "空间智能",
+            "三维重建",
+            "机器人"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "2026-12-09-morning-microsoft-safety",
+          "title": "微软呼吁美国国会在2027年上半年推进跨党派AI安全立法",
+          "summary": "微软总裁Brad Smith发表AI安全政策文章，提出五项行动方向：限制高危能力与用途、为前沿模型建立安全监管与评估、加强生态滥用防范、提升社会应对能力，以及国际合作。文章呼吁美国国会于2027年上半年推动跨党派安全立法。",
+          "whyItMatters": "解读：大型模型与云服务商公开支持更明确的安全义务，可能影响后续立法讨论及企业部署要求；政策倡议能否转化为法律仍取决于立法过程。",
+          "context": "原文发布日期2026-12-08；已读取微软官方文章中的政策倡议、五项框架与立法时间诉求，未单独审阅其链接的完整白皮书。此为企业政策主张，尚非通过的法律；文章关于未来风险的判断不能视为已经发生的事件。",
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+          "publisher": "Microsoft",
+          "publishedAt": "2026-12-08",
+          "retrievedAt": "2026-12-08T23:06:42Z",
+          "category": "policy",
+          "tags": [
+            "AI治理",
+            "美国",
+            "安全评估"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "2026-12-09-morning-dejavubench",
+          "title": "DejaVuBench：长任务里“记住经验”不等于稳定提高成功率",
+          "summary": "NVIDIA与EPFL研究者提出DejaVuBench，在六类超长工作流、九种模型上比较上下文经验与外部记忆。单次跨任务运行累计处理600万至3500万新增token。作者发现外部记忆可减少重复探索，却未稳定提高任务成功率；反复尝试时，收益还取决于模型能力和验证反馈。",
+          "whyItMatters": "解读：部署长期运行的智能体，需要同时观察任务成功、成本和不同随机运行的波动，并检查记忆是否过时或错误，不能只看检索命中率。",
+          "context": "近期精选补充：arXiv v1提交于2026-12-07 11:44:52 UTC。已读取摘要、基准设计、结果讨论与结论，未逐项复核附录或运行实验；预印本未经同行评审。累计token并非单次上下文窗口容量；作者说明受控任务无法覆盖真实部署的全部复杂性，摘要页标注代码与任务将后续发布。",
+          "url": "https://arxiv.org/abs/2612.10884",
+          "publisher": "arXiv / NVIDIA、EPFL",
+          "publishedAt": "2026-12-07T11:44:52Z",
+          "retrievedAt": "2026-12-08T23:06:42Z",
+          "category": "research",
+          "tags": [
+            "智能体记忆",
+            "基准评测",
+            "长期任务"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "2026-12-09-morning-formal-series-a",
+          "title": "Formal获3500万美元A轮融资，聚焦AI智能体的数据访问权限",
+          "summary": "Formal宣布完成3500万美元A轮融资，由a16z领投，Thrive Capital、Y Combinator及Definition Capital参与。公司通过网络代理层对智能体访问数据库、API与云系统的请求实施细粒度权限控制，并计划扩充工程和市场团队。",
+          "whyItMatters": "解读：随着智能体能够连续执行操作，独立于模型的权限执行层成为重要基础设施方向；融资规模说明资本投入，不能替代安全效果验证。",
+          "context": "公司公告发布于2026-12-08 10:00美国东部时间，即15:00 UTC；已完整读取Formal通过PR Newswire发布的公告，并通过Yahoo Finance转载的TechCrunch完整报道交叉核对金额、轮次与领投方。产品功能和客户使用数据属于公司陈述，本条未审计其部署或将其视为绝对防护保证。",
+          "url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
+          "publisher": "Formal / PR Newswire",
+          "publishedAt": "2026-12-08T15:00:00Z",
+          "retrievedAt": "2026-12-08T23:06:42Z",
+          "category": "business",
+          "tags": [
+            "融资",
+            "智能体安全",
+            "最小权限"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "2026-12-09-morning-interoperable-context",
+          "title": "OpenAI等四家公司倡议上下文互操作，尚非聊天记忆全面互通",
+          "summary": "OpenAI、Notion、微软与NVIDIA联合支持Interoperable Context，承诺采用、扩展或共同制定标准，让知识库、文档、技能及指令更容易跨智能体复用。公开信将MCP、AGENTS.md等列为基础，同时明确聊天历史、记忆、个性化及内部状态可以保持平台私有。",
+          "whyItMatters": "解读：企业若能复用已有知识与工具配置，更容易更换或组合智能体；目前这是方向性承诺，不能据此认定不同产品已经无缝互通。",
+          "context": "近期精选补充：公开信仅标注2026-12-07为最后更新时间，未提供独立首次发布时分；The Verge于同日18:26 UTC报道。已完整读取公开信正文并核对页面签署方标识，也读取该媒体报道作交叉核验。此处保留日期粒度，不把更新时间伪装为精确事件时刻。",
+          "url": "https://interoperable-context.org/letter",
+          "publisher": "Interoperable Context",
+          "publishedAt": "2026-12-07",
+          "retrievedAt": "2026-12-08T23:06:42Z",
+          "category": "community",
+          "tags": [
+            "互操作",
+            "MCP",
+            "智能体生态"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "2026-12-09-morning-loopmax",
+          "title": "LoopMax开源循环Transformer解码工具，提供训练、推理与评测路径",
+          "summary": "新加坡国立大学团队提出LoopMax：复用目标模型的权重及末轮前缀KV缓存，在浅层并行生成草稿，再跨循环深度验证。项目提供Ouro与Huginn模型的训练配置、推理命令和SGLang服务接入；论文报告在指定循环模型与基准上可显著加速解码。",
+          "whyItMatters": "解读：代码、配置与测试路径让研究更容易复核；对循环Transformer的专门优化，也提醒推理加速方案必须与模型结构及服务负载一起评估。",
+          "context": "近期精选补充：论文v1提交于2026-12-07 17:23:36 UTC，仓库在12月8日仍有推送。已读取论文摘要、方法概述、实验设置及结论，并通过GitHub核对仓库元数据与完整README，未安装或运行代码。作者9.9倍平均加速对应H200、三种循环模型、七项基准、Transformers后端、batch=1与贪心解码，不代表普通Transformer或任意并发条件；预印本未审稿。论文：https://arxiv.org/abs/2612.11533 。",
+          "url": "https://github.com/haiquanlu/LoopMax",
+          "publisher": "NUS / haiquanlu",
+          "publishedAt": "2026-12-07T17:23:36Z",
+          "retrievedAt": "2026-12-08T23:06:42Z",
+          "category": "opensource",
+          "tags": [
+            "推理加速",
+            "开源工具",
+            "循环Transformer"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "2026-12-09-morning-food-sensing",
+          "title": "Nature Food研究以多模态传感结合机器学习评估食物特征与变质",
+          "summary": "Nature Food发表FOOD平台研究，将自驱动微流体取样、电化学生物分子检测与流变测量集成到小型柔性装置。研究用任务专属机器学习分析多种理化信号，展示食物识别、类别区分、海鲜鉴别和动态变质评估等用途。",
+          "whyItMatters": "解读：把物理与化学测量融合后再做机器学习，比单凭食物外观更有希望形成现场检测工具；仍需检验跨食物、跨环境的可靠性与实际使用成本。",
+          "context": "原文发布日期2026-12-08，页面未提供可靠发布时分；仅读摘要、公开图目及数据和代码可用性说明，订阅全文未读，未验证实验。本文不报告无法核对条件的准确率，不将研究原型写成已认证食品安全设备。论文说明机器学习脚本见https://github.com/RLiuJ/Artificial-Tongue ，未对该代码执行复现。",
+          "url": "https://www.nature.com/articles/s43016-026-01479-x",
+          "publisher": "Nature Food",
+          "publishedAt": "2026-12-08",
+          "retrievedAt": "2026-12-08T23:06:42Z",
+          "category": "research",
+          "tags": [
+            "AI科学",
+            "食品检测",
+            "多模态传感"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "2026-12-09-morning-seoul-drive",
+          "title": "Seoul Drive Model将真实街道与交通仿真接入可编程视频世界",
+          "summary": "KAIST、NAVER AI Lab等团队提出Seoul Drive Model，把车道级道路、信号和流量数据组成交通仿真，再生成对应真实街景的视频。服务器智能体把自然语言假设转成程序，周围车辆智能体依照局部观察反应；共享外观缓存用于保持不同视角的一致性。",
+          "whyItMatters": "解读：研究把“城市看起来怎样”推进到“指定交通事件会如何展开”，为应急与交通情景探索提供路径；仿真结果仍需现实校准，不能替代道路安全验证。",
+          "context": "近期精选补充：arXiv v1提交于2026-12-07 14:49:11 UTC。已读取摘要、方法概述、结论与附录F局限性，未逐表复核或运行系统；预印本未审稿。作者指出系统依赖城市车道、信号、流量和附近街景数据，部分生成车辆会突然出现或消失；模拟视频必须明确标识，不能当作真实街道事件。",
+          "url": "https://arxiv.org/abs/2612.11222",
+          "publisher": "arXiv / KAIST、NAVER AI Lab等",
+          "publishedAt": "2026-12-07T14:49:11Z",
+          "retrievedAt": "2026-12-08T23:06:42Z",
+          "category": "research",
+          "tags": [
+            "世界模型",
+            "交通仿真",
+            "具身智能"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-08T23:06:43.286Z"
+}
