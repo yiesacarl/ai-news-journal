@@ -192,7 +192,198 @@
           "importance": 3
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-09T11:06:59Z",
+      "searchCount": 32,
+      "collectionWindow": {
+        "start": "2026-12-06T11:02:20Z",
+        "end": "2026-12-09T11:06:59Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "worldlabs-atlas-report-20261208",
+          "title": "World Labs 公开 Atlas 技术报告，将重建与生成统一为视图合成",
+          "summary": "World Labs 发布 Atlas 技术报告：逐帧自回归扩散模型接收文字、图像、深度和时间信息，根据已有或生成的视图继续合成场景。此次新增的是方法披露；产品已于11月上线，公司计划2027年初发布代码与权重。",
+          "whyItMatters": "解读：统一场景重建和生成有助于连接真实采集与虚拟世界制作。技术报告公开可供评估，但开放权重仍是后续计划。",
+          "context": "近期精选补充；原文发布2026-12-08，未提供可靠时分。已读官方技术博客摘要、引言和发布安排，未逐表复核完整论文或运行模型；性能比较为作者报告。",
+          "url": "https://worldlabs.ai/blog/atlas-paper",
+          "publisher": "World Labs",
+          "publishedAt": "2026-12-08",
+          "retrievedAt": "2026-12-09T11:06:59Z",
+          "category": "research",
+          "tags": [
+            "世界模型",
+            "三维重建",
+            "技术报告"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "meta-muse-ember11-20261207",
+          "title": "Muse Ember 1.1 面向高频智能体任务，降低单价并取消长上下文溢价",
+          "summary": "Meta 发布 Muse Ember 1.1，已接入 Muse Code 与 Meta Model API，定位为编程子任务、工具工作流和多模态文档处理的执行模型。常规定价为每百万输入0.07美元、输出0.35美元，较1.0降低30%，长提示不再另收溢价；研究博客披露多项指定基准进展。",
+          "whyItMatters": "解读：高频执行模型的成本变化会影响智能体编排方式；能力提升和任务总成本应在实际工作流中一起验证，不能从单价推算所有任务收益。",
+          "context": "近期精选补充；开发者公告发布2026-12-07，研究博客发布2026-12-08。已读两份官方公告的功能、价格、评测表与条件；未调用API。研究博客：https://research.meta.ai/blog/muse-ember-1-1 。",
+          "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+          "publisher": "Meta",
+          "publishedAt": "2026-12-07",
+          "retrievedAt": "2026-12-09T11:06:59Z",
+          "category": "product",
+          "tags": [
+            "智能体",
+            "推理成本",
+            "多模态"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "claude-tess-search-disclosure-20261208",
+          "title": "天文学研究者披露 Claude 搜索档案影像的过程，目标仍是矮行星候选",
+          "summary": "多伦多大学研究者在 Anthropic 网站介绍，Claude 编写移位叠加程序，搜索 TESS 并追查其他巡天档案中的同一天体。该对象也被 MIT 团队独立找到，双方随后合并观测。12月8日公开的是 AI 辅助搜索流程；天体发现与相关预印本已在11月出现。",
+          "whyItMatters": "解读：价值在于公开数据检索、编程和跨档案复核如何衔接。该案例仍包含人的专业核验，不能写成 AI 已独立确认新行星或发现“第九行星”。",
+          "context": "近期精选补充；原文发布2026-12-08。已读作者署名叙述全文，并读取其链接的 arXiv:2611.18452 摘要与提交记录；后者v1为2026-11-13，本条不将它冒充新论文。未审阅原始影像或独立拟合轨道，候选分类和大小估计仍有条件。",
+          "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+          "publisher": "Anthropic / Nolan Koblischke",
+          "publishedAt": "2026-12-08",
+          "retrievedAt": "2026-12-09T11:06:59Z",
+          "category": "research",
+          "tags": [
+            "AI科学",
+            "天文学",
+            "公开数据"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "iceberg-nature-methods-20261209",
+          "title": "ICEBERG 期刊论文以分子碎裂预测辅助未知化合物鉴定",
+          "summary": "Nature Methods 发表 ICEBERG 研究，以几何深度学习预测碰撞诱导碎裂及相对强度，再对候选结构排序。作者在 NIST’20 的指定[M+H]+子集报告40%首位命中、92%前十命中；在 MassSpecGym 上分别为42%和81%。真结构若不在候选集中，结果只能视为排序假说。",
+          "whyItMatters": "解读：把碎裂机理和实验条件纳入模型，可帮助缩小代谢物与污染物鉴定的候选范围；候选排序仍需实验确认。",
+          "context": "原文期刊发布日期2026-12-09；研究此前已有预印本，此次为期刊发表。已读摘要、正文开头的任务边界及数据和代码声明，并读MIT研究介绍；未阅读全文或复现。训练测试代码公开，NIST’20数据及相关权重获取存在许可条件。",
+          "url": "https://www.nature.com/articles/s41592-026-03376-4",
+          "publisher": "Nature Methods",
+          "publishedAt": "2026-12-09",
+          "retrievedAt": "2026-12-09T11:06:59Z",
+          "category": "research",
+          "tags": [
+            "质谱",
+            "分子鉴定",
+            "AI科学"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "eims-agentic-microscopy-20261209",
+          "title": "具身智能显微系统把科学意图连接到硬件控制与动态采集",
+          "summary": "Nature Methods 发表 EIMS 显微自动化研究，将显微镜视为半自主机器人，让通用AI的推理参与多步动作生成、目标区域探索及成像参数调整。论文公开页面还列出动态捕捉药物诱导细胞变化等实验图目，并提供代码与数据入口。",
+          "whyItMatters": "解读：从预设采集脚本转向观察后再决策，有机会提高稀疏、动态生物过程的采集效率；研究系统还需要按设备与实验条件验证。",
+          "context": "原文发布2026-12-09。仅读摘要、公开图目及代码和数据可用性声明，订阅全文与补充视频未读，未操作仪器；不报告无法核对条件的性能数字。作者代码入口：https://github.com/ICS-MR/Embodied-Intelligence-Enables-Agentic-Exploration-in-Microscopy 。",
+          "url": "https://www.nature.com/articles/s41592-026-03312-6",
+          "publisher": "Nature Methods",
+          "publishedAt": "2026-12-09",
+          "retrievedAt": "2026-12-09T11:06:59Z",
+          "category": "research",
+          "tags": [
+            "显微成像",
+            "实验自动化",
+            "具身智能"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "adaptfm-periodical-framework-20261209",
+          "title": "AdaptFM 提供三维生物图像分割的交互标注、基准比较与微调流程",
+          "summary": "Nature Methods 通信介绍 AdaptFM：先建立可交互修正的人类标注，再比较多种基础与深度学习模型；零样本效果不足时，可微调支持的模型或训练 nnUNet 等方法。框架提供多种分割指标、模型管理及自定义算法接口，并公开代码和示例数据。",
+          "whyItMatters": "解读：同一数据上的标注、比较和迭代微调流程，比直接套用单一基础模型更便于判断实验是否受益。",
+          "context": "原文发布2026-12-09。已读期刊公开正文预览及数据、代码说明，未读取订阅内容或运行仓库。说明要求Conda、GPU版PyTorch，并列出Linux/WSL2、NVIDIA及CUDA≥12.6的测试环境；代码：https://github.com/Zhao-Lab-UW-DHO/AdaptFM 。",
+          "url": "https://www.nature.com/articles/s41592-026-03417-y",
+          "publisher": "Nature Methods",
+          "publishedAt": "2026-12-09",
+          "retrievedAt": "2026-12-09T11:06:59Z",
+          "category": "opensource",
+          "tags": [
+            "生物图像",
+            "图像分割",
+            "可复现工具"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "omai-vlx-decide-report-20261207",
+          "title": "OmAI 披露 VLX-Decide：用一次前向传播给多模态候选动作打分",
+          "summary": "OmAI 的 VLX-Decide 将指令、图像或视频等上下文与给定候选集合映射为概率分布，支持选择、二元核验和等级评分。其 Mixture of Readouts 融合选项编码与候选表征。技术报告提出4400项图像视频决策评测；官方2B模型页面现已列出预览权重和本地加载说明。",
+          "whyItMatters": "解读：直接对候选动作打分，可减少智能体解析自由文本的环节；候选集是否完整、概率是否在新场景仍可信，需要另做验证。",
+          "context": "近期精选补充；论文v1提交2026-12-07 16:28:11 UTC。仅读论文摘要，另已读官方中文README和Hugging Face 2B模型卡并核对文件列表；未下载运行。GitHub仍标Coming Soon，而HF明确为预览版，以此区分状态；许可为OmAI自定义条款，预印本未审稿。模型卡：https://huggingface.co/omlab/VLX-Decide-1.0-2B 。 官方中文说明：https://github.com/om-ai-lab/VLX-Decide/blob/main/README_zh.md 。",
+          "url": "https://arxiv.org/abs/2612.11416",
+          "publisher": "arXiv / OmAI Lab",
+          "publishedAt": "2026-12-07T16:28:11Z",
+          "retrievedAt": "2026-12-09T11:06:59Z",
+          "category": "research",
+          "tags": [
+            "中国AI",
+            "多模态决策",
+            "智能体"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "canva-cora-20261208",
+          "title": "Canva 开始推出 Cora，在编辑器内生成可继续修改的完整项目",
+          "summary": "Canva 推出创作助手 Cora，可组织跨格式项目并直接创建原生可编辑设计，结合品牌资料与已连接应用的上下文。官方介绍其采用单智能体承担完整项目，提供后台工作与三档能力选项；功能正在逐步向用户开放。",
+          "whyItMatters": "解读：可编辑成品与品牌上下文让设计助手更接近日常协作流程。实际开放范围与项目完成质量需在账号中确认。",
+          "context": "近期精选补充；原文发布2026-12-08。已读官方公告正文的架构、工作流与功能说明；未登录试用。公告不同段落的套餐开放表述存在差异，因此不承诺所有用户当下均可使用，也不采用厂商未经独立核验的降本比例。",
+          "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+          "publisher": "Canva",
+          "publishedAt": "2026-12-08",
+          "retrievedAt": "2026-12-09T11:06:59Z",
+          "category": "product",
+          "tags": [
+            "设计助手",
+            "可编辑设计",
+            "创作工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "anthropic-cryptanalysis-policy-20261208",
+          "title": "Anthropic 更新密码分析使用限制，并说明正常加密开发的边界",
+          "summary": "Anthropic 宣布禁止利用 Claude 开发破解广泛使用密码技术的新方法、改进方法，或求解其安全性依赖的数学问题，并在指定模型启用防护。官方说明，给应用添加加密、修复密码代码缺陷及非密码量子算法不属于本次限制意图，同时承认可能误拦合法研究。",
+          "whyItMatters": "解读：密码学与相关数学研究者需要重新评估工具的可用边界；限制声明本身不能证明现行加密已被攻破。",
+          "context": "近期精选补充；原文发布2026-12-08。已完整读取官方更新说明，并交叉核对TechCrunch同日报道线索；摘要严格依据官方条款说明，不推断超出公告的法律效力或实际破解能力，未测试防护。",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+          "publisher": "Anthropic",
+          "publishedAt": "2026-12-08",
+          "retrievedAt": "2026-12-09T11:06:59Z",
+          "category": "policy",
+          "tags": [
+            "密码学",
+            "使用政策",
+            "AI安全"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "quantum-feature-map-benchmark-20261209",
+          "title": "58数据集量子核评测未发现显著优势，作者强调统计检验能力有限",
+          "summary": "Scientific Reports 研究将六种量子特征映射与调优后的经典RBF及多项式核比较，使用58个真实与合成数据集、15个控制任务及5×2交叉验证，并对876次比较校正。该规模下没有量子编码在任何数据集上显著优于两种经典核；统计功效只足以排除较大优势。",
+          "whyItMatters": "解读：这提示量子机器学习评测应认真调参并处理多重比较。未发现显著优势不等于证明所有任务都无优势，尤其不能忽略实验检出能力。",
+          "context": "原文发布2026-12-09，为已接受论文的提前公开版本。仅读摘要与出版信息，未阅读全文、补充材料或复现。经全部比较校正后每数据集可检出的中位效应约为24个准确率百分点，摘要另有有限采样噪声模拟，均不能外推真实量子硬件。",
+          "url": "https://www.nature.com/articles/s41598-026-83414-5",
+          "publisher": "Scientific Reports",
+          "publishedAt": "2026-12-09",
+          "retrievedAt": "2026-12-09T11:06:59Z",
+          "category": "research",
+          "tags": [
+            "量子机器学习",
+            "统计检验",
+            "基准评测"
+          ],
+          "importance": 3
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-08T23:06:43.286Z"
+  "updatedAt": "2026-12-09T11:07:35.480Z"
 }
