@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-10",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-09T23:10:26Z",
+      "searchCount": 28,
+      "collectionWindow": {
+        "start": "2026-12-06T23:04:41Z",
+        "end": "2026-12-09T23:10:26Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "2026-12-10-morning-gemini-agent",
+          "title": "Google扩大全球企业Gemini智能体接入，将团队minis引入Workspace",
+          "summary": "Google宣布在网页与移动端扩大全球企业Gemini agent接入，并将多步骤任务带入Workspace。专用协作智能体minis进入预览，团队版本可拥有Workspace账号；管理员现可选择Claude Opus 5.5与Sonnet 5.5，OpenAI模型计划下周以预览形式接入。",
+          "whyItMatters": "解读：企业智能体开始围绕共享身份、授权数据和现有办公流程协作；跨模型选择也让组织能够按任务配置能力与成本。实际可用范围仍需看分阶段开放及组织设置。",
+          "context": "原文发布于2026-12-09 14:30 UTC；已读取Sundar Pichai官方公告正文，核对Workspace接入、团队身份及模型开放时间。本文未试用产品，也未把厂商客户案例或效率指标当作独立实验；minis属预览，不能将未来功能写成当前全面可用。",
+          "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+          "publisher": "Google",
+          "publishedAt": "2026-12-09T14:30:00Z",
+          "retrievedAt": "2026-12-09T23:10:26Z",
+          "category": "product",
+          "tags": [
+            "企业智能体",
+            "Workspace",
+            "多模型"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "2026-12-10-morning-kimi-cyber-evaluation",
+          "title": "英国AISI比较Kimi与Mythos网络靶场表现，强调与真实环境的差异",
+          "summary": "AISI报告Kimi K3.1 Pro与Claude Mythos 5在三套隔离网络靶场中的整体表现相近。在Doing Life中，两者分别完成3/10和2/10次任务；在最难Zero Energy中均为0/12。研究指向开放权重模型的攻击能力变化，而非证明两者在所有网络安全任务上等效。",
+          "whyItMatters": "解读：安全评测需要同时披露初始访问条件、预算、主动防守与样本量；部署方不能只凭模型是否开放权重判断风险，也不能把模拟靶场成功直接换算成现实组织被攻破的概率。",
+          "context": "近期精选补充：AISI原文日期2026-12-08，未标可靠发布时分；Kimi模型本身在10月发布、11月开放权重。已完整读取评测设置、结果与局限，并交叉阅读12月9日The Guardian报道。Doing Life每次预算2亿token，Zero Energy为4亿；Mythos系统级防护关闭，全部测试在无互联网隔离环境进行，无主动防守。10至12次尝试不足以证明统计等价；本条未执行任何攻击测试。",
+          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+          "publisher": "UK AI Security Institute",
+          "publishedAt": "2026-12-08",
+          "retrievedAt": "2026-12-09T23:10:26Z",
+          "category": "research",
+          "tags": [
+            "AI安全",
+            "网络安全评测",
+            "开放权重"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "2026-12-10-morning-radar-rare-disease",
+          "title": "RaDaR罕见病辅助诊断研究发表于Nature Medicine，开放模型与训练资源",
+          "summary": "研究者介绍320亿参数推理模型RaDaR，使用49,170份公开病例与104,666份合成病例训练，并开展外部验证、回顾性分析及基于病例材料的随机医生辅助试验。期刊摘要报告，RaDaR辅助组的诊断准确率高于仅使用互联网搜索的对照组；模型权重和训练资源已有公开入口。",
+          "whyItMatters": "解读：相较只比较模型答题分数，医生辅助试验更有助于了解人机配合的收益；研究价值也在于公开开发路径，但仍不能把诊断建议等同于患者结局改善。",
+          "context": "原文期刊发布日期2026-12-09，早期预印本已于6月出现，本次为期刊发表进展。期刊仅读摘要、数据及代码说明，另读取GitHub README，并补读早期预印本的试验结果与方法；订阅正文未读。预印本记载84名医生入组、76名完成，每人评估5份确诊病例材料，比较互联网搜索与搜索加RaDaR；并非前瞻性患者结局试验，本条不外推诊断时间收益。部分验证病例因隐私未公开，模型须由合格医生独立审查。",
+          "url": "https://www.nature.com/articles/s41591-026-04765-0",
+          "publisher": "Nature Medicine",
+          "publishedAt": "2026-12-09",
+          "retrievedAt": "2026-12-09T23:10:26Z",
+          "category": "research",
+          "tags": [
+            "AI医疗",
+            "罕见病",
+            "随机试验"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "2026-12-10-morning-riboloop",
+          "title": "RiboLoop用共享循环层学习RNA表征，同时追踪功能与结构信息的形成",
+          "summary": "RiboLoop将同一组Transformer层反复用于RNA序列建模，以增加计算深度而不同比增加参数。作者在31项非编码RNA实验中进行零样本突变效应预测，并通过冻结表征上的小预测器比较结构、结合与功能任务；稀疏自编码器分析进一步探索不同循环中出现的生物学特征。",
+          "whyItMatters": "解读：这条路线兼顾较小参数量与可分析的计算过程，为缺少结构数据的RNA研究提供工具，也有助于提出可实验检验的分子假设。预测与可解释特征仍需生物学验证。",
+          "context": "近期精选补充：arXiv v1提交于2026-12-08 03:55:40 UTC。已读取摘要、讨论及数据/代码可用性部分，未逐项复核结果表或运行实验；预印本未审稿。排名限于论文指定任务和评价协议，不能外推药物研发效果。论文注明代码采用PolyForm Noncommercial 1.0.0、检查点采用CC BY-NC 4.0，存在非商业使用限制。",
+          "url": "https://arxiv.org/abs/2612.12434",
+          "publisher": "arXiv / RiboLoop研究团队",
+          "publishedAt": "2026-12-08T03:55:40Z",
+          "retrievedAt": "2026-12-09T23:10:26Z",
+          "category": "research",
+          "tags": [
+            "AI科学",
+            "RNA",
+            "循环模型"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "2026-12-10-morning-theta",
+          "title": "Theta开放权重空间模型，将神经网络参数编码为可优化的潜在表示",
+          "summary": "Weight Space Labs发布Theta，最大版本含30亿参数，以5万份筛选后的开放权重模型训练。它对网络权重进行编码和重建，并展示模型检索、重建后细化及潜在空间优化。团队同时提供200M、1B与3B检查点、代码示例和评测模型集合。",
+          "whyItMatters": "解读：将权重作为数据模态，为模型比较、压缩和优化提供了另一类研究工具；价值取决于能否保存原模型功能，不能仅以权重重建误差代替下游任务表现。",
+          "context": "近期精选补充：官方研究文章发布日期2026-12-08，未提供精确时分。已读取方法、训练集合、重建实验与结论，并核对GitHub README中的结果与MIT代码许可；未运行模型。作者报告ImageNet ResNet-50重建后top-1为60.4%、十步潜在细化后67.4%，原模型为76.3%；重建仍有损失，不能称其已替代训练或能无损压缩任意模型。",
+          "url": "https://weightspacelabs.ai/theta/",
+          "publisher": "Weight Space Labs",
+          "publishedAt": "2026-12-08",
+          "retrievedAt": "2026-12-09T23:10:26Z",
+          "category": "opensource",
+          "tags": [
+            "权重空间",
+            "模型压缩",
+            "开放模型"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "2026-12-10-morning-world-mechanics",
+          "title": "World Mechanics获3000万美元pre-seed融资，研究物理AI可解释性",
+          "summary": "World Mechanics以公益公司形式公开亮相，宣布由a16z领投的3000万美元pre-seed融资。团队聚焦世界模型、视频和多模态系统的可解释性，试图识别模型学到的物理概念，并将异常行为追溯至训练数据；资金将用于研究招聘与早期合作。",
+          "whyItMatters": "解读：机器人与医疗等应用需要了解模型为什么判断错误，而不只追求平均分提升；可解释工具可能成为部署基础设施，但融资不等于安全能力已经得到验证。",
+          "context": "公司通过PR Newswire发布的公告时间为2026-12-09 13:53美国东部时间，即18:53 UTC；已完整读取公告正文，并读取a16z同日投资说明交叉核对轮次、金额和方向。示范项目及商业前景属于团队和投资方陈述，未独立验证，也未将研究合作写成已完成规模化部署。",
+          "url": "https://www.prnewswire.com/news-releases/world-mechanics-launches-with-30m-pre-seed-led-by-a16z-to-reverse-engineer-ais-black-box-in-the-physical-world-302962371.html",
+          "publisher": "World Mechanics / PR Newswire",
+          "publishedAt": "2026-12-09T18:53:00Z",
+          "retrievedAt": "2026-12-09T23:10:26Z",
+          "category": "business",
+          "tags": [
+            "融资",
+            "物理AI",
+            "可解释性"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "2026-12-10-morning-amphionlive",
+          "title": "AmphionLive公开全双工语音栈，将语音前端与异步智能体任务连接",
+          "summary": "AmphionLive公开技术报告、模型、数据及运行框架，让语音前端在聆听和说话时调用工具，或把长任务委派给后端智能体。EmiliaDuplex包含约5.58万小时生成式双通道对话；项目提供1.7B、4B和9B等规格，并接入多种编码智能体。",
+          "whyItMatters": "解读：可插话、修正和持续获知进度的交互方式，让语音有机会从问答入口变成长任务的控制界面；开放数据与工具链便于研究者检查失败模式。",
+          "context": "近期精选补充：论文v1于2026-12-08 18:56:50 UTC提交，仓库12月9日公告报告上线。已读取摘要、模型架构、结论与合成数据局限，并核对README及Apache-2.0仓库元数据，未安装或运行。80毫秒为模型决策帧周期，不是端到端响应或打断延迟；作者报告真人停顿、无关背景语音及任务委派仍有明显不足，预印本未审稿。",
+          "url": "https://github.com/AmphionTeam/AmphionLive",
+          "publisher": "AmphionTeam",
+          "publishedAt": "2026-12-08T18:56:50Z",
+          "retrievedAt": "2026-12-09T23:10:26Z",
+          "category": "opensource",
+          "tags": [
+            "全双工语音",
+            "智能体工具",
+            "开放数据"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "2026-12-10-morning-risknet-v3",
+          "title": "RiskNet v3期刊论文整理中英文AI风险报道，明确区分新闻记录与事件",
+          "summary": "Scientific Data发表RiskNet v3数据说明：资源包含774,814条AI风险相关报道记录及69,700个对齐事件，另提供模型估计的报道—事件链接和多维标签。方法结合筛选、检索、匹配与聚类，并区分专家审核基准标签和全语料模型预测。",
+          "whyItMatters": "解读：对风险报道按事件去重、保留来源和不确定性，有利于研究跨语言风险分布，也能减少把同一事件的多篇报道重复计数的问题。",
+          "context": "期刊页面发布日期2026-12-09；本次为数据说明发表，不代表这些事件当天发生。已读取摘要、方法概述、中文验证局限与数据/代码说明，未重跑全部管线或审计记录。作者明确资源不是穷尽性事件普查或法律认定；中文验证仍受系统初始聚类抽样影响，69,700不能当作经独立确证的伤害事件总数。",
+          "url": "https://www.nature.com/articles/s41597-026-08992-5",
+          "publisher": "Scientific Data",
+          "publishedAt": "2026-12-09",
+          "retrievedAt": "2026-12-09T23:10:26Z",
+          "category": "research",
+          "tags": [
+            "AI风险",
+            "数据集",
+            "跨语言研究"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "2026-12-10-morning-earth-change",
+          "title": "ChangeScan用自然语言查找遥感变化，将地点与时间纳入同一评测",
+          "summary": "研究者提出开放词汇变化定位任务：给出自然语言变化描述，从影像序列中找出发生地点和时间。团队构建FCEarth与FCPrague两套数据，分别包含1,529条全球卫星序列和1,178条布拉格航拍序列，并提出无需任务训练的ChangeScan方法。",
+          "whyItMatters": "解读：把长期遥感档案变成可描述式检索资源，有助于环境与城市变化研究；结果应作为人工检查的候选线索，而不是自动认定变化已经发生。",
+          "context": "近期精选补充：arXiv v1提交于2026-12-08 17:32:17 UTC。已读取摘要、结论和附录H局限性，未逐表复核或复现实验；预印本未审稿。空间输出为图像或3×3网格单元，并非变化区域分割；FCPrague航拍间隔两三年，时间精度受采样限制，评分也不是校准后的发生概率。",
+          "url": "https://arxiv.org/abs/2612.13564",
+          "publisher": "arXiv / ChangeScan研究团队",
+          "publishedAt": "2026-12-08T17:32:17Z",
+          "retrievedAt": "2026-12-09T23:10:26Z",
+          "category": "research",
+          "tags": [
+            "遥感",
+            "AI科学",
+            "变化检测"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "2026-12-10-morning-fsoc-letter",
+          "title": "美国两名议员公开致函FSOC，要求说明AI账户访问与金融风险监管措施",
+          "summary": "Maxine Waters与Brittany Pettersen在FSOC的12月10日会议前公开致函，要求金融监管机构说明AI智能体账户访问、网络安全、第三方集中度和模型透明度等问题的应对措施，并要求12月22日前书面回复。",
+          "whyItMatters": "解读：智能体进入金融流程后，权限边界、责任分配和跨机构监督成为实际治理议题；是否采取新监管措施仍要观察后续回应。",
+          "context": "新闻稿发布于2026-12-09，所链接信函署期2026-12-08；已完整读取官方新闻稿，并读取六页PDF信函正文及问题清单，未逐一核实脚注引用的历史新闻。此为议员监督诉求，不是FSOC已采纳的新规；信中对账户访问、市场与政府政策的批评均属作者立场，不能当作本次已确认的新安全事件。",
+          "url": "https://democrats-financialservices.house.gov/news/documentsingle.aspx?DocumentID=415511",
+          "publisher": "美国众议院金融服务委员会民主党成员办公室",
+          "publishedAt": "2026-12-09",
+          "retrievedAt": "2026-12-09T23:10:26Z",
+          "category": "policy",
+          "tags": [
+            "金融监管",
+            "智能体权限",
+            "美国"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-09T23:10:26.537Z"
+}
