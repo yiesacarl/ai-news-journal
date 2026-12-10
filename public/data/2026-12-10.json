@@ -192,7 +192,198 @@
           "importance": 3
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-10T11:06:01Z",
+      "searchCount": 40,
+      "collectionWindow": {
+        "start": "2026-12-07T11:01:22Z",
+        "end": "2026-12-10T11:06:01Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "meta-universal-brain-20261209",
+          "title": "Meta 开放 Universal Brain Model，让五类脑活动记录共用模型骨干",
+          "summary": "Meta FAIR 公开 Universal Brain Model 与 NeuralBench，研究将EEG、MEG、颅内电信号、fMRI及fNIRS接入统一编码架构。研究训练集合计11.3万小时，评测含74项任务；当前开放四档v0.1检查点，但仓库注明它们仅使用部分预训练研究数据，完整更新与大模型仍待发布。",
+          "whyItMatters": "解读：统一输入处理、模型和基准，有助于跨设备比较脑活动表征。论文评测结果不能直接等同于当前下载权重的全部能力，更不代表已可临床诊断或任意“读心”。",
+          "context": "近期精选补充；项目于2026-12-09公开，GitHub初始提交为当日14:07:26 UTC。已读官方介绍、README的模型表、数据处理与教程说明，未阅读全文或运行模型。代码MIT许可，权重CC BY-NC 4.0，存在非商业限制；研究基准为作者报告。",
+          "url": "https://github.com/facebookresearch/universal-brain",
+          "publisher": "Meta FAIR",
+          "publishedAt": "2026-12-09",
+          "retrievedAt": "2026-12-10T11:06:01Z",
+          "category": "opensource",
+          "tags": [
+            "脑活动",
+            "AI科学",
+            "开放模型"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "openai-mazda-engineering-20261209",
+          "title": "OpenAI 与马自达披露仿真设计实践：局部优化可能增加整车阻力",
+          "summary": "OpenAI 介绍与马自达合作，让Astra操作设计、网格与仿真工具，迭代吸能部件和车身形状。一个车头方案降低了局部压力损失，却在更完整仿真中增加整车阻力；团队因此转向协同优化，并披露内部模型在工程仿真任务上的训练探索。",
+          "whyItMatters": "解读：案例的关键是评估范围与约束，而非单一性能倍数。更快生成方案会把瓶颈推向高保真验证，代理模型的误差也可能被优化过程利用。",
+          "context": "近期精选补充；原文发布2026-12-09，未给可靠时分。已读官方案例正文，包括局部失败、整车协作、代理模型和训练任务说明；未运行仿真或独立验证。所有改进均为指定仿真条件下的报告，不代表量产车辆实测收益，也不据此命名未发布模型。",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-09",
+          "retrievedAt": "2026-12-10T11:06:01Z",
+          "category": "research",
+          "tags": [
+            "AI工程",
+            "汽车设计",
+            "仿真验证"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "skyaudio-editbench-release-20261209",
+          "title": "昆仑万维公布 SkyAudio 与音频编辑基准，模型通过托管API使用",
+          "summary": "Skywork AI 在官方仓库公告 SkyAudio-V1，可统一理解、生成和编辑语音、音乐、环境声及混合声景，并发布 SkyAudio-EditBench。基准含74项任务、2220条请求；评估既检查指令是否完成，也检查周围音频是否被保留。模型推理走托管API，不能把评测代码公开写成模型权重开放。",
+          "whyItMatters": "解读：选择性编辑比重新生成整段更贴近配音和音效工作流；公开请求、目标音频及评分方法，便于观察哪些修改仍易失败。",
+          "context": "近期精选补充；本条依据仓库2026-12-09发布公告与评测资源开放。论文v1实际于2026-12-05提交，不冒充新论文。已完整读取README和评测说明，论文仅读摘要；未调用API或运行评测。Omni评分依赖模型裁判，另有1306条、45类任务的定量指标，不能把通过率当作人工验证。",
+          "url": "https://github.com/SkyworkAI/SkyAudio-V1",
+          "publisher": "Skywork AI / 昆仑万维",
+          "publishedAt": "2026-12-09",
+          "retrievedAt": "2026-12-10T11:06:01Z",
+          "category": "product",
+          "tags": [
+            "中国AI",
+            "音频编辑",
+            "开放基准"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "lingxi-photonics-financing-20261210",
+          "title": "灵熹光子披露累计数亿元融资，推进 AI 集群光互连原型验证",
+          "summary": "硬氪原创采访披露，灵熹光子近期连续完成多轮融资，累计获得数亿元支持，资金用于芯片流片、封装、测试线与团队建设。公司聚焦微环路线的CPO/OIO光引擎，光电芯片仍处验证与集成阶段，后续客户验证及小批量计划尚未完成。",
+          "whyItMatters": "解读：AI集群扩展不仅依赖计算芯片，也依赖互连带宽、功耗与封装工程；产业资本的参与有助于观察国内光互连供应链如何落地。",
+          "context": "原文发布2026-12-10 09:32（北京时间）。已完整读取36氪欧洲中文站原创采访；金额为多轮累计，未披露单轮精确金额。性能与量产时间来自公司陈述，未独立核验，不将计划写成已量产或已获得订单。",
+          "url": "https://eu.36kr.com/zh/p/4105737623996165",
+          "publisher": "36氪 / 硬氪",
+          "publishedAt": "2026-12-10T09:32:00+08:00",
+          "retrievedAt": "2026-12-10T11:06:01Z",
+          "category": "business",
+          "tags": [
+            "中国AI",
+            "光互连",
+            "融资"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "ai-weather-large-ensemble-20261209",
+          "title": "多AI气象模型集合研究发表于期刊，兼顾极端降水评分与不确定性缺陷",
+          "summary": "研究面向美国西部高分辨率概率降水预报，将数值天气模型的初始条件扰动，与多个变网格AI检查点带来的模型不确定性结合。作者报告部分极端降水指标改善，同时指出集合离散度与实际误差的关系较差，并探索分布校正和分层建模。",
+          "whyItMatters": "解读：概率预报的价值不只在平均准确率，还在集合能否可信表达风险。部分指标领先不能推导为对所有区域、天气或业务系统全面替代。",
+          "context": "近期精选补充；期刊发布日期2026-12-09，研究此前已有预印本与数据记录，本次为已接受论文提前公开。仅读原文摘要及出版信息，未读取完整PDF、补充材料或复现；因此不报告无法核对实验条件的提速倍数。",
+          "url": "https://www.nature.com/articles/s41612-026-01610-6",
+          "publisher": "npj Climate and Atmospheric Science",
+          "publishedAt": "2026-12-09",
+          "retrievedAt": "2026-12-10T11:06:01Z",
+          "category": "research",
+          "tags": [
+            "AI天气",
+            "极端降水",
+            "概率预报"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "google-mlkit-decisions-20261208",
+          "title": "Google 推出端侧 Decisions API Alpha，直接返回候选概率而非自由文本",
+          "summary": "Google 为AI Edge Gallery增加结构化决策示例，并提供ML Kit GenAI Decisions API Alpha。Android接口利用AICore中的Gemini Nano，单次预填充处理文字和图像状态，回答布尔、选择和等级问题；跨平台路线则由MediaPipe Tasks支持不同本地模型。",
+          "whyItMatters": "解读：明确候选集与概率阈值可用于界面门控、分类和路由，降低生成文本再解析的环节；实际置信度和误判风险仍需按任务校准。",
+          "context": "近期精选补充；官方公告发布2026-12-08。已读公告及Android指南的功能、设备和初始化条件；Alpha限支持Gemini Nano v4的设备，首次使用可能联网下载模型，之后本地推理，且无SLA与兼容性保证。未安装测试，不把游戏60 FPS当作模型推理帧率。",
+          "url": "https://developers.googleblog.com/en/on-device-structured-decisions-in-google-ai-edge-gallery/",
+          "publisher": "Google",
+          "publishedAt": "2026-12-08",
+          "retrievedAt": "2026-12-10T11:06:01Z",
+          "category": "product",
+          "tags": [
+            "端侧AI",
+            "结构化决策",
+            "开发工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "google-adk-kotlin20-20261209",
+          "title": "ADK Kotlin 2.0 引入显式工作流图，支持类型化节点、重试与人工检查点",
+          "summary": "Google 发布 ADK for Kotlin 2.0，将模型、工具、Kotlin函数与嵌套流程组合为工作流图。新能力包括类型化节点、并发分支汇合、条件路由、超时重试和人工输入暂停；公告同时介绍流式交互、多模型适配和追踪支持。",
+          "whyItMatters": "解读：对JVM团队，显式图结构更便于把业务规则放在模型决策之外，并检查任务在哪一步停下或失败。框架提供控制机制，不等于自动保证业务安全。",
+          "context": "近期精选补充；官方公告发布2026-12-09。已读工作流设计、DSL和示例说明，未运行示例或审计全部源码。属于实质编排能力扩展，不将声明式重试或人工检查点写成模型本身可靠性提升。",
+          "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+          "publisher": "Google",
+          "publishedAt": "2026-12-09",
+          "retrievedAt": "2026-12-10T11:06:01Z",
+          "category": "opensource",
+          "tags": [
+            "Kotlin",
+            "智能体框架",
+            "工作流"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "exa-seriesd-20261209",
+          "title": "Exa 完成5亿美元D轮，继续建设面向 AI 智能体的搜索基础设施",
+          "summary": "Menlo Ventures 宣布领投 Exa 的5亿美元D轮融资；TechCrunch报道估值为70亿美元。Exa围绕智能体检索建立抓取、索引、语义搜索与内容交付栈，并扩展数据来源。融资意味着搜索基础设施持续获投入，不等于其结果已被独立证明更准确。",
+          "whyItMatters": "解读：智能体需要可直接处理的内容、来源和过滤条件，搜索服务正成为模型之外的重要基础层。实际选型仍应测试时效、覆盖率、可追溯性与成本。",
+          "context": "近期精选补充；融资公告日期2026-12-09。已读领投方投资说明，并经Yahoo Finance读取TechCrunch同日完整报道交叉核对轮次、金额与估值；增长及营收为公司或投资方陈述，本文未审计，未据此提出投资建议。",
+          "url": "https://menlovc.com/perspective/search-is-different-in-the-ai-era-our-investment-in-exa/",
+          "publisher": "Menlo Ventures",
+          "publishedAt": "2026-12-09",
+          "retrievedAt": "2026-12-10T11:06:01Z",
+          "category": "business",
+          "tags": [
+            "智能体搜索",
+            "融资",
+            "AI基础设施"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "perplexity-multiplayer-teammates-20261209",
+          "title": "Perplexity 为 Teammates 增加共享项目，多名同事与智能体可协作编辑",
+          "summary": "Perplexity 推出 multiplayer Teammates，让同事与多个智能体使用同一Project的文件、产物和进度。每个Teammate可有独立指令及工具权限，审批请求发送给项目所有者；网页版先向Max订阅者开放，企业管理员可为组织启用。",
+          "whyItMatters": "解读：共享上下文和协作产物有助于减少任务交接，但团队仍需明确谁能下指令、谁负责最终审批，并检验并行修改的冲突处理。",
+          "context": "近期精选补充；官方博客索引标注2026-12-09，未给可靠时分。已读取官方站点/sk语言路由下的同篇英文正文全文及开放安排；未登录试用，不把协作演示当成独立生产力评测。",
+          "url": "https://www.perplexity.ai/sk/hub/blog/multiplayer-teammates",
+          "publisher": "Perplexity",
+          "publishedAt": "2026-12-09",
+          "retrievedAt": "2026-12-10T11:06:01Z",
+          "category": "product",
+          "tags": [
+            "人机协作",
+            "智能体",
+            "共享项目"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "cma-whatsapp-agent-investigation-20261209",
+          "title": "英国CMA调查 WhatsApp 对第三方 AI 智能体的限制，暂未作违法认定",
+          "summary": "英国竞争与市场管理局启动调查，审查Meta限制第三方AI助手和智能体经WhatsApp服务用户的做法。CMA表示拟考虑临时措施，以在调查期间维护竞争者接入；是否实施仍要听取Meta意见并评估证据，目前没有认定Meta违法。",
+          "whyItMatters": "解读：通信平台的接入条件会影响智能体分发、用户选择和开发者业务。调查启动、拟议措施与最终裁决是不同阶段。",
+          "context": "近期精选补充；官方公告与案件页均发布于2026-12-09。已完整读取新闻稿正文、拟议措施及案件页调查范围；这是监管机构立场和程序进展，不把指控表述为已证实事实，也不将其他地区措施套用到英国。",
+          "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+          "publisher": "英国CMA",
+          "publishedAt": "2026-12-09",
+          "retrievedAt": "2026-12-10T11:06:01Z",
+          "category": "policy",
+          "tags": [
+            "平台竞争",
+            "AI治理",
+            "英国"
+          ],
+          "importance": 4
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-09T23:10:26.537Z"
+  "updatedAt": "2026-12-10T11:06:02.128Z"
 }
