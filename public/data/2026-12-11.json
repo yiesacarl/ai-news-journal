@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-11",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-10T23:04:09Z",
+      "searchCount": 31,
+      "collectionWindow": {
+        "start": "2026-12-07T22:59:05Z",
+        "end": "2026-12-10T23:04:09Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "2026-12-11-morning-google-eyewear",
+          "title": "Google合作智能眼镜正式开售，将Gemini、实时翻译与导航带入镜架",
+          "summary": "Google宣布与Samsung、Gentle Monster及Warby Parker合作的智能眼镜开始销售。产品将摄像头、开放式音频与Gemini结合，可用于视觉问答、实时翻译、拍摄和语音导航；首发可用地区为美国与韩国，部分应用整合及通知功能受配对手机限制。",
+          "whyItMatters": "解读：此次进展从预告进入实际销售，便于观察视觉助手能否融入日常场景；手机兼容性、地区和拍摄隐私仍是评估可用性的关键。",
+          "context": "原文发布于2026-12-10 14:00 UTC；已读取Google官方开售文章正文及地区、账号和手机兼容性脚注，未试戴或独立测试。不是全球上市；需设置及兼容的18岁以上账号。部分通知总结、ETA和第三方应用功能仅在配对Pixel或Galaxy手机时可用，不将演示效果视为所有用户均能达到。",
+          "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+          "publisher": "Google",
+          "publishedAt": "2026-12-10T14:00:00Z",
+          "retrievedAt": "2026-12-10T23:04:09Z",
+          "category": "product",
+          "tags": [
+            "智能眼镜",
+            "多模态助手",
+            "可穿戴"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "2026-12-11-morning-claude-duet",
+          "title": "Claude Duet结束研究预览，向更多订阅用户开放持续运行的工作助手",
+          "summary": "Anthropic宣布Claude Duet取消候补名单，在150多个国家向Pro、Max、Ultra与Team订阅用户开放。它通过独立应用协调连接的邮件、日历及工作任务，并使用云端计算机和浏览器持续执行工作；新增任务视图与可接管的浏览器过程。",
+          "whyItMatters": "解读：持续运行的助手需要把主动性、权限和执行过程同时呈现给用户，产品从研究预览转向更广泛开放，是检验这一协作方式的重要阶段。",
+          "context": "官方发布日期2026-12-10，未提供可靠具体时分；已读取官方公告的开放范围、预览反馈、任务界面与控制说明，未试用。EEA、英国和瑞士暂不在开放范围，Enterprise仍需申请私人测试。减少审批等效果为厂商陈述；其分类器和审批机制不能被写成已证明能消除错误或越权。",
+          "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "publisher": "Anthropic",
+          "publishedAt": "2026-12-10",
+          "retrievedAt": "2026-12-10T23:04:09Z",
+          "category": "product",
+          "tags": [
+            "工作智能体",
+            "云端执行",
+            "人机协作"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "2026-12-11-morning-opticslab",
+          "title": "OpticsLab开放模拟光学实验环境，要求智能体给出校准后的测量结果",
+          "summary": "OpticsLab将20类光学实验做成可交互基准，加入噪声、热漂移、机械回差和不可逆损伤等不理想因素。任务按隐藏物理状态确定性评分，既要求满足实验规格，也要求误差区间覆盖真实值；论文比较18种模型，最强模型在严格协议下也仅完成约一半任务。",
+          "whyItMatters": "解读：科研智能体不能只给出听起来正确的步骤，还要在有限预算和不完美仪器下获得可信测量；这一基准把结果校准与实验操作结合起来。",
+          "context": "近期精选补充：arXiv v1于2026-12-08 12:34:48 UTC提交，v2于12月9日05:45:25 UTC修订；本条不把修订时间当作首次发布。已读取摘要、结论及局限，并通过GitHub核对README、200项评测/800项开发任务和MIT代码许可，未运行环境。预印本未审稿；大部分主题以解析极限验证，只有部分与真实实验数据比对，不能称智能体已在真实实验室自主完成同等工作。",
+          "url": "https://arxiv.org/abs/2612.13082",
+          "publisher": "arXiv / OpticsLab研究团队",
+          "publishedAt": "2026-12-08T12:34:48Z",
+          "retrievedAt": "2026-12-10T23:04:09Z",
+          "category": "research",
+          "tags": [
+            "AI科学",
+            "光学实验",
+            "可复现基准"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "2026-12-11-morning-spec2repo",
+          "title": "Spec2Repo从行为规格评估完整软件生成，区分测试通过与功能完整",
+          "summary": "Spec2Repo提供五种编程语言的150项从零建库任务，仅给智能体行为规格与公开接口，让其自行决定内部设计。基准以16,597个测试用例检查1,962项能力；六种前沿模型在两套智能体框架下受测，最佳模型完成73.2%的能力，但完全解决的任务仅占8.7%。",
+          "whyItMatters": "解读：高比例单测通过可能掩盖组件交接处遗漏的行为；独立于生成实现的验收规格与测试，更能揭示软件是否真正完成。",
+          "context": "近期精选补充：arXiv v1提交于2026-12-08 14:17:54 UTC，v2于12月9日05:55:11 UTC修订。已读取摘要、评测流程说明和结论，未逐表复核或运行全部任务；预印本未审稿。73.2%是全部测试均通过的能力占比，8.7%是整项任务完成率，不能与普通单测通过率或所有现实软件项目的成功率混为一谈。",
+          "url": "https://arxiv.org/abs/2612.13254",
+          "publisher": "arXiv / 阿里巴巴研究团队",
+          "publishedAt": "2026-12-08T14:17:54Z",
+          "retrievedAt": "2026-12-10T23:04:09Z",
+          "category": "research",
+          "tags": [
+            "编码智能体",
+            "软件验证",
+            "基准评测"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "2026-12-11-morning-transcribepsy2",
+          "title": "Tether开放TranscribePsy2语音识别模型，将手机离线支持扩展至25种语言",
+          "summary": "Tether AI Research发布TranscribePsy2：627M参数版本覆盖25种欧洲语言，254M参数版本面向其中8种语言。团队提供NeMo检查点、GGUF量化文件和示例GPU构建；25语言版本最小文件约411 MiB，可通过相应运行时在设备端转录。",
+          "whyItMatters": "解读：离线语音识别可减少音频上传和网络依赖；两个大小档位及现成量化文件，为受限设备的实际评估提供了入口。",
+          "context": "官方Hugging Face文章发布于2026-12-10 09:18:08 UTC；已读取发布正文、模型规格、评测协议和运行格式说明，未下载权重或复现测试。模型采用Apache 2.0，作者定位为研究及教育用途；支持的是列明的欧洲语言，不包含普通话。排行榜对比为厂商按12月2日快照自行准备，正式提交仍在进行；GPU批处理速度不能当作手机端实时表现。",
+          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "publisher": "Tether AI Research / Hugging Face",
+          "publishedAt": "2026-12-10T09:18:08Z",
+          "retrievedAt": "2026-12-10T23:04:09Z",
+          "category": "opensource",
+          "tags": [
+            "离线语音识别",
+            "端侧AI",
+            "开放权重"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "2026-12-11-morning-synthid-c2pa",
+          "title": "Google扩展SynthID Detector的来源凭证检查，图片Verify AI API正式开放",
+          "summary": "Google宣布SynthID Detector在检查不可见水印之外，开始读取上传图像、视频和音频中的C2PA内容凭证。Google Cloud的Verify AI API也面向图像正式开放，将内容凭证与更广泛的AI图像检测整合到同一接口。",
+          "whyItMatters": "解读：把来源凭证和生成检测放到同一工作流，有助于媒体核验与内容治理；但凭证是否存在、是否检出水印和内容是否真实，是不同问题。",
+          "context": "原文发布于2026-12-10 17:00 UTC；已完整读取Google官方短公告，未测试Detector或调用API。本次API正式开放范围明确为图片，不能延伸为全部音视频接口；本条不声称工具能识别所有AI作品，也不把未检出凭证当作人类创作或真实性证明。",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "publisher": "Google",
+          "publishedAt": "2026-12-10T17:00:00Z",
+          "retrievedAt": "2026-12-10T23:04:09Z",
+          "category": "product",
+          "tags": [
+            "内容来源",
+            "C2PA",
+            "生成内容检测"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "2026-12-11-morning-rogo-series-e",
+          "title": "Rogo宣布4亿美元E轮融资，扩展面向金融机构的AI工作流",
+          "summary": "金融AI平台Rogo宣布完成4亿美元E轮融资，估值37.5亿美元，由Bessemer Venture Partners与General Catalyst共同领投。公司将资金投入工程、研究、产品及金融行业人才，继续把模型能力与机构自有数据、分析及尽调流程结合。",
+          "whyItMatters": "解读：垂直行业AI的竞争正从通用对话转向嵌入专业工作流；融资规模与客户扩张仍不能直接证明单位经济或投资决策质量。",
+          "context": "公司经PR Newswire发布的公告为2026-12-10 09:00美国东部时间，即14:00 UTC；已读取公告正文，并阅读AOL转载的Reuters完整报道交叉核对金额、轮次、估值及领投方。ARR与客户数量属于公司披露，未经本条审计；Reuters注明公司未披露盈利能力或单位经济，不能将ARR视为利润。",
+          "url": "https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302963302.html",
+          "publisher": "Rogo / PR Newswire",
+          "publishedAt": "2026-12-10T14:00:00Z",
+          "retrievedAt": "2026-12-10T23:04:09Z",
+          "category": "business",
+          "tags": [
+            "融资",
+            "金融AI",
+            "企业工作流"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "2026-12-11-morning-gpu-power-mix",
+          "title": "Nature Communications研究：混合AI负载可平滑总体功率，却仍放大短时爬坡",
+          "summary": "研究用实际工作负载轨迹校准模型，分析共享GPU池中批处理与在线推理的组合。中间比例下，批任务填补推理空隙，使总体功率更平稳；但短时功率爬坡会先上升，再在高推理占比、容量受限时下降，说明不同波动指标可能向相反方向变化。",
+          "whyItMatters": "解读：电网规划需要关注功率随时间如何变化，而不能只看年耗电或平均负荷；调度优化也应同时检查多种时间尺度。",
+          "context": "期刊发布日期2026-12-10，为已接收、提前公开的Article in Press，最终编辑版尚待替换；早期预印本已于4月出现。已读取期刊摘要与公开PDF的模型设置、主要结果说明，未复现实验。模型以MIT批任务、Azure请求及推理服务测量校准，固定GPU容量和利用率比较负载组合；这是GPU功率建模，不是对所有商业数据中心或整个电网的直接实测结论。",
+          "url": "https://www.nature.com/articles/s41467-026-79665-5",
+          "publisher": "Nature Communications",
+          "publishedAt": "2026-12-10",
+          "retrievedAt": "2026-12-10T23:04:09Z",
+          "category": "research",
+          "tags": [
+            "AI基础设施",
+            "能源",
+            "电网建模"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "2026-12-11-morning-inference-energy-water",
+          "title": "OpenAI披露查询级能耗与用水估算，平均值与中位数差异明显",
+          "summary": "OpenAI公布基于2026年7月ChatGPT及Codex请求的研究：单次查询用电中位数为0.33 Wh，平均值为2.9 Wh；现场耗水中位数0.002 mL、平均值0.97 mL。美国站点发电侧耗水另行估算，强调重任务及机房差异会显著拉高平均值。",
+          "whyItMatters": "解读：衡量AI资源消耗时，必须说明查询定义、统计分布、直接与间接用水，以及是否包含训练和建设；用一个典型查询数字推算整体足迹容易失真。",
+          "context": "近期精选补充：官方文章和技术报告日期2026-12-09，测量月份为7月，不是当天实时耗用。已读取官方文章正文及报告的摘要、抽样方法、排除项与外部审阅说明；研究抽样0.1%查询，机房数据覆盖超过四分之一推理容量。主要指标不含API、训练及芯片/机房建设；电网水耗和排放仅覆盖美国，底层记录未公开给外部审阅者。各项中位数不属于同一个查询，不能相加。",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-09",
+          "retrievedAt": "2026-12-10T23:04:09Z",
+          "category": "research",
+          "tags": [
+            "能源测量",
+            "用水",
+            "研究透明度"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "2026-12-11-morning-trace-act",
+          "title": "美国议员提出TRACE Act，拟对特定模型上传下载建立身份登记",
+          "summary": "Josh Gottheimer与John Moolenaar宣布提出TRACE Act，拟要求覆盖平台在特定AI模型、智能体或工具上传下载前收集并保存登记信息。公开文本区分下载者的姓名、国家、所属机构及验证联系方式，与上传者个人或组织的身份证明要求。",
+          "whyItMatters": "解读：提案可能影响开放模型分发平台与研究者的访问方式，关键在于受覆盖模型的定义、后续规则及数据保护；目前应观察立法进展，而非按已生效义务解读。",
+          "context": "近期精选补充：议员新闻稿发布日期2026-12-09，链接草案页脚为12月7日制稿时间。已读取官方新闻稿和11页公开法案文本中的登记、罚则、定义等条款，未将新闻稿的历史攻击归因逐项核实。受覆盖对象取决于文本中的外国关注实体来源、能力/参数及指定条件，不是所有GitHub下载都要实名；这只是提案，尚非已生效法律。",
+          "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+          "publisher": "美国众议员Josh Gottheimer办公室",
+          "publishedAt": "2026-12-09",
+          "retrievedAt": "2026-12-10T23:04:09Z",
+          "category": "policy",
+          "tags": [
+            "开放模型",
+            "政策提案",
+            "身份登记"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-10T23:04:34.145Z"
+}
