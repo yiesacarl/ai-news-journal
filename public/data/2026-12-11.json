@@ -192,7 +192,198 @@
           "importance": 3
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-11T11:00:57Z",
+      "searchCount": 28,
+      "collectionWindow": {
+        "start": "2026-12-08T11:00:57Z",
+        "end": "2026-12-11T11:00:57Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "alphafold-kinome-20261210",
+          "title": "AlphaFold Kinome发布跨六物种激酶预测图谱，帮助缩小实验筛选范围",
+          "summary": "DeepMind与EMBL-EBI发布逾1.5亿条激酶信号预测，将激酶、完整底物蛋白和辅因子共同建模。在人类未见位点、372种活性丝氨酸/苏氨酸激酶的评测中，已知激酶的候选排名优于肽段筛选；数据库同时提供交互概率与位点可信度。",
+          "whyItMatters": "解读：研究者可按可信度安排验证实验，帮助追踪细胞信号通路；预测图谱仍需湿实验确认。",
+          "context": "近期精选补充。原文2026-12-10；读取官方介绍、评测和置信度说明，未通读链接论文。1.5亿为预测数量，不是实验确证的调控关系。",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "publisher": "Google DeepMind",
+          "publishedAt": "2026-12-10",
+          "retrievedAt": "2026-12-11T11:00:57Z",
+          "category": "research",
+          "tags": [
+            "科学发现",
+            "蛋白质",
+            "激酶"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "cryoanalysisbench-20261210",
+          "title": "CryoAnalysisBench评估冷冻电镜分析智能体，早期决策错误仍影响全流程",
+          "summary": "OpenAI与Ligo发布100项任务的CryoAnalysisBench，覆盖密度图重建、原子模型构建及局部分辨率改进。官方测试让GPT-6.2 Astra在断网容器内编写分析代码；三个标准样本的校正半图分辨率与存档结果相差不超过0.1 Å，但较难复合物表现和中间决策仍有不足。",
+          "whyItMatters": "解读：把科研智能体评测推进到真实仪器数据与多步骤分析，有助于判断哪些工作可以委托、哪些仍需专家复核。",
+          "context": "近期精选补充。原文2026-12-10；读取官方任务构成、实验设置、结果与局限，未通读预印本。专家水平主要出现在较容易复合物，不能外推为所有冷冻电镜任务均可自动完成。",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-10",
+          "retrievedAt": "2026-12-11T11:00:57Z",
+          "category": "research",
+          "tags": [
+            "冷冻电镜",
+            "科研智能体",
+            "基准"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "latent-x3-20261210",
+          "title": "Latent-X3扩展功能性抗体设计，24靶点结果仍属于实验室验证",
+          "summary": "Latent Labs推出Latent-X3，展示膜蛋白调控、双特异性和近缘蛋白区分能力。公司称在24个训练未见靶点上，每个靶点均从单板设计中得到经实验确认的结合物；另将独立设计的结合区域组装成40个可同时结合两靶点的双特异性分子。模型通过平台申请使用。",
+          "whyItMatters": "解读：设计目标从“能结合”扩展到功能和选择性，更接近药物研发需求；靶点层面命中不代表每个设计都成功。",
+          "context": "近期精选补充。原文2026-12-10；读取官方发布正文、实验案例、FAQ及访问说明，未通读技术报告。数据为公司自报，尚需体内测试和后续独立验证，不是临床疗效。",
+          "url": "https://www.latentlabs.com/latent-x3/",
+          "publisher": "Latent Labs",
+          "publishedAt": "2026-12-10",
+          "retrievedAt": "2026-12-11T11:00:57Z",
+          "category": "research",
+          "tags": [
+            "抗体设计",
+            "AI制药",
+            "科学发现"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "anthropic-rsp-risk-update-20261210",
+          "title": "Anthropic将自动化AI研发的灾难性风险评级从“低”改为“不确定”",
+          "summary": "Anthropic更新8月风险报告，将自动化AI研发相关灾难性风险评估调整为“不确定”，主要理由之一是能力提升放大模型失窃的潜在后果。公司仍将失对齐风险评为“低”，但表示信心下降；其自动化研发门槛对应的五项路线图目标完成四项，失对齐子目标尚未完成。",
+          "whyItMatters": "解读：这提供了观察前沿实验室如何调整风险判断与安全准备的公开材料；评级是机构评估，不是灾难已发生或其概率已被精确测定。",
+          "context": "近期精选补充。原文2026-12-10；读取RSP页面当日更新，交叉阅读路透社由海峡时报刊载的报道。未通读两份链接报告；此次是风险更新，现行RSP 3.4早在7月生效。交叉来源：https://www.straitstimes.com/world/united-states/anthropic-says-catastrophic-risk-from-automated-ai-research-now-uncertain",
+          "url": "https://www.anthropic.com/responsible-scaling-policy",
+          "publisher": "Anthropic",
+          "publishedAt": "2026-12-10",
+          "retrievedAt": "2026-12-11T11:00:57Z",
+          "category": "policy",
+          "tags": [
+            "AI安全",
+            "风险治理",
+            "自动化研发"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "basil-1b-basel-20261210",
+          "title": "巴塞尔大学介绍Basil 1B，以890亿token训练数学与代码扩散模型",
+          "summary": "巴塞尔大学介绍从零训练的Basil 1B。模型面向数学和编程推理，采用可并行细化文本的扩散生成方式；团队使用890亿token训练，并称其在所选数学、代码测试中可与部分同规模模型竞争。模型已公开，团队计划继续探索领域专用版本。",
+          "whyItMatters": "解读：小模型的数据选择与训练效率值得复现研究，尤其适合观察有限资源下的推理能力取舍。",
+          "context": "近期精选补充。机构原文2026-12-10；读取大学研究新闻正文和比较说明，未运行模型或复核完整评测。文中“至少22倍更少数据”只针对团队选取的比较模型，不代表对所有模型的结论。",
+          "url": "https://www.unibas.ch/en/News-Events/News/Uni-Research/Basil-1B-Basel-AI-Model-for-Math-Code-Diffusion-Reasoning-data-efficient.html",
+          "publisher": "University of Basel",
+          "publishedAt": "2026-12-10",
+          "retrievedAt": "2026-12-11T11:00:57Z",
+          "category": "opensource",
+          "tags": [
+            "扩散语言模型",
+            "小模型",
+            "数学代码"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "gemini-transcribe-1-20261210",
+          "title": "Google发布两款转写模型，支持长录音、电话音频与自定义术语",
+          "summary": "Google推出Gemini Transcribe Live 1与Transcribe 1，分别面向实时流式音频和批量录音。批量版本支持最长8小时录音和词级时间戳，少于15分钟的录音可区分最多8位说话人；两者均支持请求中提供最多1000个自定义术语，已通过Gemini API和AI Studio开放。",
+          "whyItMatters": "解读：长录音和术语偏置可减少会议、字幕与专业语音工作流的拼接处理，实际识别效果仍取决于语言、噪声与输入条件。",
+          "context": "近期精选补充。原文2026-12-10；读取官方正文、输入长度、说话人条件及上线范围。未调用收费API；保留8位说话人识别对应录音短于15分钟的条件，不把它外推到8小时录音。",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "publisher": "Google",
+          "publishedAt": "2026-12-10",
+          "retrievedAt": "2026-12-11T11:00:57Z",
+          "category": "product",
+          "tags": [
+            "语音识别",
+            "转写",
+            "开发工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "chrome-skills-context-update-20261210",
+          "title": "Chrome中的Gemini技能加入参考文件、对话创建与自动匹配",
+          "summary": "Google为Chrome中的Gemini技能推出三项更新：绑定参考文件、通过对话创建或调整技能、按页面与任务自动采用已保存技能。同时支持SKILL.md导入导出；自动使用可逐项关闭，敏感操作仍需用户确认。功能在Gemini in Chrome已支持的桌面地区与语言逐步推出。",
+          "whyItMatters": "解读：把重复任务的规则和资料保存在同一技能中，可减少每次重贴上下文的工作，也使导入技能的来源与权限更需要审查。",
+          "context": "近期精选补充。原文2026-12-10；读取官方三项功能、控制选项及发布范围说明。VirusTotal扫描是上线机制之一，不等于排除所有提示注入；未实测功能或声称所有地区均已可用。",
+          "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+          "publisher": "Google",
+          "publishedAt": "2026-12-10",
+          "retrievedAt": "2026-12-11T11:00:57Z",
+          "category": "product",
+          "tags": [
+            "智能体技能",
+            "Chrome",
+            "工作流"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "changying-memory-angel-20261211",
+          "title": "长缨超存获近亿元天使融资，二维存储走向芯片工程验证",
+          "summary": "硬氪原创采访报道，复旦科研团队背景的长缨超存近日完成近亿元天使轮融资，资金用于研发及量产迭代。公司以二维材料存储单元结合成熟CMOS控制电路，计划先从端侧AI存储切入，再探索更大容量及存算协同；未来一年百Mb级、三年百Gb级容量均是规划目标。",
+          "whyItMatters": "解读：AI基础设施瓶颈涉及存储与数据搬运，新材料路线值得跟踪；能否实现可用产品仍取决于良率、可靠性、耐久与成本。",
+          "context": "原文2026-12-11 09:43（北京时间）；读取36氪欧洲站完整中文原创采访及工程化问答。技术性能为受访企业陈述，未核验底层论文与芯片测试；不采用跨制程测算作为已量产产品的实测优势。",
+          "url": "https://eu.36kr.com/zh/p/4107161380701699",
+          "publisher": "36氪·硬氪",
+          "publishedAt": "2026-12-11T09:43:00+08:00",
+          "retrievedAt": "2026-12-11T11:00:57Z",
+          "category": "business",
+          "tags": [
+            "中国AI",
+            "二维材料",
+            "存储芯片"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "materials-ml-audit-shc-20261211",
+          "title": "材料机器学习审计研究：解释结果需结合数据检查与第一性原理验证",
+          "summary": "Scientific Reports论文提出模型无关的材料预测审计流程，把特征归因、反事实和跨模型差异视作待验证假设，再用数据统计与定向密度泛函计算判断。自旋霍尔电导案例指出，模型可能把训练分布中的铂含量关联误当成普遍规律，并提示HfC训练标签可能存在约30倍误差。",
+          "whyItMatters": "解读：研究提醒“可解释图”本身不足以证明物理机制；将少量昂贵计算用于可疑样本，可能比继续追求总体分数更有科研价值。",
+          "context": "原文2026-12-11；实际读取出版社摘要、作者与发布日期信息，未读论文全文、补充材料或运行代码。案例使用仅成分特征的随机森林；标签错误为作者的可能性判断，不写成已由独立团队确认。",
+          "url": "https://www.nature.com/articles/s41598-026-82668-3",
+          "publisher": "Scientific Reports",
+          "publishedAt": "2026-12-11",
+          "retrievedAt": "2026-12-11T11:00:57Z",
+          "category": "research",
+          "tags": [
+            "材料科学",
+            "可解释性",
+            "数据质量"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "xinsheng-vision-angel-20261211",
+          "title": "芯生视界披露数亿元天使轮，投入视觉脑机接口与生产基地建设",
+          "summary": "投资方星连资本发布被投企业动态，披露芯生视界完成数亿元天使轮融资，资金用于团队建设、核心研发和昌平一期基地。公司聚焦植入式视觉脑机接口，提出以视觉编码算法、神经刺激芯片和柔性电极连接图像与皮层刺激，并计划2027年发布相关研究数据库。",
+          "whyItMatters": "解读：这展示了国内脑机接口企业的资金与工程化投入；数据库如按计划开放，将有助于比较视觉编码方法。",
+          "context": "原文2026-12-11 15:09（北京时间）；读取投资方在36氪欧洲站发布的全文。此为利益相关方公告，未独立核验人体研究、芯片性能或论文；数据库尚未发布，融资和研发计划不代表获批治疗或恢复视力的疗效。",
+          "url": "https://eu.36kr.com/zh/p/4107422222063237",
+          "publisher": "星连资本（36氪平台）",
+          "publishedAt": "2026-12-11T15:09:00+08:00",
+          "retrievedAt": "2026-12-11T11:00:57Z",
+          "category": "business",
+          "tags": [
+            "中国AI",
+            "脑机接口",
+            "融资"
+          ],
+          "importance": 3
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-10T23:04:34.145Z"
+  "updatedAt": "2026-12-11T11:02:01.213Z"
 }
