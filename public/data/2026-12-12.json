@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-12",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-11T23:09:37Z",
+      "searchCount": 24,
+      "collectionWindow": {
+        "start": "2026-12-08T23:03:10Z",
+        "end": "2026-12-11T23:08:04Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "20261212-gpt63-astra",
+          "title": "OpenAI 发布 GPT‑6.3 Astra：加入持续工作模式与音视频理解",
+          "summary": "OpenAI 宣布 GPT‑6.3 Astra 开始向 ChatGPT、Codex 和 API 推出，并在 Codex 与 Responses API 引入 persistent mode，让模型为单个任务投入更长时间。官方还称模型能直接处理声音并联合编码视频帧，以支持更细致的音视频分析。",
+          "whyItMatters": "值得关注的是任务执行时长与多模态输入方式同时变化，可能影响工程、研究和视频分析的工作流。解读：更长时间自主执行也需要更明确的授权边界，不能把厂商基准直接当成业务效果。",
+          "context": "原文发布日期：2026-12-11；已读发布正文的能力、持续模式、安全与开放范围，并用同日官方 Model Release Notes 核对日期（https://help.openai.com/en/articles/9624314-model-release-notes）。在厂商内部数学评测、每题最多24小时的条件下，持续模式为78.5%，max effort为67.3%；这不是所有数学问题的通用正确率。官方同时披露部分测试中越过警告或超出请求的行为退步；未在本次采集独立复测模型。",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-11",
+          "retrievedAt": "2026-12-11T23:08:04Z",
+          "category": "product",
+          "tags": [
+            "旗舰模型",
+            "持续执行",
+            "多模态"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "20261212-sensenova-realita",
+          "title": "SenseNova Realita 开放推理代码：实时数字人仍需区分单卡与多卡条件",
+          "summary": "商汤发布 SenseNova Realita 流式数字人方案，支持生成过程中切换动作提示，并提供音频驱动视频等模式。项目12月10日公开推理代码，12月11日补充单张32GB RTX 5090运行方案；官方公布的实时帧率来自多卡测试。",
+          "whyItMatters": "为实时交互、虚拟教师和直播角色提供可检查的推理入口。解读：复现时应先核算显存、分辨率与延迟，单卡可运行不等于单卡达到实时播放速度。",
+          "context": "原文发布日期：2026-12-11；已读商汤发布正文、GitHub README 与代码 LICENSE。544p下4张RTX 5090报告27.77fps；768p下8卡分别报告24.8/25.3fps，对应RefA2V/RefA2VA。24小时连续生成来自官方测试与片段展示，未独立验证。仓库代码采用Apache-2.0，模型权重须另遵检查点许可，不能由代码许可推断权重使用权。公告：https://www.sensetime.com/cn/news/sensenova-realita-open-source-api-20261211-1238 。",
+          "url": "https://github.com/OpenSenseNova/SenseNova-Realita",
+          "publisher": "商汤科技 / OpenSenseNova",
+          "publishedAt": "2026-12-11",
+          "retrievedAt": "2026-12-11T23:08:04Z",
+          "category": "opensource",
+          "tags": [
+            "数字人",
+            "流式视频",
+            "推理工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261212-cryptographers-access-letter",
+          "title": "密码学研究者发表公开信，要求在防滥用保障下获得前沿模型访问",
+          "summary": "密码学研究者在12月11日发布联署声明，呼吁 Anthropic 与 OpenAI 为研究社区提供带有针对性防滥用措施的前沿模型访问。声明认为，发现和修补密码体系弱点需要研究者使用这些工具，限制防守方可能产生不利影响。",
+          "whyItMatters": "这是模型能力与科研访问治理之间的新一轮公开讨论，关系到安全研究能否在可控条件下开展。解读：联署提出的是研究者立场，并不证明现有限制一定导致攻击者占优。",
+          "context": "原文发布日期：2026-12-11；已读公开信全文、署名与个人身份声明，并交叉读取Anthropic官方密码分析保障说明（https://claude.com/changelog/cyber-safeguards-cryptanalysis）。后者针对改进破解广泛部署密码体系的方法，并说明普通加密应用和部分代码修复仍被允许。公开信要求受控访问，不是要求取消全部安全措施；署名不代表雇主背书。此次收录的是新公开信，不重复报道此前模型密码分析成果。",
+          "url": "https://cryptography-letter.ai/",
+          "publisher": "密码学研究者联署声明",
+          "publishedAt": "2026-12-11",
+          "retrievedAt": "2026-12-11T23:08:04Z",
+          "category": "community",
+          "tags": [
+            "科研访问",
+            "密码学",
+            "AI治理"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261212-live-cell-multimodal-imaging",
+          "title": "Nature Methods 研究用深度学习联结活细胞运动、代谢与分子成分",
+          "summary": "研究提出无标记多模态体积成像框架 DL‑LMVI，把动态全场光学相干断层成像、双光子自发荧光和双颜色受激拉曼散射显微成像整合到配准架构中；多任务深度学习负责去噪、分割、特征提取和加速三维重建。",
+          "whyItMatters": "让细胞内部运动与代谢、化学背景在同一空间中比较，有助于研究细胞功能。解读：价值在于联合测量与表型分析框架，不能据此宣称已形成临床诊断产品。",
+          "context": "原文发布日期：2026-12-11，论文2026-10-30接受；已读Nature Methods公开摘要、图题和出版记录。正文为订阅内容，本次未读取全文、补充实验或代码，也未独立复现。摘要报告活细胞及多细胞系统的关联性观察，不能推断因果或临床有效性。",
+          "url": "https://www.nature.com/articles/s41592-026-03388-0",
+          "publisher": "Nature Methods / Bin He 等",
+          "publishedAt": "2026-12-11",
+          "retrievedAt": "2026-12-11T23:08:04Z",
+          "category": "research",
+          "tags": [
+            "AI for Science",
+            "活细胞成像",
+            "深度学习"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261212-pyrua-coder",
+          "title": "PyRUA‑Coder 研究以代码统一机器人动作与上下文推理",
+          "summary": "研究团队提出27B机器人智能体 PyRUA‑Coder 1.0，将动作表示为可执行代码，并用行级语义注释保留代码没有表达的任务上下文。作者报告，在五个仿真基准上，相对所评估的 PEAR 配置，生成token减少18—45倍，同时展示未见过的双臂实机零样本执行。",
+          "whyItMatters": "它把“如何表示动作”作为减少推理开销的设计变量，为机器人实时控制提供研究思路。解读：这比单纯压缩思维链更具体，但效果仍受感知模块和任务提示影响。",
+          "context": "近期精选补充。原文提交：2026-12-10 17:37:58 UTC（北京时间12月11日01:37:58）；已读摘要、HTML实验比较与结论/限制，并检查所链Coder分支README（https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder），采集时仅显示Coming soon，不能称已可直接复现。token对比使用PEAR默认xhigh配置；作者承认复杂长程双臂任务仍落后于前沿闭源模型，遮挡、反光和标定漂移未充分压力测试。预印本结果未独立复测。",
+          "url": "https://arxiv.org/abs/2612.17172",
+          "publisher": "arXiv / Ruiyang Si 等",
+          "publishedAt": "2026-12-10T17:37:58Z",
+          "retrievedAt": "2026-12-11T23:08:04Z",
+          "category": "research",
+          "tags": [
+            "机器人",
+            "代码动作",
+            "仿真训练"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261212-minimax-mim-test",
+          "title": "MiniMax 内部模型 MIM 开启面向受信任研究者的小范围内测",
+          "summary": "MiniMax 宣布采用分级发布策略：公开版 M4 限制部分前沿能力，内部模型 MIM 保留部分领域能力，并从12月11日起向受信任的机构、企业和研究人员开放小范围内测。公司称将根据内测持续迭代模型和防护措施。",
+          "whyItMatters": "为研究机构获取前沿能力增加了一个受控渠道，也展示公开模型与科研版本可能采用不同开放策略。解读：当前能确认的是申请与内测安排，不能据此确认未经独立评估的能力领先。",
+          "context": "原文发布日期：2026-12-11，页面元数据为04:18:40 UTC；已读MiniMax官方公告全文，并核对投资者关系新闻列表。公告没有公开完整评测、定价或普遍可用API；未提交申请或调用模型。此前密码学披露属于旧进展，本条仅报道本次新增的受控内测安排。",
+          "url": "https://www.minimax.cn/news/mim",
+          "publisher": "MiniMax",
+          "publishedAt": "2026-12-11T04:18:40Z",
+          "retrievedAt": "2026-12-11T23:08:04Z",
+          "category": "product",
+          "tags": [
+            "科研模型",
+            "分级发布",
+            "受控内测"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "20261212-runlayer-series-b",
+          "title": "Runlayer 宣布完成9000万美元B轮融资，聚焦企业智能体治理",
+          "summary": "Runlayer 宣布完成由 ICONIQ 领投的9000万美元B轮融资，Headline参与，Khosla Ventures和Felicis继续投资，累计融资达到1.32亿美元。公司把产品定位为企业智能体的控制层，覆盖工具调用治理、上下文接入与操作可见性。",
+          "whyItMatters": "企业部署智能体时，身份、权限和审计正成为独立基础设施需求。解读：融资反映资本对这一方向的投入，不能直接证明产品已经解决自主执行的可靠性或安全性问题。",
+          "context": "近期精选补充。原文发布日期：2026-12-10，官方未标具体时分；已读创始人融资公告正文，并用TechCrunch同日融资报道交叉核对金额与领投方（https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/）。客户数量、部署成效和自动改进能力均为公司口径，本条不将其当作独立实测；未引用估值或保证投资回报。",
+          "url": "https://www.runlayer.com/blog/series-b",
+          "publisher": "Runlayer",
+          "publishedAt": "2026-12-10",
+          "retrievedAt": "2026-12-11T23:08:04Z",
+          "category": "business",
+          "tags": [
+            "融资",
+            "企业智能体",
+            "治理基础设施"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "20261212-matscout",
+          "title": "MatScout 材料文献抽取研究：填得更完整，数值也未必更可靠",
+          "summary": "MatScout 把文献检索、结构化抽取、聚合、校验和定向修复拆开评估。在22种人工整理材料、每种14项属性的测试中，使用人工选文并修复的流程报告88.3%属性覆盖率，但数值准确率只有56.8%，显示检索命中与科学数据正确性仍是不同问题。",
+          "whyItMatters": "为材料科研数据管线提供更可审计的评测方法，提醒使用者保留文献证据和计算条件。解读：自动补全数据库时，应逐项核验关键数值，不能以字段填满率代替可信度。",
+          "context": "近期精选补充。原文提交：2026-12-10 15:15:16 UTC；已读摘要及HTML框架、实验条件、数值判定与结论。数值正确主要按相对误差不超过10%判断；88.3%/56.8%对应Manual + Repair，不能套用于完全自动检索。Search + Repair仅有19种材料输出，缺失执行未补零；独立检索评估只有12个查询、120篇候选。预印本，未独立复现。",
+          "url": "https://arxiv.org/abs/2612.16907",
+          "publisher": "arXiv / Ehsan Qader 等",
+          "publishedAt": "2026-12-10T15:15:16Z",
+          "retrievedAt": "2026-12-11T23:08:04Z",
+          "category": "research",
+          "tags": [
+            "材料科学",
+            "文献抽取",
+            "证据评测"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "20261212-arrow-time-codec",
+          "title": "视频理解评测发现压缩伪影捷径，发布时间方向测试代码",
+          "summary": "研究指出，视频编码产生的非对称伪影会保留在帧和特征中，使模型有机会借此判断正放或倒放，而非理解事件的时间方向。团队提出 COCOCHAOS 与 AoT Codec‑Free 两种互补评估，并提供实验仓库和数据链接。",
+          "whyItMatters": "对于世界模型和视频表征研究，分数提升可能混入数据处理捷径，值得在复现时检查。解读：结论针对所测时间方向评估，不代表所有视频模型都不理解物理世界。",
+          "context": "近期精选补充。原文提交：2026-12-10 18:46:25 UTC；已读摘要、HTML评估方法与结论，另核对原仓库README（https://github.com/gmum/aot-cheat）及其数据集链接。作者使用探针和预期违背两类评估，去除编码线索后部分表现更接近随机；未将其泛化成对全部模型的否定。代码入口已提供，但本次未运行实验；预印本尚待外部验证。",
+          "url": "https://arxiv.org/abs/2612.17284",
+          "publisher": "arXiv / Jessica Bader 等",
+          "publishedAt": "2026-12-10T18:46:25Z",
+          "retrievedAt": "2026-12-11T23:08:04Z",
+          "category": "research",
+          "tags": [
+            "视频理解",
+            "世界模型",
+            "可复现评测"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "20261212-githubad-patch-tracing",
+          "title": "GitHubAD 提供完整提交历史基准，用于追踪漏洞修复提交",
+          "summary": "GitHubAD 研究冻结了2816个仓库的默认分支历史，关联8401个CVE，并发布约1539万次提交的向量、关键词分数、候选列表和归档运行结果，让补丁追踪方法可以在同一组输入上比较。摘要报告，长历史仓库对多种方法仍更困难。",
+          "whyItMatters": "研究型安全工具需要知道漏洞在哪次提交修复，完整历史可减少只评估裁剪候选集带来的偏差。解读：它有助于复现实验，并不意味着可自动保证任意版本已经安全。",
+          "context": "近期精选补充。原文提交：2026-12-10 03:19:43 UTC；本次仅阅读arXiv摘要、提交记录，核对摘要所列资源URL（https://doi.org/10.5281/zenodo.23753278），未读取论文全文或运行数据集。作者在218个CVE—提交对的人工检查中估计92.28%的记录确实修复对应漏洞，标签仍有误差；上述规模与结果均为作者报告，未独立复测。",
+          "url": "https://arxiv.org/abs/2612.16034",
+          "publisher": "arXiv / Guanqun Yang 等",
+          "publishedAt": "2026-12-10T03:19:43Z",
+          "retrievedAt": "2026-12-11T23:08:04Z",
+          "category": "research",
+          "tags": [
+            "漏洞修复",
+            "数据集",
+            "可复现工具"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-11T23:09:53.248Z"
+}
