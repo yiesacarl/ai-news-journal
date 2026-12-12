@@ -192,7 +192,198 @@
           "importance": 3
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-12T11:06:28Z",
+      "searchCount": 44,
+      "collectionWindow": {
+        "start": "2026-12-09T11:01:08Z",
+        "end": "2026-12-12T11:06:28Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "20261212-inkling2-mini-base",
+          "title": "Thinking Machines开放Inkling 2 Mini Base，为后训练与模型行为研究提供起点",
+          "summary": "Thinking Machines发布Inkling 2 Mini Base开放权重，采用264亿参数的循环MoE架构，可通过Hugging Face下载或在Tinker开展微调研究。它是助手版后训练前的检查点，以续写原始文本为主，供研究者比较角色塑造、中期训练和对齐方法，而非直接作为聊天助手。",
+          "whyItMatters": "解读：开放同一模型谱系的基座与助手检查点，有助于区分预训练和后训练分别如何影响模型行为。",
+          "context": "原文2026-12-11；读取发布正文和模型卡，未运行模型。权重为Apache-2.0；检查点经过专家裁剪及较大教师模型蒸馏后的恢复训练，不能当作仅反映原始语料的“纯净”样本。模型卡未发布独立基座基准，不能套用助手版分数。",
+          "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+          "publisher": "Thinking Machines Lab",
+          "publishedAt": "2026-12-11",
+          "retrievedAt": "2026-12-12T11:06:28Z",
+          "category": "opensource",
+          "tags": [
+            "开放权重",
+            "后训练",
+            "模型行为"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261212-canos-grid-controls",
+          "title": "DeepMind提出两种电网控制模型，在模拟网络中加速缓解线路过载",
+          "summary": "DeepMind介绍CANOS-PST与CANOS-Switch，结合图神经网络和可微潮流求解器，分别预测移相变压器设置与变电站开关状态。在贴近真实美国输电网的合成测试中，两者可在毫秒级给出控制方案；含29台移相变压器的网络中，CANOS-PST将总线路过载量降低31%。",
+          "whyItMatters": "解读：比重新建设线路更快利用既有设备容量，是AI服务能源系统的具体研究方向，但模拟优化尚不能替代实际调度验证。",
+          "context": "原文2026-12-11；读取官方方法、实验及落地限制，未通读两篇链接论文。31%对应特定合成网络，不是实际电费或全网能耗降幅；两模型分别控制不同设备，真实控制室所需的多设备联合控制仍待研究。",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+          "publisher": "Google DeepMind",
+          "publishedAt": "2026-12-11",
+          "retrievedAt": "2026-12-12T11:06:28Z",
+          "category": "research",
+          "tags": [
+            "AI for Science",
+            "电网",
+            "图神经网络"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "20261212-infire-open-source",
+          "title": "Cloudflare开源Rust推理引擎Infire，定位研究参考实现",
+          "summary": "Cloudflare以Apache-2.0开放Infire，提供Rust推理引擎、OpenAI兼容服务接口和Python API，支持多GPU张量与流水线并行，并探索预填充与解码分离。官方在8张H200、Kimi K2.7 Code高并发内部测试中，报告相对SGLang 0.5.18最高约44%的预填充和14%的解码吞吐提升。",
+          "whyItMatters": "解读：开发者获得了可检查的推理系统设计与性能实验入口，也能观察定制引擎的维护成本和适用边界。",
+          "context": "原文2026-12-11 14:00 UTC；读取官方技术正文及原仓库README（https://github.com/cloudflareresearch/infire），未编译或复测。吞吐差异仅适用所述配置；官方明确不是生产就绪系统，且当前不计划用于新模型部署，不能将其视为通用替代方案。",
+          "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+          "publisher": "Cloudflare",
+          "publishedAt": "2026-12-11T14:00:00Z",
+          "retrievedAt": "2026-12-12T11:06:28Z",
+          "category": "opensource",
+          "tags": [
+            "推理引擎",
+            "Rust",
+            "GPU"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261212-grafana-specialized-models",
+          "title": "Grafana推出运维开放权重模型与智能体结果判定模型",
+          "summary": "Grafana发布O11y-1 Flash，基于Qwen3.8-27B微调，用于编写查询、构建仪表板和调查故障，权重以Apache-2.0提供BF16、FP8版本。同时推出Gavel-1系列，读取智能体会话并输出失败、部分成功或完成的判断；较小的Flash、Nano可下载，最大版仍为云端私有预览。",
+          "whyItMatters": "解读：领域模型与结果检查器配合，为团队自管遥测数据、审查智能体工作提供了更具体的组件。",
+          "context": "近期精选补充。原文2026-12-10；读取官方公告的训练、评测与开放范围，未下载权重或复测。O11y基于11976个合成任务会话中的助手轮次训练；Gavel评分属于模型判断，不等于形式化验证，且不同版本的开放方式不能混同。",
+          "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+          "publisher": "Grafana Labs",
+          "publishedAt": "2026-12-10",
+          "retrievedAt": "2026-12-12T11:06:28Z",
+          "category": "opensource",
+          "tags": [
+            "运维",
+            "可观测性",
+            "智能体评估"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261212-google-eye-screening-milestone",
+          "title": "Google披露合作方累计完成逾百万次AI眼底筛查，强调本地验证与转诊流程",
+          "summary": "Google Research回顾糖尿病视网膜病变筛查的部署进展，称授权合作方已在印度、泰国和澳大利亚数百家诊所累计完成超过100万次筛查。模型用于辅助识别需要进一步就诊的影像；官方总结的落地条件包括本地人群验证、相机与网络适配，以及能够承接筛查结果的转诊路径。",
+          "whyItMatters": "解读：累计部署经验说明医疗AI的实际用途还取决于流程、合作方和持续证据，不能只看实验室准确率。",
+          "context": "原文2026-12-11；读取官方正文、地区实施与评估说明，未通读链接临床论文或观看视频。100万为多年累计筛查量，不是当日新增患者或已治愈人数；澳大利亚采用特定授权处方者路径，不能据此推断全球统一获批。",
+          "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+          "publisher": "Google Research",
+          "publishedAt": "2026-12-11",
+          "retrievedAt": "2026-12-12T11:06:28Z",
+          "category": "research",
+          "tags": [
+            "医疗AI",
+            "实际部署",
+            "眼底筛查"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261212-puk-scientific-knowledge",
+          "title": "PUK研究将科研程序知识打包，测试单个编码智能体复用既有流程",
+          "summary": "布鲁克海文国家实验室研究者提出可移植知识单元PUK，将科研工具、背景和操作程序直接交给编码智能体。在三套原子尺度模拟及一套同步辐射束线系统的复现实验中，作者报告移除原有专用协调层后仍可得到相应结果；另比较构建分子动力学知识单元时不同人工监督程度的取舍。",
+          "whyItMatters": "解读：它把科研自动化的维护重点指向可复用的程序知识，为减少重复编排工作提供了可检验的研究假设。",
+          "context": "近期精选补充。提交2026-12-09 20:43:40 UTC；读取摘要及HTML引言中的方法和案例概述，未完整审阅实验附件或复现。结论限于所测流程；作者也承认需严格保证步骤顺序或保留固定角色的场景可能仍需专用编排。预印本。",
+          "url": "https://arxiv.org/abs/2612.15769",
+          "publisher": "arXiv / Shray Mathur等",
+          "publishedAt": "2026-12-09T20:43:40Z",
+          "retrievedAt": "2026-12-12T11:06:28Z",
+          "category": "research",
+          "tags": [
+            "科研智能体",
+            "知识复用",
+            "分子模拟"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "20261212-verified-coding-moe",
+          "title": "Verified-Coding案例结合AI起草证明与人工审计，验证MoE推理组件组合",
+          "summary": "研究者以nano-vLLM加入Qwen3-30B-A3B推理为案例，把系统拆成九个组件：专家制定契约，AI起草Verus证明，再由人工对照实现审计。组合定理在声明的形式模型内检查完整性、互斥、无数据竞态和无死锁，并支持比较等价的内核及通信替换；微基准和证明已公开。",
+          "whyItMatters": "解读：将人的职责、机器检查与实现之间的边界写清，有助于把AI生成代码从“测试通过”推进到可审计的正确性论证。",
+          "context": "近期精选补充。提交2026-12-10 16:03 UTC；读取摘要、HTML结论和限制、原仓库README（https://github.com/weidotwisc/moe_inference_verify_microbench），未运行证明。声明模型信任矩阵乘、排序置换与通信后置条件，不能称所有底层代码均已端到端验证；NeurIPS工作坊论文。",
+          "url": "https://arxiv.org/abs/2612.16993",
+          "publisher": "arXiv / Jun Yang等",
+          "publishedAt": "2026-12-10T16:03:00Z",
+          "retrievedAt": "2026-12-12T11:06:28Z",
+          "category": "research",
+          "tags": [
+            "形式化验证",
+            "AI编程",
+            "MoE推理"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261212-hf-s3ream",
+          "title": "Hugging Face推出hf-s3ream，以云端并行任务搬运大规模数据集",
+          "summary": "Hugging Face发布开源工具hf-s3ream，将S3目录直接流式复制到HF Buckets，通过多个HF Jobs并行处理，支持CLI与网页入口、费用预估和失败部分重试。官方最大测试复制逾1000 TiB、1170万个文件，用时不到6小时；工具会根据目标存储响应调整并发。",
+          "whyItMatters": "解读：为大型训练数据搬运提供可检查的流程，减少中转机器的带宽瓶颈；结果核验的范围仍需理解清楚。",
+          "context": "原文2026-12-11；读取官方介绍、计划/复制/核验流程及原仓库README（https://github.com/glutamatt/hf-s3ream），未启动云任务。完成检查比较文件名、数量和大小，不作内容校验和比对；性能为特定官方测试，Jobs与云端传输可能另有费用。",
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "publisher": "Hugging Face / Mathieu Morlon",
+          "publishedAt": "2026-12-11",
+          "retrievedAt": "2026-12-12T11:06:28Z",
+          "category": "opensource",
+          "tags": [
+            "数据工程",
+            "训练数据",
+            "云端工具"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "20261212-tacit-series-a",
+          "title": "Tacit Labs宣布4800万美元A轮，投入生命科学训练环境与评测",
+          "summary": "Tacit Labs宣布完成由红杉和a16z领投的4800万美元A轮融资。公司围绕药物研发任务构建评测、训练数据及环境，用实验记录和专家判断重建研究过程；公告将扩展基础设施和科研人才列为资金用途，并把更长周期、相互依赖的研发决策作为后续方向。",
+          "whyItMatters": "解读：科研AI的基础设施正在从单题问答扩展到可训练的研发流程，但资金投入和长期愿景不等于已能自主交付药物。",
+          "context": "近期精选补充。原文2026-12-10；读取公司融资公告全文。此前6月与OpenAI发布LifeSciBench是背景，本条新增事件为融资；“无人药企”是公司愿景，前瞻实验设施接入也是后续计划，不代表已验证临床效果或完成端到端药物开发。",
+          "url": "https://www.tacitlabs.co/blog/announcing-tacit-labs-series-a",
+          "publisher": "Tacit Labs",
+          "publishedAt": "2026-12-10",
+          "retrievedAt": "2026-12-12T11:06:28Z",
+          "category": "business",
+          "tags": [
+            "科研基础设施",
+            "生命科学",
+            "融资"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "20261212-shanghai-financial-ai-plan",
+          "title": "上海公开金融“十五五”规划，提出AI算力、语料与评测基础设施建设",
+          "summary": "上海市政府网站公开《上海国际金融中心建设“十五五”规划》。数字金融部分提出推动金融领域算力、语料、评测体系和中试基地等AI应用基础设施建设，同时要求加强金融科技风险监测研究和防范，并提出以人工智能等技术完善重点领域风险监测预警。",
+          "whyItMatters": "解读：规划把金融AI应用与支撑设施、风险治理放在同一框架，后续值得观察具体项目、配套措施及实施进展。",
+          "context": "近期精选补充。官网公开日期2026-12-11，文件印发日期为2026-07-31；读取官方通知、日期及数字金融/风险防控章节。本条报道此次公开的规划内容，不将12月11日写成印发或生效日；文中方向不等于已建成设施、拨付资金或新增许可。",
+          "url": "https://www.shanghai.gov.cn/nw44142/20261211/30a2e2d0369243b58978695f88765818.html",
+          "publisher": "上海市人民政府",
+          "publishedAt": "2026-12-11",
+          "retrievedAt": "2026-12-12T11:06:28Z",
+          "category": "policy",
+          "tags": [
+            "中国AI",
+            "金融科技",
+            "基础设施"
+          ],
+          "importance": 3
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-11T23:09:53.248Z"
+  "updatedAt": "2026-12-12T11:06:28.633Z"
 }
