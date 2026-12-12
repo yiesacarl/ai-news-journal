@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-13",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-12T23:10:19Z",
+      "searchCount": 36,
+      "collectionWindow": {
+        "start": "2026-12-09T23:04:56Z",
+        "end": "2026-12-12T23:10:19Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "20261213-openai-math-dec12",
+          "title": "OpenAI 数学仓库新增12份手稿，涉及扩展黎曼假设与abc猜想的证明主张",
+          "summary": "OpenAI在12月12日更新数学研究仓库，新增12份手稿，涵盖超越数、丢番图问题与Dedekind ζ函数的扩展黎曼假设。仓库同时提供部分形式化证明材料，并说明这些输出应视为原始研究数据，各项结果处于不同核验阶段。",
+          "whyItMatters": "这是AI参与前沿数学研究的一批新公开材料，便于研究社区逐项检查论证。解读：可读手稿与形式化目录增加了审查入口，但不能直接替代对定义、假设、依赖和完整证明的独立核验。",
+          "context": "公开更新日期：2026-12-12；具体手稿标注2026-12-11版，所读README的提交时间为12月12日16:59:06 UTC。已读history更新、总README、Lean说明与形式化目录，并读扩展黎曼假设PDF前2页的摘要、定理陈述和论证引介。未审查完整证明、运行Lean或取得独立数学审定，故本条只报道作者证明主张，不宣称猜想已被公认解决。与此前12月4日四维流形材料不同，本次按整批新发布去重，不拆成12条。",
+          "url": "https://github.com/openai/math/blob/main/history.md#december-12-2026",
+          "publisher": "OpenAI Math",
+          "publishedAt": "2026-12-12",
+          "retrievedAt": "2026-12-12T23:10:19Z",
+          "category": "research",
+          "tags": [
+            "数学研究",
+            "形式化验证",
+            "待独立核验"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "20261213-nvidia-solospec-release",
+          "title": "NVIDIA 开放 Lightning 的 SoloSpec 适配器，单模型分两步起草与验证",
+          "summary": "NVIDIA发布适配 Nemotron 3.5 Lightning 30B-A3B 的SoloSpec材料，通过LoRA让同一个冻结模型并行起草多个token，再关闭适配器进行因果验证。此次下载包还包含匹配的LiteTree评分头、配置、清单与校验和，面向小批量推理研究与部署。",
+          "whyItMatters": "为减少额外起草模型的维护成本提供一条可检查路径。解读：输出分布保持需要相应接受规则、采样和运行配置，不能把设计目标当作所有实现下的逐token一致保证。",
+          "context": "模型卡明确公开发布日期：2026-12-12；已读完整模型卡的结构、发布包、验证与许可说明，未下载权重或运行。当前包为step-5000、rank-512适配器；论文性能图对应step-70000，RTX PRO 6000还使用rank-256，不能将图中吞吐直接归给下载包。卡片披露GB200短提示验证与固定种子重复请求仍可能变化。采用OpenMDW 1.1，基座另行分发；不是完整独立模型或现成托管API。",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-SoloSpec",
+          "publisher": "NVIDIA",
+          "publishedAt": "2026-12-12",
+          "retrievedAt": "2026-12-12T23:10:19Z",
+          "category": "opensource",
+          "tags": [
+            "推测解码",
+            "推理加速",
+            "模型适配器"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261213-zaya15-diffusion",
+          "title": "Zyphra 发布 ZAYA1.5‑8B‑Diffusion，用同一套权重进行自推测解码",
+          "summary": "Zyphra开放ZAYA1.5‑8B‑Diffusion，报告总参数8.8B、每token激活1.3B。模型结合块状扩散起草与自回归验证，以同一组权重在一次前向中完成相关计算，权重采用Apache-2.0，并提供vLLM支持。",
+          "whyItMatters": "把解码算法与小型MoE结合，为批量智能体任务提供研究对象。解读：比较时应同时控制并发、硬件和任务成功率，不把生成速度直接当成完整任务等比例提速。",
+          "context": "近期精选补充。官方原文日期：2026-12-10；已读发布正文的算法、评测、吞吐、开放范围及脚注，未运行模型。吞吐实验为单张NVIDIA B200、478个最长32k token提示：单请求解码约1200 token/s，相对同权重自回归路径约2.1倍；128并发的总吞吐不可与单请求速度混用。SWE-bench Verified的61.1%为厂商指定评测结果。完整技术报告仍待发布，未取得独立复测。",
+          "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+          "publisher": "Zyphra",
+          "publishedAt": "2026-12-10",
+          "retrievedAt": "2026-12-12T23:10:19Z",
+          "category": "product",
+          "tags": [
+            "扩散语言模型",
+            "MoE",
+            "智能体推理"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261213-delightful-science-seed",
+          "title": "Delightful AI 宣布1250万美元种子融资，建设科研与临床模拟训练环境",
+          "summary": "Delightful AI宣布退出隐身状态并获得1250万美元种子融资，拟将未发表科研记录与临床案例转成强化学习环境，让模型练习实验和决策流程。公司同时推出由科研人员和临床专家参与的评审网络，用于设计评分器、验证推理与补充实验判断。",
+          "whyItMatters": "科学任务往往缺少像代码测试那样清晰的验证回路，失败实验和专家评估可能成为训练基础设施的一部分。解读：融资与平台规划值得跟踪，尚不能证明AI已经能可靠开展自主科研或临床决策。",
+          "context": "近期精选补充。公司新闻稿日期：2026-12-11；已读WebWire发布的公司稿正文、创始人与投资方陈述，并读取Axios Pro Rata同日融资条目核对金额。公司称Nava Ventures领投、a16z speedrun等参与；Axios领投措辞有所不同，具体归因以公司新闻稿表述为准。机构合作数量与效果仍为公司口径，本条不将其等同独立验证、数据普遍可用或临床获批。",
+          "url": "https://www.webwire.com/ViewPressRel.asp?aId=365421",
+          "publisher": "Delightful AI / WebWire",
+          "publishedAt": "2026-12-11",
+          "retrievedAt": "2026-12-12T23:10:19Z",
+          "category": "business",
+          "tags": [
+            "AI for Science",
+            "科研训练环境",
+            "融资"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261213-efficientstream-mobile",
+          "title": "EfficientStream 研究缓存视频历史，在手机端测试持续理解与事件提醒",
+          "summary": "EfficientStream提出复用流式视频上下文，将较早片段的键值缓存保存到磁盘，需要回顾时再载入，避免反复编码。团队还延长事件回答后的训练片段，并用模型自身错误轨迹纠正过早和重复提醒，提供0.8B、2B、4B实验配置。",
+          "whyItMatters": "连续视觉助手需要兼顾回忆、响应时机与耗电，这项研究把三者放在同一系统中测试。解读：缓存转移了部分开销，长期使用仍需评估存储增长和实际交互限制。",
+          "context": "近期精选补充。arXiv首版提交：2026-12-10 18:14:25 UTC；已读摘要、HTML缓存与手机实验、局限，另核对原仓库README（https://github.com/ahmedheakl/EfficientStream）。作者在iPhone 17 Pro全端侧、亮屏、单小时直播测试中报告约7.9%电量消耗及0.12秒首token延迟；不是所有视频和设备的通用续航。当前权重和训练数据仍列Coming soon；系统非全双工，回答时不接受新问题。本次未运行或复测。",
+          "url": "https://arxiv.org/abs/2612.17232",
+          "publisher": "arXiv / Ahmed Heakl 等",
+          "publishedAt": "2026-12-10T18:14:25Z",
+          "retrievedAt": "2026-12-12T23:10:19Z",
+          "category": "research",
+          "tags": [
+            "流式视频",
+            "端侧AI",
+            "缓存记忆"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261213-openface-archive",
+          "title": "OpenFace 建设开放模型归档网络，并修复见证签名校验问题",
+          "summary": "OpenFace提供模型归档协议与Go CLI，结合确定性打包、SHA-256校验、BitTorrent及HTTP WebSeeds分发开放权重和数据集。项目12月12日发布的v0.3.5修复见证签名校验，包括拒绝非规范编码和小阶点，并加强签名与清单内容绑定。",
+          "whyItMatters": "研究复现需要保存准确的模型版本和字节内容，归档协议为集中托管之外增加了分发入口。解读：校验和解决完整性的一部分问题，持续可下载仍取决于独立副本、做种节点及上游可用性。",
+          "context": "本条版本日期：2026-12-12 11:06:56 UTC（v0.3.5公开发布）；仓库创建于12月10日，不能把创建时间或最新推送当作所有功能首发日。已读原仓库README、发布记录与v0.3.5修复说明，未安装CLI或验证离线上游失效情形。代码MIT许可不覆盖归档模型各自权利；项目“永久”是目标而非已证实保证。未采用Star总数、节点数或所谓当日增长。",
+          "url": "https://github.com/openface-ai/openface",
+          "publisher": "OpenFace",
+          "publishedAt": "2026-12-12T11:06:56Z",
+          "retrievedAt": "2026-12-12T23:10:19Z",
+          "category": "opensource",
+          "tags": [
+            "模型归档",
+            "可复现工具",
+            "完整性校验"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "20261213-code-as-pixels",
+          "title": "Code as Pixels 用程序编辑像素，再让冻结扩散模型完成局部重绘",
+          "summary": "Code as Pixels把精确文字、计数和布局控制放到显式像素空间：视觉编码智能体检查中间图像并编写Python编辑，再编码回模型，只对修改区域继续去噪。作者在四种冻结生成骨干和14个基准上测试生成、单轮编辑与多轮精修。",
+          "whyItMatters": "把确定性程序与生成模型结合，有望减少仅靠自然语言描述精确位置和字符时的歧义。解读：无需重新训练生成模型不等于没有额外推理成本，闭环检查仍依赖外部智能体。",
+          "context": "近期精选补充。arXiv首版提交：2026-12-10 18:59:58 UTC；已读摘要、HTML方法、实验设置与限制，并检查原仓库README（https://github.com/Hongyang-Du/code_as_pixels）。主实验使用GPT-6.2 Sol配合四种冻结骨干，不能将结果视为单个开源生成模型自身能力或同成本排名。多轮调用增加延迟，复杂场景依赖视觉定位；当前针对静态2D图像，不含视频或3D。未调用模型、执行代码或独立复现。",
+          "url": "https://arxiv.org/abs/2612.17346",
+          "publisher": "arXiv / Hongyang Du 等",
+          "publishedAt": "2026-12-10T18:59:58Z",
+          "retrievedAt": "2026-12-12T23:10:19Z",
+          "category": "research",
+          "tags": [
+            "图像生成",
+            "程序控制",
+            "研究工具"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "20261213-uk-match-prototype",
+          "title": "英国住房部门披露AI安置匹配原型：数据互通比模型本身更难",
+          "summary": "英国MHCLG介绍MATCH探索：在两套无API的虚构住房系统上，用智能体与网页读取工具汇总安置需求、查找房源并给出理由，由工作人员审核最终短名单。研究访谈发现，匹配是否是主要瓶颈因地方机构而异，数据分散和手工转录更普遍。",
+          "whyItMatters": "公共服务AI往往首先面对既有系统、权限和信息质量问题，这个案例公开了原型边界及失败假设。解读：解决互通基础问题，可能比直接扩大智能体自主权更有现实价值。",
+          "context": "近期精选补充。政府原文发布日期：2026-12-11；已读正文的9个地方住房机构调研、原型、规则过滤、56项对抗/控制测试及限制。使用虚构系统和合成案例，未用于真实安置，不能宣称已部署、节省了实际工时或可安全决定住房分配。可用规则检查的条件直接过滤；缺失租金信息明确标注，最终决定仍由工作人员作出。技术材料也不是可直接运行的完整代码库。",
+          "url": "https://mhclgdigital.blog.gov.uk/2026/12/11/testing-whether-an-ai-agent-can-help-match-households-to-temporary-accommodation/",
+          "publisher": "英国MHCLG / Local AI",
+          "publishedAt": "2026-12-11",
+          "retrievedAt": "2026-12-12T23:10:19Z",
+          "category": "policy",
+          "tags": [
+            "公共服务AI",
+            "人类审核",
+            "数据互通"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "20261213-ai-progress-scenarios",
+          "title": "Anthropic经济研究讨论AI研发加速，同时列出弱环节与测量局限",
+          "summary": "一组经济研究者用研发模型分析AI进步的反馈机制，将研究人员与算力投入、想法越来越难找、研究任务自动化和最弱环节纳入同一框架。公开说明给出219组情景，讨论不同参数下能力指数如何变化。",
+          "whyItMatters": "让“AI加速AI研发”的讨论落实到可质疑的机制与参数，而不只比较单次基准。解读：情景分析有助于明确假设，不能把模型曲线当成已经发生的事实或确定的时间表。",
+          "context": "近期精选补充。官方研究说明发布日期：2026-12-10；已读该说明的方法、情景图解释与局限，未通读链接工作论文或复算模型。AECI是能力基准组合，不等于GDP、实际生产率或科研成果；未来路径依赖参数与不采取减速措施等假设。作者声明观点不必然代表Anthropic。本条不采用远超现有测量范围的任务时长外推作为事实。",
+          "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+          "publisher": "Anthropic Economics / Charles I. Jones 等",
+          "publishedAt": "2026-12-10",
+          "retrievedAt": "2026-12-12T23:10:19Z",
+          "category": "research",
+          "tags": [
+            "AI研发",
+            "经济研究",
+            "情景分析"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "20261213-conduct-series-b",
+          "title": "Conduct 宣布1亿美元B轮融资，聚焦企业系统变更前的理解与分析",
+          "summary": "Conduct宣布获得ICONIQ领投的1亿美元B轮融资，投后估值13.5亿美元，Index Ventures和Creandum继续参与。平台读取既有企业系统的代码、配置与文档，帮助团队确定业务变更会影响哪些模块，再生成更新草案和测试。",
+          "whyItMatters": "企业改造的瓶颈常在梳理业务逻辑与依赖关系，融资指向编码之前的分析工作流。解读：能产生代码不等于变更可直接上线，客户团队仍需要复核、测试与批准。",
+          "context": "近期精选补充。公司博客日期：2026-12-10，配套公司新闻稿为当日11:01 ET；已读博客与新闻稿正文，并用TechCrunch同日原始采访核对金额和领投方。资金计划用于伦敦、纽约工程和客户团队及系统覆盖扩展。客户收益、收入增长和工时节省均为公司或受访者陈述，未独立审计，本条不将其作为普遍效率保证。",
+          "url": "https://conduct.ai/blog/conduct-raises-100-million",
+          "publisher": "Conduct",
+          "publishedAt": "2026-12-10",
+          "retrievedAt": "2026-12-12T23:10:19Z",
+          "category": "business",
+          "tags": [
+            "融资",
+            "企业IT",
+            "智能体工作流"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-12T23:10:46.636Z"
+}
