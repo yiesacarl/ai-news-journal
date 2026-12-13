@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-13T23:06:39Z",
+      "searchCount": 39,
+      "collectionWindow": {
+        "start": "2026-12-10T23:06:39Z",
+        "end": "2026-12-13T23:06:39Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "20261214-acprank-peptide-ranking",
+          "title": "ACPRank用成本感知排序筛选抗癌肽，期刊论文报告细胞与小鼠验证",
+          "summary": "湖南师范大学等团队的ACPRank研究发表于Nature Communications。方法把多维药理指标整合为活性评分，用定制排序损失优先挑选值得投入实验的候选；对人类分泌组筛选后，作者报告DRP和KRP两种肽在细胞及小鼠模型中表现出抗肿瘤活性。",
+          "whyItMatters": "科研筛选最终受实验预算约束，优先找到高活性候选比仅做“是不是抗癌肽”的二分类更贴近这一目标。解读：计算排序与湿实验连接是入选重点，结果仍是早期研究。",
+          "context": "期刊公开日期：2026-12-13，接受日期11月12日；此前有预印本，本条报道本次期刊发表，不称模型当日首创。已读公开摘要、PDF结果的动物实验图注和讨论限制。部分移植瘤实验每组5—8只小鼠；作者指出当前证据不足以全面评价转化潜力，活性评分未显式纳入脱靶和一般细胞毒性。未读完全部方法、复核原始数据或独立复现，不能等同人体疗效或已获批药物。",
+          "url": "https://www.nature.com/articles/s41467-026-80345-7",
+          "publisher": "Nature Communications / 乐健达等",
+          "publishedAt": "2026-12-13",
+          "retrievedAt": "2026-12-13T23:06:39Z",
+          "category": "research",
+          "tags": [
+            "AI for Science",
+            "肽药物筛选",
+            "实验验证"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261214-github-copilot-decisions",
+          "title": "GitHub Copilot公开预览决策模型，一次请求可询问32个结构化问题",
+          "summary": "GitHub在Copilot SDK和命令行中加入决策模型公开预览，用于是非、多选和评分问题，并返回各答案的概率。SDK可在共享上下文中一次提交最多32个问题；命令行提供无交互调用方式，便于分类、工具选择或工作流路由。",
+          "whyItMatters": "让自动化中的小型判断有独立接口，可减少为分类任务组织完整聊天回合的负担。解读：返回概率是模型输出，不能未经校准就当作真实风险概率或可靠性保证。",
+          "context": "近期精选补充。官方原文日期：2026-12-12，页面元数据为20:14:56 UTC；已读GitHub Changelog全文的调用方式、示例模型和开放范围。所有Copilot计划均列入公开预览，但面向程序化、无交互调用，不在交互聊天模型选择器中出现。未调用API、购买服务或测试延迟、成本与分类准确性；本条不作性能承诺。",
+          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+          "publisher": "GitHub",
+          "publishedAt": "2026-12-12T20:14:56Z",
+          "retrievedAt": "2026-12-13T23:06:39Z",
+          "category": "product",
+          "tags": [
+            "开发者工具",
+            "结构化决策",
+            "智能体工作流"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261214-hotrelax-structure",
+          "title": "HotRelax期刊研究以单次前向预测材料弛豫结构，开放训练评估代码",
+          "summary": "HotRelax使用高阶张量消息传递网络，直接从未弛豫与已弛豫结构配对学习，不需要DFT力标签，并在一次前向中预测原子坐标与晶格变化。研究在五类数据集上评估，涵盖三维晶体、二维材料和催化体系，并公开训练与评估入口。",
+          "whyItMatters": "高通量材料筛选常被结构优化拖慢，直接预测可作为缩小候选范围的工具。解读：筛选近似与精确第一性原理计算承担不同角色，应保留后续验证环节。",
+          "context": "近期精选补充。期刊发布日期：2026-12-11；已读Nature Communications摘要、讨论中映射假设与限制、方法前部及代码可用性，另读原仓库README（https://github.com/ShbYu/HotRelax）。基准固定弛豫协议，许多输入接近参考结构；偏离较大时可能落入不同局部极小值，不能保证精确匹配能量盆地。代码MIT，部分C2DB数据仍需向数据作者申请；未训练模型或复测。",
+          "url": "https://www.nature.com/articles/s41467-026-79929-0",
+          "publisher": "Nature Communications / Shaobo Yu 等",
+          "publishedAt": "2026-12-11",
+          "retrievedAt": "2026-12-13T23:06:39Z",
+          "category": "research",
+          "tags": [
+            "材料科学",
+            "结构预测",
+            "可复现工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261214-prosit-ptm-journal",
+          "title": "Prosit-PTM期刊论文扩展蛋白质修饰数据，以数据增强预测未见修饰",
+          "summary": "Nature Methods发表Prosit-PTM研究，介绍超过97.7万条合成肽、22种修饰—残基组合的数据资源，并用化学信息编码与氨基酸替换增强训练，改善对未见翻译后修饰的谱图和保留时间预测。论文展示修饰定位、重评分和多修饰肽鉴定应用。",
+          "whyItMatters": "质谱数据中的修饰搜索空间很大，能够迁移到未见修饰的预测器可帮助减少注释歧义。解读：预测与重评分支持实验分析，并不直接证明每个候选修饰的生物学作用。",
+          "context": "近期精选补充。期刊发布日期：2026-12-11；研究代码指向较早预印本，本条仅以本次期刊发表为新进展。已读摘要、主要方法背景与讨论、数据/代码说明，以及原仓库README（https://github.com/wilhelm-lab/Learning-the-Unseen-Prosit-PTM），未运行。97.7万为合成肽资源规模，不是临床样本数；未见修饰泛化基于作者保留修饰及生物数据评测，不等于支持任意未知化学修饰。仓库提供绘图、分析与训练资源链接。",
+          "url": "https://www.nature.com/articles/s41592-026-03392-4",
+          "publisher": "Nature Methods / Wassim Gabriel 等",
+          "publishedAt": "2026-12-11",
+          "retrievedAt": "2026-12-13T23:06:39Z",
+          "category": "research",
+          "tags": [
+            "蛋白质组学",
+            "数据增强",
+            "谱图预测"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261214-winnow-fdr-journal",
+          "title": "Winnow期刊研究为从头肽测序增加置信度校准与错误发现率估计",
+          "summary": "Winnow在从头肽测序模型之后增加校准层，把肽—谱匹配特征与原始分数映射为概率，再估计实验整体的错误发现率。工具提供预训练校准、针对新数据微调和重新训练等路径，并开放CLI与Python接口。",
+          "whyItMatters": "测序模型分数高不等于鉴定可信，校准层让不同工具的候选结果更容易在相同错误率阈值下比较。解读：可复现的误差控制比只报告多找到了多少肽更有判断价值。",
+          "context": "近期精选补充。期刊发布日期：2026-12-11；已读Nature Communications摘要、PDF中分布变化和误校准结果、代码可用性，并读原仓库README（https://github.com/instadeepai/winnow）。部分新仪器、碎裂方式数据上仍有过度自信或过严控制，不能把校准概率当成无条件正确保证。论文代码版本为v2.1.1并有归档；当前README可能更新，未运行校准或完整复现实验，不称工具本日首次开源。",
+          "url": "https://www.nature.com/articles/s41467-026-80056-z",
+          "publisher": "Nature Communications / Jemma Daniel 等",
+          "publishedAt": "2026-12-11",
+          "retrievedAt": "2026-12-13T23:06:39Z",
+          "category": "opensource",
+          "tags": [
+            "蛋白质组学",
+            "置信度校准",
+            "错误率控制"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261214-laryngeal-foundation-triage",
+          "title": "喉镜基础模型研究开展多中心验证，医生辅助收益需按经验组区分",
+          "summary": "一项喉镜病变分层研究比较11种视觉骨干及多种适配策略，最终选用DINOv2 ViT-B/14的末块微调。在5319张图像构成的训练、验证、内部和外部测试中，作者报告较高的高风险病变区分能力，并开展视频分析和10名医生的多读者研究。",
+          "whyItMatters": "同时报告外部验证与人机协作结果，比仅比较内部模型分数更接近实际使用问题。解读：医生辅助收益并不在所有经验组中同样确定，不能从模型成绩直接推断临床改善。",
+          "context": "原文公开日期：2026-12-13，11月26日接受；本次仅阅读Scientific Reports公开摘要、作者信息和出版记录，未读PDF方法或复核影像。内部657张测试图像AUROC为0.978，外部960张图像分属两中心，AUROC分别0.989、0.993；图像数量不是患者数量。120张图像、10名医生的辅助分析中，仅初级医生组准确率差异的95%置信区间排除零。未验证前瞻临床结局或获批状态。",
+          "url": "https://www.nature.com/articles/s41598-026-83085-2",
+          "publisher": "Scientific Reports / Junyi Wang 等",
+          "publishedAt": "2026-12-13",
+          "retrievedAt": "2026-12-13T23:06:39Z",
+          "category": "research",
+          "tags": [
+            "医学影像AI",
+            "外部验证",
+            "人机协作"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261214-pennprs-journal-resource",
+          "title": "PennPRS期刊资源论文介绍汇总统计训练，减少对个体级遗传数据的依赖",
+          "summary": "PennPRS资源论文介绍云端多基因风险评分训练平台，并为七类单祖源、多祖源及集成方法设计伪训练算法，以GWAS汇总数据优化模型。平台整合数据查询和预训练资源，同时提供离线流程，降低方法实现与计算资源门槛。",
+          "whyItMatters": "统一流程便于研究者比较同一祖源背景下的方法，也减少上传个体级数据的需求。解读：遗传风险模型的可计算性与个人风险解释、临床用途仍需分别验证。",
+          "context": "近期精选补充。Nature Methods发表日期：2026-12-11；已读摘要、背景、讨论限制与代码可用性，并读原仓库README（https://github.com/PennPRS/pipeline）。离线流程早在2025年1月公开，本次是期刊资源研究，不是当天平台首发。汇总统计训练不保证跨祖源性能一致，作者仍提出不确定性评估等后续需求；未上传数据、训练模型或验证临床效用。",
+          "url": "https://www.nature.com/articles/s41592-026-03330-4",
+          "publisher": "Nature Methods / Jin Jin 等",
+          "publishedAt": "2026-12-11",
+          "retrievedAt": "2026-12-13T23:06:39Z",
+          "category": "research",
+          "tags": [
+            "遗传统计",
+            "云端科研",
+            "可复现流程"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "20261214-public-health-ai-risk",
+          "title": "公共健康AI风险框架把采用与不采用并列评估，强调治理能力",
+          "summary": "npj Digital Public Health发表观点框架，主张同时检查采用AI和不采用AI两条风险路径，把受影响人群、证据不确定性及机构治理能力纳入比较。框架包含场景定义、风险比较、判断、治理响应和持续复评五个环节。",
+          "whyItMatters": "公共健康决策的后果发生在人群与系统层面，单看模型准确率难以覆盖资源分配和公平性问题。解读：把替代路径显式列出，有助于避免默认“采用”或“维持现状”天然更安全。",
+          "context": "近期精选补充。原文发布日期：2026-12-12；已读摘要、五部分框架、比较风险与治理响应段落。文章是Perspective，采用示例说明使用方式，不是已生效监管规则、临床试验或证实可减少伤害的干预。证据不足时允许明确保留不确定性，不强行给两条路径排序；未检验实际机构采纳效果。",
+          "url": "https://www.nature.com/articles/s44482-026-00059-x",
+          "publisher": "npj Digital Public Health / Sara Ferwati 等",
+          "publishedAt": "2026-12-12",
+          "retrievedAt": "2026-12-13T23:06:39Z",
+          "category": "policy",
+          "tags": [
+            "AI治理",
+            "公共健康",
+            "风险评估"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "20261214-ultrasound-learning-negative",
+          "title": "超声教学多模态研究未发现生理指标与AI置信度的显著关联",
+          "summary": "研究将眼动、皮肤电反应与可解释图像分类器接入超声模拟教学平台，使用101名学员的回顾数据，并对20名学员开展前瞻评估。作者确认平台可实施，但主要分析没有发现生理指标与AI分类置信度的显著关联。",
+          "whyItMatters": "AI教学工具容易把模型分数与学员认知状态混为一谈，公开阴性结果有助于校准这种假设。解读：能采集多模态数据，不等于已经能实时判断学习负荷或提高教学效果。",
+          "context": "原文公开日期：2026-12-13，11月28日接受；仅读npj Digital Medicine公开摘要、版本及出版信息，未读PDF全文或统计附录。分类器为事后分析，前瞻样本20人；未检出显著关联不等同证明永无关联，也没有教学干预有效性的结论。页面为接受后的早期公开版本，可能继续编辑。",
+          "url": "https://www.nature.com/articles/s41746-026-03643-w",
+          "publisher": "npj Digital Medicine / Argyri Morfakidou 等",
+          "publishedAt": "2026-12-13",
+          "retrievedAt": "2026-12-13T23:06:39Z",
+          "category": "research",
+          "tags": [
+            "AI教学",
+            "多模态分析",
+            "阴性结果"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "20261214-ai-anthropomorphism-discourse",
+          "title": "研究用多标签分类分析YouTube中AI拟人化表达，公开评测边界",
+          "summary": "Scientific Reports发表AI拟人化话语分析研究，从YouTube标题与描述建立多维标签数据，以TF-IDF表示结合梯度提升、随机森林等模型，识别情感和叙事主题，并将模型特征与人工注释解释作比较。",
+          "whyItMatters": "为媒体和研究者检查AI如何被描述成有意图、有情感的主体提供可测量方法。解读：检测的是话语模式，不能据此判定AI真实拥有情感，也不能直接代表社会公众整体态度。",
+          "context": "近期精选补充。期刊公开日期：2026-12-12，11月30日接受；已读公开摘要及PDF数据划分、特征表示和结论限制，未通读全文或运行。实验采用固定随机种子的80:20训练/测试划分；单平台、类别不均衡与任务自定义的解释对齐指标限制泛化，作者尚将进一步消融和显著性检验列为后续工作。本条不采用分类分数作为跨平台通用准确率。",
+          "url": "https://www.nature.com/articles/s41598-026-83248-1",
+          "publisher": "Scientific Reports / Muhammad Owais Raza 等",
+          "publishedAt": "2026-12-12",
+          "retrievedAt": "2026-12-13T23:06:39Z",
+          "category": "community",
+          "tags": [
+            "AI传播",
+            "拟人化",
+            "社会研究"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-13T23:07:02.342Z"
+}
