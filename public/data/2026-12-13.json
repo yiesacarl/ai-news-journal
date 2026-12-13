@@ -192,7 +192,198 @@
           "importance": 3
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-13T11:09:40Z",
+      "searchCount": 44,
+      "collectionWindow": {
+        "start": "2026-12-10T11:04:10Z",
+        "end": "2026-12-13T11:09:40Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "20261213-bienenelfe-mini",
+          "title": "Aleph Alpha开放Bienenelfe-Mini各训练阶段检查点，便于研究后训练变化",
+          "summary": "Aleph Alpha发布面向研究的英德双语MoE模型Bienenelfe-Mini，总参数119亿、每token激活约6.5亿。此次开放基座、SFT、RL及部分中间检查点和量化版本，权重采用Apache-2.0；研究者可从不同阶段继续训练，或比较蒸馏与强化学习对行为的影响。",
+          "whyItMatters": "解读：阶段性检查点比单一最终模型提供更多实验对照，有助于研究训练方法而不只比较终榜分数。",
+          "context": "近期精选补充。官方原文2026-12-12；读取发布正文的架构、检查点、硬件与比较说明，未下载或复测。单卡推理与单机训练不同：官方RL配置为一节点8张A100/H100。模型定位科研，且基座与后训练Overall分数使用不同基准，不宜直接相减判断退步。",
+          "url": "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+          "publisher": "Aleph Alpha",
+          "publishedAt": "2026-12-12",
+          "retrievedAt": "2026-12-13T11:09:40Z",
+          "category": "opensource",
+          "tags": [
+            "开放权重",
+            "后训练研究",
+            "MoE"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261213-ace-music-flash",
+          "title": "ACE Music V1 Flash开放本地歌曲生成方案，代码与权重许可需分别查看",
+          "summary": "ACE Music推出面向本地推理的V1 Flash，结合循环语言模型、扩散变换器和音频解码器，从文字及可选歌词生成并流式播放歌曲。项目提供桌面、命令行与服务接口，并支持ABC记谱控制；官方介绍最长10分钟、48 kHz立体声和30种语言。",
+          "whyItMatters": "解读：本地运行与可修改乐谱为音乐生成实验提供更直接的控制入口，硬件、精度和提示条件仍会影响速度与结果。",
+          "context": "近期精选补充。首个GitHub版本v0.1.0发布于2026-12-11 05:20:58 UTC；读取原仓库README、官方模型卡与发布记录，未安装。代码Apache-2.0，权重另用ACE Music社区许可；托管ACE Music v1的第三方排名不能移给Flash。文中Flash质量和速度比较为项目方评测，未独立复测。",
+          "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+          "publisher": "ACE Music",
+          "publishedAt": "2026-12-11T05:20:58Z",
+          "retrievedAt": "2026-12-13T11:09:40Z",
+          "category": "product",
+          "tags": [
+            "音乐生成",
+            "本地推理",
+            "创作工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261213-human-loop-solid-solutions",
+          "title": "材料发现研究结合机器学习与人工筛选，合成四种新单相无序钙钛矿",
+          "summary": "Communications Materials论文提出多步筛选流程，将机器学习、数据挖掘和实验文献结合，按可合成性与新颖性进行帕累托分析，再由专家参与候选选择。作者报告合成四种新单相无序钙钛矿，并对另一候选La(Al0.5Cr0.5)O3展示电化学表现，讨论固体氧化物燃料电池用途。",
+          "whyItMatters": "解读：它把模型预测与实验可实现性之间的落差作为问题，说明专家判断仍可在发现复杂材料时提供有效补充。",
+          "context": "近期精选补充。期刊发表2026-12-12；实际读取出版社摘要、作者和出版记录，未读论文全文、补充实验或复现。摘要中的电化学潜力不等于已验证的商业燃料电池性能；四种新材料与另外讨论的候选分开记录。",
+          "url": "https://www.nature.com/articles/s43246-026-01437-x",
+          "publisher": "Communications Materials / Achintha Ihalage等",
+          "publishedAt": "2026-12-12",
+          "retrievedAt": "2026-12-13T11:09:40Z",
+          "category": "research",
+          "tags": [
+            "AI for Science",
+            "材料发现",
+            "实验验证"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261213-learning-augmented-manufacturing",
+          "title": "制造业机器人研究保留工业控制骨架，在真实电机产线上测试学习式操作",
+          "summary": "Nature Communications论文介绍Learning-Augmented Robotic Automation，将学习式任务控制器与神经三维安全监测接入传统工业流程。作者在电机生产线上测试软线缆插入和焊接，每任务使用不足20分钟实机数据，系统连续运行5小时10分钟、生产108台电机，并报告产品级质控测试通过率99.4%。",
+          "whyItMatters": "解读：相比孤立实验室演示，持续生产和质量检查更接近工业落地所需证据；混合架构也便于保留成熟的自动化环节。",
+          "context": "近期精选补充。期刊发表2026-12-12；本次读取摘要、作者及出版信息，未读全文和补充视频，也未核验质控各项定义。99.4%沿用作者“产品级质控测试”口径，不能据此推算整机合格数量或长期可靠率；结果限于该产线与运行时段。",
+          "url": "https://www.nature.com/articles/s41467-026-79488-4",
+          "publisher": "Nature Communications / Yunho Kim等",
+          "publishedAt": "2026-12-12",
+          "retrievedAt": "2026-12-13T11:09:40Z",
+          "category": "research",
+          "tags": [
+            "工业机器人",
+            "学习式控制",
+            "生产线验证"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261213-terrain-guided-wind",
+          "title": "成都信息工程大学团队将地形偏置纳入注意力，改善网格与站点风速降尺度",
+          "summary": "研究提出Terrain-Guided Attention，把高程派生的可学习偏置加入每层窗口注意力，而不只在输入端提供地形。在四川复杂地形区域的四倍风速降尺度实验中，作者报告模型在加入站点位置训练目标后，相对双三次插值同时降低网格与站点RMSE。",
+          "whyItMatters": "解读：网格图更接近参考场不一定意味着测站更准确，双尺度评估有助于发现天气AI中容易被平均分掩盖的问题。",
+          "context": "近期精选补充。期刊发表2026-12-12；仅读取出版社摘要、作者单位和日期，未读全文或复现。实验将ERA5的0.25°降至CLDAS V2.0的0.0625°，站点RMSE为0.880对1.143 m/s；该改善依赖所述区域和训练目标，不能外推为全球或未见站点效果。",
+          "url": "https://www.nature.com/articles/s41612-026-01604-4",
+          "publisher": "npj Climate and Atmospheric Science / Zi-Xin Xu等",
+          "publishedAt": "2026-12-12",
+          "retrievedAt": "2026-12-13T11:09:40Z",
+          "category": "research",
+          "tags": [
+            "中国科研",
+            "气象AI",
+            "地形注意力"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261213-aisi-draft-best-practices",
+          "title": "英国AISI发布三份自愿实践草案，聚焦内部监测、研发自动化与风险记录",
+          "summary": "英国AI Security Institute公布首批三份前沿AI技术实践草案，涉及高风险内部部署监测、AI研发自动化透明度及高风险活动的事前风险记录。说明要求提出可检验主张、提供证据与独立复核，并讨论在大型训练或新内部部署启动前明确责任人和审核风险。",
+          "whyItMatters": "解读：治理关注点扩展到模型公开发布之前的内部使用与训练决策，便于外界追问安全论证所依据的证据。",
+          "context": "近期精选补充。政府新闻原文发布2026-12-10 13:57:32 UTC；已读AISI完整说明及政府配套公告，未通读三份PDF。文件是供讨论的自愿草案，不是生效法律或安全认证；参与提供意见的机构也不因此被视为背书。",
+          "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+          "publisher": "英国AI Security Institute",
+          "publishedAt": "2026-12-10T13:57:32Z",
+          "retrievedAt": "2026-12-13T11:09:40Z",
+          "category": "policy",
+          "tags": [
+            "AI安全",
+            "内部部署",
+            "风险治理"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261213-karman-series-b",
+          "title": "Karman获3.2亿美元B轮，计划扩建AI数据中心冷却设备产能",
+          "summary": "Karman Industries宣布完成3.2亿美元B轮融资，投后估值16亿美元，由Interlagos和Riot Ventures共同领投。公司同时介绍加州Gigawerx-1工厂及闭环超临界二氧化碳冷却设备，资金拟用于制造扩产和工程团队，首批设备计划2027年夏季交付。",
+          "whyItMatters": "解读：AI集群增长也受散热、施工和供电配套约束；融资可推动硬件制造，但仍需等待交付与现场运行证据。",
+          "context": "近期精选补充。公司新闻稿2026-12-11 09:00美东时间；读取融资、工厂、交付与资金用途正文。年产2GW、超过3GW客户需求均为公司口径或规划，不是已交付容量；未采用其PUE和节水节能主张作为独立实测结论。",
+          "url": "https://www.globenewswire.com/news-release/2026/12/11/3419919/0/en/karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-orders.html",
+          "publisher": "Karman Industries / GlobeNewswire",
+          "publishedAt": "2026-12-11T14:00:00Z",
+          "retrievedAt": "2026-12-13T11:09:40Z",
+          "category": "business",
+          "tags": [
+            "AI基础设施",
+            "数据中心冷却",
+            "融资"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "20261213-ascend-open-ecosystem",
+          "title": "昇腾开源大会披露模型适配合作，并发起生态共建倡议",
+          "summary": "IT之家现场报道，12月12日昇腾开源软件大会上，多家模型厂商介绍围绕算子、训练、推理及超节点开展合作的进展。昇腾与联盟机构、企业和开源社区发起生态共建倡议，提出通过SIG及技术委员会协调路标和版本节奏，共享行业方案与实践。",
+          "whyItMatters": "解读：国产算力的软件生态需要长期协作与可验证的适配成果，社区治理和版本协调是硬件之外的重要环节。",
+          "context": "原文2026-12-13 10:53:45（北京时间），活动发生12月12日；读取IT之家完整现场报道，并交叉读取通信世界网当日大会正文。此次报道合作和倡议，不重复宣布CANN首次开源；未将厂商吞吐、KV容量及未来训练规模陈述当作独立验证的性能结论。",
+          "url": "https://www.ithome.com/1/041/108.htm",
+          "publisher": "IT之家 / 归泷",
+          "publishedAt": "2026-12-13T10:53:45+08:00",
+          "retrievedAt": "2026-12-13T11:09:40Z",
+          "category": "community",
+          "tags": [
+            "中国AI",
+            "昇腾",
+            "开源生态"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "20261213-nemotron-open-data-guide",
+          "title": "研究精选：NVIDIA梳理Nemotron公开训练数据，说明合成样本与校验流程",
+          "summary": "NVIDIA发布Nemotron 3与3.5训练数据说明，整理七个模型使用的72个公开Hugging Face数据集，涵盖预训练、监督微调及强化学习提示与环境。文章解释合成样本的教师模型记录、结构检查、自动验证和过滤流程，也明确公开内容只占完整训练数据的一部分。",
+          "whyItMatters": "解读：按训练阶段查看数据卡与混合配置，比只下载最终权重更有助于设计复现实验和检查样本来源。",
+          "context": "近期精选补充。原文元数据发布2026-12-10 19:15:09 UTC；已读官方文章的数据范围、训练阶段与合成校验部分，未逐个下载数据集。72项为文章汇总的已公开集合，不是当日新发布72份数据；图像部分可能仅给标注和来源指针，不能称完整训练语料已开放。",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "publisher": "NVIDIA / Hugging Face",
+          "publishedAt": "2026-12-10T19:15:09.430Z",
+          "retrievedAt": "2026-12-13T11:09:40Z",
+          "category": "opensource",
+          "tags": [
+            "训练数据",
+            "合成数据",
+            "研究精选"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "20261213-co2-human-ai-automation",
+          "title": "二氧化碳电催化观点文章提出人类、AI与自动实验闭环框架",
+          "summary": "Nature Chemical Engineering观点文章分析二氧化碳电还原研发中化学、微环境与系统因素耦合的问题，提出将人类监督、AI推理和自动化实验连接的自驱动实验室架构。作者认为计算模块最接近闭环运行，合成正在发展，而原位表征及系统级操作仍较落后。",
+          "whyItMatters": "解读：把不同研发环节的成熟度分开，有助于规划科研自动化投入，也避免把局部优化误称为完整自主发现。",
+          "context": "近期精选补充。期刊发表2026-12-11；实际仅读取公开摘要、图题和出版记录，全文为订阅内容，未读取。本文是Perspective框架讨论，不是新催化剂或整套自主实验室已验证成功的报告，也没有据此推断碳减排实绩。",
+          "url": "https://www.nature.com/articles/s44286-026-00484-y",
+          "publisher": "Nature Chemical Engineering",
+          "publishedAt": "2026-12-11",
+          "retrievedAt": "2026-12-13T11:09:40Z",
+          "category": "research",
+          "tags": [
+            "AI for Science",
+            "自动实验室",
+            "电催化"
+          ],
+          "importance": 3
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-12T23:10:46.636Z"
+  "updatedAt": "2026-12-13T11:09:41.507Z"
 }
