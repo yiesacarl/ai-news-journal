@@ -192,7 +192,204 @@
           "importance": 3
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-14T11:05:29Z",
+      "searchCount": 48,
+      "collectionWindow": {
+        "start": "2026-12-11T11:00:36Z",
+        "end": "2026-12-14T11:05:29Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "20261214-daimon-tactile-funding",
+          "title": "戴盟机器人获数亿元战略融资，资金投向触觉模型与物理AI数据设施",
+          "summary": "戴盟机器人公告完成数亿元战略轮融资，投资方包括鲲鹏资本、湖南能源集团、国信资本、天启资本等，国中资本追加投资。公司称资金主要用于触觉基础模型研发、物理AI数据基础设施建设及全球市场拓展；新一代触觉模型与精细操作框架仍列为近期发布计划。",
+          "whyItMatters": "解读：灵巧操作需要持续积累接触数据与可用硬件，融资流向有助于观察这一基础设施环节；是否转化为可靠操作能力，还需后续公开测试。",
+          "context": "原文发布日期：2026-12-14。实际读取范围：戴盟官网融资公告正文，并对照36氪当日快讯。金额采用公司“数亿元”口径；没有把尚未发布的模型写成已交付成果，也未独立审计融资交割。",
+          "url": "https://www.dmrobot.com/news/267.html",
+          "publisher": "戴盟机器人",
+          "publishedAt": "2026-12-14",
+          "category": "business",
+          "tags": [
+            "中国AI",
+            "具身智能",
+            "触觉感知"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-14T11:05:29Z"
+        },
+        {
+          "id": "20261214-weimian-facephys-funding",
+          "title": "微面科技完成超亿元天使轮融资，探索普通摄像头生理与情绪感知",
+          "summary": "36氪采访披露，微面科技完成超亿元天使轮融资，由蚂蚁集团、英诺天使基金领投，顺为资本追加投资。创始人介绍，FacePhys VLM把视频中的生理和行为特征与语言模型语义对齐，用于心率、呼吸及状态问答。报道同时说明，相关医疗器械注册仍在申请中。",
+          "whyItMatters": "解读：这类非接触感知把多模态模型带向持续的人机交互，但生理估计、情绪推断与临床诊断的证据要求不同，实际应用仍要看场景验证和隐私保护。",
+          "context": "原文发布日期：2026-12-14 10:36（北京时间）。实际读取范围：36氪原创采访正文及创始人问答。技术路线为受访者自述，未读取所引测试报告原件、模型权重或临床方案，因此不转述精度优越性和规模预测。",
+          "url": "https://eu.36kr.com/zh/p/4111461511071235",
+          "publisher": "36氪·硬氪",
+          "publishedAt": "2026-12-14T10:36:00+08:00",
+          "category": "business",
+          "tags": [
+            "中国AI",
+            "多模态",
+            "生理感知"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-14T11:05:29Z"
+        },
+        {
+          "id": "20261214-baiyao-virtual-cell-funding",
+          "title": "百曜科技披露连续两轮融资，投入虚拟细胞算法与高通量数据产线",
+          "summary": "36氪获悉，百曜科技12月14日宣布完成连续两轮融资，投资方包括华控基金、康君资本、零一创投、凯泰资本和齐济投资。报道说公司半年内已完成四轮交割，资金将用于虚拟细胞底层算法、两条高通量数据产线、相关商业化探索和人才引进；该快讯未给出融资金额。",
+          "whyItMatters": "解读：虚拟细胞需要模型与真实实验数据共同迭代，投入数据产线比单纯模型宣传更值得跟踪；融资并不能证明对未见细胞或人体疾病已有可靠预测能力。",
+          "context": "原文发布日期：2026-12-14 09:13（北京时间）。实际读取范围：36氪原始融资快讯全文。未读取融资协议、独立性能评测或数据集；仅收录已披露融资和资金用途，不将公司产业化目标当作技术成果。",
+          "url": "https://eu.36kr.com/zh/newsflashes/4111380998997509",
+          "publisher": "36氪",
+          "publishedAt": "2026-12-14T09:13:00+08:00",
+          "category": "business",
+          "tags": [
+            "中国AI",
+            "AI for Science",
+            "虚拟细胞"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-14T11:05:29Z"
+        },
+        {
+          "id": "20261214-pacs-ai-deployment",
+          "title": "PACS-AI六机构部署研究：运行成功与临床有效性必须分开报告",
+          "summary": "npj Digital Medicine论文介绍开放、自托管影像AI平台PACS-AI在六家机构的部署。在其中一个中心，九个血管造影模型后台运行，2743项检查对应7875个模型任务，7360个任务产生预期的有限数值输出，占93.5%。作者指出，集成、资源规划和反馈收集仍是部署约束。",
+          "whyItMatters": "解读：可复用的部署经验比单一准确率更接近医院实际需要；93.5%衡量的是运行输出可用性，不能解释为诊断准确率或患者获益。",
+          "context": "原文发布日期：2026-12-14。实际读取范围：期刊页面摘要、资助与利益冲突声明；未读取PDF正文、补充材料或运行代码。论文明确区分运行可行性与临床授权，患者结局影响尚未确立；部分作者披露相关公司权益。",
+          "url": "https://www.nature.com/articles/s41746-026-03577-3",
+          "publisher": "npj Digital Medicine",
+          "publishedAt": "2026-12-14",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "医学影像",
+            "部署评估",
+            "开放平台"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-14T11:05:29Z"
+        },
+        {
+          "id": "20261214-muscari-biodiversity",
+          "title": "MuScaRi利用稀疏样地估计物种丰富度，在欧洲植物数据上降低估计误差",
+          "summary": "Nature Communications论文提出MuScaRi，学习物种丰富度与采样力度、环境条件之间的关系，把充分采样地区的信息迁移到环境相似但数据稀疏的地区。研究使用欧洲约35万个植被样地，并以独立区域清单验证；相对传统估计器，维管植物丰富度估计误差降低55%。",
+          "whyItMatters": "解读：多尺度生物多样性地图有助于识别调查空白和保护优先区域，但欧洲植物上的结果不能直接推广到其他大陆、动物类群或所有生态条件。",
+          "context": "近期精选补充。原文发布日期：2026-12-13（期刊页面标注日期，未提供时分）。实际读取范围：摘要、作者与出版信息，未读取论文PDF、训练代码或独立清单原始数据。55%是文中指定数据及对照下的估计误差改善，不是物种发现率。",
+          "url": "https://www.nature.com/articles/s41467-026-79853-3",
+          "publisher": "Nature Communications",
+          "publishedAt": "2026-12-13",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "生物多样性",
+            "深度学习",
+            "AI for Science"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-14T11:05:29Z"
+        },
+        {
+          "id": "20261214-california-fire-weather-wind",
+          "title": "南加州近2000个站点研究：梯度提升校正强风预报，改善火险天气指标",
+          "summary": "npj Climate and Atmospheric Science论文用极端梯度提升，对既有天气模型在南加州近2000个气象站的风速与阵风预报进行校正。摘要报告风速和阵风偏差降低65%至70%，并改善最强风站点超过红旗警报阈值的预报及Fosberg火险天气指数；山地波理论用于指导预测变量选择。",
+          "whyItMatters": "解读：把机器学习嵌入现有预报流程，可针对复杂地形中容易遗漏的局地强风补强；这是气象预报评估，尚不能等同于减少了多少火灾或损失。",
+          "context": "原文发布日期：2026-12-14。实际读取范围：期刊摘要、资助与利益冲突声明；未读取PDF中的样本划分和完整误差表。65%至70%指研究条件下的偏差改善，不代表所有预测误差。研究由Southern California Edison资助，部分作者为该公司员工。",
+          "url": "https://www.nature.com/articles/s41612-026-01660-w",
+          "publisher": "npj Climate and Atmospheric Science",
+          "publishedAt": "2026-12-14",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "天气预报",
+            "山火",
+            "机器学习"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-14T11:05:29Z"
+        },
+        {
+          "id": "20261214-entenna-rhinitis-evaluation",
+          "title": "ENTenna鼻炎管理研究关联较少专科复诊，证据来自倾向评分匹配",
+          "summary": "npj Digital Medicine发表ENTenna准实验评估：在2395名患者中，将710名参与者与710名标准专科护理对照进行1:1倾向评分匹配。三个月复诊比为0.58对0.75，差值−0.17（95%置信区间−0.26至−0.07）；结束专科随访并转出的比例为61.6%对42.2%。系统结合环境信息、消息支持与行为提示。",
+          "whyItMatters": "解读：研究把AI辅助慢病管理的评价落到服务使用结果上；观察性匹配只能支持关联，无法独立分离AI、提醒机制与护理流程各自的因果贡献。",
+          "context": "原文发布日期：2026-12-14。实际读取范围：期刊摘要及出版信息，未读取PDF方法、补充材料或患者级数据。样本平均年龄39.4岁，男性64.4%；不是随机试验，不将复诊减少写成治愈率提高，也不据此提供个体诊疗建议。",
+          "url": "https://www.nature.com/articles/s41746-026-03513-5",
+          "publisher": "npj Digital Medicine",
+          "publishedAt": "2026-12-14",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "慢病管理",
+            "真实世界评估",
+            "对话AI"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-14T11:05:29Z"
+        },
+        {
+          "id": "20261214-locust-robotics-community-ai",
+          "title": "蝗灾防控观点提出：让机器人巡查、机器学习与社区上报衔接",
+          "summary": "npj Entomology新文讨论如何把田野机器人、机器学习与社区AI接入现有蝗灾防控。作者建议由环境信号和现场观察动态调整调查地点，用机器人提高巡查针对性，并借助社区早期上报和及时指导，缩小风险预测与实际行动之间的落差。文章强调与FAO主导的现行流程互操作。",
+          "whyItMatters": "解读：农业AI的价值不只在预测评分，也取决于调查队伍能否依据结果及时行动；本文提供的是跨环节设计思路，可用于规划后续实地验证。",
+          "context": "原文发布日期：2026-12-14。实际读取范围：摘要与引言，包括作者对Perspective性质和预测到行动缺口的说明；未逐节核验全部文献或读取补充材料。文章是前瞻性观点，机器人协作方案并非已经大规模部署的有效性试验。",
+          "url": "https://www.nature.com/articles/s44434-026-00012-2",
+          "publisher": "npj Entomology",
+          "publishedAt": "2026-12-14",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "农业AI",
+            "机器人",
+            "社区参与"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-14T11:05:29Z"
+        },
+        {
+          "id": "20261214-utoronto-ai-security-institute",
+          "title": "多伦多大学联合RBC与Bell投入AI安全研究，计划支持开放模型和安全智能体",
+          "summary": "多伦多大学公告，RBC与Bell Canada捐赠并由校方匹配出资，支持建立RBC Institute in AI Security及相关创新基金，由Nicolas Papernot担任学术主任。计划方向包括具有可追溯数据来源的开放模型、AI安全评估、多层安全智能体架构，以及主权和去中心化基础设施。",
+          "whyItMatters": "解读：银行、电信和高校共同投入，使AI安全研究有机会接触真实企业威胁与训练需求；开放模型、安全评估和代理间信任机制将是值得跟踪的交付。",
+          "context": "原文发布日期：2026-12-14。实际读取范围：多伦多大学官方公告正文中资金构成、四项研究方向和负责人信息。上述内容是机构建设与研究计划，不代表模型、工具或防护效果已经交付。",
+          "url": "https://www.utoronto.ca/news/rbc-and-bell-canada-make-timely-investments-create-new-ai-security-institute-u-t",
+          "publisher": "University of Toronto",
+          "publishedAt": "2026-12-14",
+          "category": "business",
+          "tags": [
+            "AI安全",
+            "开放研究",
+            "人才培养"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-14T11:05:29Z"
+        },
+        {
+          "id": "20261214-ai-learning-epistemic-effort",
+          "title": "学习研究短文提醒：AI成品更精美，仍需单独检验人的理解与迁移",
+          "summary": "一篇协作学习研究短文从既有理论分析人机共同写作：自动化偏见可能让用户把判断权交给AI，而完整、流畅的成品可能过早制造“已经理解”的感觉。作者建议让AI承担辩论或质疑角色，并把成品质量与人的学习分开评估，使用延迟测试、无辅助解释和迁移任务。",
+          "whyItMatters": "解读：这一分析为学校和知识工作者提供可检验的设计问题：工具提升产出时，人是否仍在提出理由、识别冲突和修订理解；这些过程值得纳入评估。",
+          "context": "原文发布日期：2026-12-14（卷期归属2027年不等于上线日期）。实际读取范围：期刊摘要、引言、设计与测量建议、结论和数据可用性声明。该Brief Report没有生成或分析新数据，所述风险是条件性理论机制，尚需实证验证，不是“AI必然削弱学习”的实验结论。",
+          "url": "https://link.springer.com/article/10.1007/s11412-026-09512-8",
+          "publisher": "International Journal of Computer-Supported Collaborative Learning",
+          "publishedAt": "2026-12-14",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "AI教育",
+            "人机协作",
+            "研究方法"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-14T11:05:29Z"
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-13T23:07:02.342Z"
+  "updatedAt": "2026-12-14T11:07:21.745Z"
 }
