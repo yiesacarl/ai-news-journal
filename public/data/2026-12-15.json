@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-15",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-14T23:06:58Z",
+      "searchCount": 49,
+      "collectionWindow": {
+        "start": "2026-12-11T23:06:58Z",
+        "end": "2026-12-14T23:06:58Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "deepseek-flash-1214",
+          "title": "DeepSeek 发布 V4.1-Flash-1214，强化并行工具调用与长程任务",
+          "summary": "DeepSeek 将新版上线至网页、App 和 API，并开放模型权重。此次重点是并行工具调用、长程计算机操作，以及用于训练基础设施与昇腾内核开发的能力；API 调用方式保持不变。",
+          "whyItMatters": "开源模型的价值开始同时取决于任务成功率和完成耗时，为自主编程与科研工作流提供了新的可测试基线。",
+          "context": "原文发布日期：2026-12-14。已读官方发布公告全文及 Hugging Face 模型卡的评测说明、许可与部署部分。模型卡使用 Claude Code 评测编程任务；OSWorld 部分成绩来自无网络的82任务子集，不与其他配置直接等同。提升为发布方报告，未独立复现。",
+          "url": "https://api-docs.deepseek.com/news/news261214/",
+          "publisher": "DeepSeek",
+          "publishedAt": "2026-12-14",
+          "retrievedAt": "2026-12-14T23:06:58Z",
+          "category": "opensource",
+          "tags": [
+            "模型发布",
+            "智能体",
+            "开放权重"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "openai-skydive",
+          "title": "OpenAI 推出 Skydive：用语音和文字实时操作 Mac",
+          "summary": "Skydive 接入 ChatGPT macOS 桌面应用，可持续观察屏幕、点击输入并叠加提示。首批面向部分地区 Pro 用户及全球 Business Premium 用户，Windows 版本尚待推出。",
+          "whyItMatters": "连续视听输入让计算机操作从逐步截图走向实时协作，也让用户随时介入、纠正操作成为重要产品设计。",
+          "context": "原文发布日期：2026-12-14。已读官方公告全文，并对照 The Verge 当日正文。官方 OSWorld 2.1 测试中，同模型任务耗时约由11分钟降至2分钟，属于特定测试结果；网页与应用响应仍会限速。Pro 首批不含欧洲经济区、英国和瑞士，使用计入现有额度。",
+          "url": "https://openai.com/index/meet-skydive/",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-14",
+          "retrievedAt": "2026-12-14T23:06:58Z",
+          "category": "product",
+          "tags": [
+            "计算机操作",
+            "多模态",
+            "桌面助手"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "google-consumer-gemini-agent",
+          "title": "Google 推出个人版 Gemini agent，持续处理邮件、日程与后台任务",
+          "summary": "新的 Agent 标签将查询、计划和后台事务放入一段连续对话，可结合用户选择连接的 Google 应用主动提示。免费版本先在美国、加拿大、澳大利亚和韩国逐步开放；Gemini Live 同期增加可在通话结束后继续执行的任务能力。",
+          "whyItMatters": "个人助手从回答问题进一步走向持续执行；实际可用范围、连接权限和重要操作确认决定其能否进入日常工作。",
+          "context": "原文发布日期：2026-12-14。已读 Google 官方公告正文、可用性说明与脚注。个人 Agent 与12月9日企业服务进展是不同发布。Live 面向可用地区70多种语言逐步开放，当前仍排除英国和欧洲经济区；发送消息、购物等重要动作需确认，部分支付及拨号功能另有地域限制。",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "publisher": "Google",
+          "publishedAt": "2026-12-14",
+          "retrievedAt": "2026-12-14T23:06:58Z",
+          "category": "product",
+          "tags": [
+            "个人智能体",
+            "Gemini",
+            "后台任务"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "uk-cma-whatsapp-interim-order",
+          "title": "英国 CMA 下达临时措施：保护第三方 AI agent 的 WhatsApp 接入",
+          "summary": "英国竞争监管机构要求 Meta 在调查期间，允许其他 AI agent 按立案前的条件继续在 WhatsApp 运行。此举是在12月9日启动调查后采取的新措施，意在防止竞争服务被移除。",
+          "whyItMatters": "即时通信入口可能影响 AI 助手的分发与竞争，临时接入义务比单纯启动调查带来更直接的业务约束。",
+          "context": "原文发布日期：2026-12-14。已读 CMA 新闻稿全文、后续安排和编辑注释，并对照 CPI 对 Reuters 的当日报道正文。本条新增进展是临时措施，非重复报道立案；适用英国，调查尚未认定 Meta 违法，临时措施不预断最终结论。",
+          "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+          "publisher": "英国竞争与市场管理局（CMA）",
+          "publishedAt": "2026-12-14",
+          "retrievedAt": "2026-12-14T23:06:58Z",
+          "category": "policy",
+          "tags": [
+            "平台竞争",
+            "WhatsApp",
+            "AI治理"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "preference-aligned-accelerator",
+          "title": "让 AI 学会科学家的取舍：贝叶斯偏好优化用于粒子加速器",
+          "summary": "研究者从专家对电子能谱的成对比较学习偏好，再用贝叶斯优化调整激光尾场加速实验。方法把结果的特征表示与偏好判断分开，减少手工目标函数难以表达实验意图的问题。",
+          "whyItMatters": "自主实验室需要理解研究者要什么，而不仅是把一个代理指标推高；论文还提供了代码与部分实验数据的复现入口。",
+          "context": "原文发布日期：2026-12-14。已读论文摘要、正文方法介绍、偏好验证结果及数据/代码声明。45个额外偏好验证样本中，模型AUC为0.831，两种参考目标为0.647和0.700；结论限于该实验。自由电子激光束线当时未运行，不能写成已成功驱动激光；完整预训练数据不公开。代码与部分数据见 DOI:10.5281/zenodo.23190983。",
+          "url": "https://www.nature.com/articles/s42256-026-01341-6",
+          "publisher": "Nature Machine Intelligence",
+          "publishedAt": "2026-12-14",
+          "retrievedAt": "2026-12-14T23:06:58Z",
+          "category": "research",
+          "tags": [
+            "自主实验室",
+            "贝叶斯优化",
+            "可复现研究"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "cardio-4d-motion-genetics",
+          "title": "深度学习分析逾7.8万人的心脏动态，拓展遗传关联发现",
+          "summary": "研究将 UK Biobank 的四维心脏影像压缩成左心室运动特征，再开展遗传关联分析。78,113名成人的数据中发现39个相关位点，其中约三分之二未被传统指标检出，并以外部资料作位点层面的佐证。",
+          "whyItMatters": "AI 可以把影像中的复杂运动转成研究表型，为寻找心脏功能的生物学线索提供比单一射血分数更丰富的观察工具。",
+          "context": "原文发布日期：2026-12-14。已读论文摘要、研究概览、DeepMesh方法以及数据与代码可用性段落。属于人群观察性遗传关联研究，不能据此认定因果或临床疗效；UK Biobank 原始数据需申请。分析与影像代码分别见 github.com/ImperialCollegeLondon/cardio_4d 和 github.com/ImperialCollegeLondon/DeepMesh，未复现实验。",
+          "url": "https://www.nature.com/articles/s41467-026-79587-2",
+          "publisher": "Nature Communications",
+          "publishedAt": "2026-12-14",
+          "retrievedAt": "2026-12-14T23:06:58Z",
+          "category": "research",
+          "tags": [
+            "AI for Science",
+            "心脏影像",
+            "遗传学"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "hypervolve-mrsi-research-loops",
+          "title": "近期精选补充：M-RSI 将研究执行与研究方法改进分成两层循环",
+          "summary": "Hypervolve 介绍双循环自主研究系统：内层固定研究者、优化任务产物，外层依据独立实验反馈修订研究方法。配套开放的 RSI-Compass 用五组共10项配对任务，区分任务表现、自我改进与向新任务的迁移。",
+          "whyItMatters": "把“答案变好”和“研究能力变强”分开评估，有助于检验自我改进主张；容器、预算和留出任务也给复现实验提供了结构。",
+          "context": "近期精选补充，系统原文发布日期：2026-12-13；官网另将 RSI-Compass 标为12月12日，相关 arXiv 论文最初提交为12月11日，并非今日新论文。已读官网发布信息、系统介绍及方法部分、github.com/hypervolve-ai/rsi-compass 的README、任务表和运行要求；未读配套arXiv论文全文、未复现性能。配套基准代码开放不等于全部系统与模型均已开源，部分数据需接受条款，运行也需相应算力与服务。",
+          "url": "https://hypervolve.ai/research/m-rsi",
+          "publisher": "Hypervolve",
+          "publishedAt": "2026-12-13",
+          "retrievedAt": "2026-12-14T23:06:58Z",
+          "category": "opensource",
+          "tags": [
+            "自主科研",
+            "评测基准",
+            "研究工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "kara-diamond-seed",
+          "title": "Kara 获820万美元种子轮融资，瞄准 AI 芯片散热材料",
+          "summary": "Initialized 宣布领投 Kara 的820万美元种子轮。团队研发高纯工程金刚石及其与芯片架构的集成，近期切入散热，长期探索金刚石半导体器件。",
+          "whyItMatters": "AI 算力扩张也受封装和散热制约，材料制造与集成能力正在成为基础设施投资的新切口。",
+          "context": "原文发布日期：2026-12-14。已读领投方 Initialized 公告全文；金额与用途为投资方披露。金刚石的材料导热优势不能直接换算成服务器性能或节电增幅，公告未提供本次阅读可核验的规模量产结果。此处关注融资和研发方向，未把愿景写成已交付能力。",
+          "url": "https://initialized.com/article/kara-the-founders-building-the-backbone-of-superintelligence",
+          "publisher": "Initialized",
+          "publishedAt": "2026-12-14",
+          "retrievedAt": "2026-12-14T23:06:58Z",
+          "category": "business",
+          "tags": [
+            "融资",
+            "AI芯片",
+            "先进材料"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "face-geometry-generalization",
+          "title": "人脸识别研究：联合学习身份和表情，减少对纹理的依赖",
+          "summary": "论文发现，擅长照片识别的网络未必能识别仅由几何形状定义的人脸；相反，几何训练能迁移到带纹理的人脸。联合训练身份和表情，在论文设置中改善了跨任务泛化，并产生更接近人类的混淆模式。",
+          "whyItMatters": "研究提示视觉模型的样本效率可能取决于训练变化覆盖了什么，而非仅取决于身份数量；公开代码和刺激材料支持后续验证。",
+          "context": "原文发布日期：2026-12-14。仅阅读期刊摘要、图题、数据与代码声明，未取得付费正文。摘要中“四个人物及其表情”的训练结果只适用于所述合成与几何人脸任务，不能推为真实世界全面领先。论文链接 github.com/issalab/Lee-et-al-Face-Geometry 提供相关代码、材料及模型资源，未独立运行。",
+          "url": "https://www.nature.com/articles/s42256-026-01363-0",
+          "publisher": "Nature Machine Intelligence",
+          "publishedAt": "2026-12-14",
+          "retrievedAt": "2026-12-14T23:06:58Z",
+          "category": "research",
+          "tags": [
+            "计算机视觉",
+            "泛化",
+            "人脸几何"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "ai-mrna-review",
+          "title": "研究精选：AI 如何贯穿 mRNA 设计、递送与制造",
+          "summary": "新综述梳理 AI 在 mRNA 编码与非编码序列设计、结构和稳定性预测、递送载体优化及制造控制中的用途，同时强调数据异质、可解释性和跨场景验证不足等瓶颈。",
+          "whyItMatters": "对进入 AI 生物研发的团队，这是一份连接序列模型、递送化学和自动实验的研究路线索引，而非单项模型的宣传榜单。",
+          "context": "原文发布日期：2026-12-14。仅阅读公开摘要、Key points及图题，未阅读订阅正文。文章类型为综述，并非新药获批或新的临床试验；计算预测仍需生物实验和临床验证，不能据此声称疗效。",
+          "url": "https://www.nature.com/articles/s41570-026-00889-6",
+          "publisher": "Nature Reviews Chemistry",
+          "publishedAt": "2026-12-14",
+          "retrievedAt": "2026-12-14T23:06:58Z",
+          "category": "research",
+          "tags": [
+            "mRNA",
+            "AI for Science",
+            "研究综述"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-14T23:07:14.774Z"
+}
