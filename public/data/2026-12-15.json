@@ -192,7 +192,202 @@
           "importance": 3
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-15T11:07:11Z",
+      "searchCount": 36,
+      "collectionWindow": {
+        "start": "2026-12-12T11:03:59Z",
+        "end": "2026-12-15T11:07:11Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "20261215-seed3d-3-release",
+          "title": "字节发布Seed3D 3.0，加入多视图约束与部件精修，已在即梦上线",
+          "summary": "字节Seed公告，Seed3D 3.0提供五档几何精度，最高支持4K级几何与8K纹理，允许输入1至6张参考图，并对选定部件单独精修。产品已在即梦上线，火山引擎API仍属后续计划。公告还展示了部件可开合的仿真资产流程，并承认低模网格、细线和接缝质量仍需改善。",
+          "whyItMatters": "解读：多视图约束与局部修改让三维生成更接近反复修改的制作流程；自动生成外观并不等于物理属性和工业可用性已经验证。",
+          "context": "近期精选补充。原文发布日期：2026-12-14，官网未列时分。实际读取范围：中文官方公告正文、评测条件和局限段落；未运行产品或观看全部视频。偏好评测由团队组织120名专业评审进行，不将内部偏好率当作独立工程验收。",
+          "url": "https://seed.bytedance.com/zh/blog/introducing-seed3d-3-0-finer-detail-more-control",
+          "publisher": "字节跳动Seed",
+          "publishedAt": "2026-12-14",
+          "category": "product",
+          "tags": [
+            "中国AI",
+            "三维生成",
+            "仿真资产"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-15T11:07:11Z"
+        },
+        {
+          "id": "20261215-inspatio-r2s2r-open",
+          "title": "影溯开放InSpatio-R2S2R：从工作台重建、仿真数据到真机部署",
+          "summary": "InSpatio-R2S2R开放机器人操作系统代码及千余仿真物体资产，将标定工作台、生成轨迹、训练策略和真机执行连接起来。README报告：在同一双臂PiPER工作台，用4400条仿真示范微调的π0.5，在20个未见物体的40次真机试验中成功32次；训练未使用目标任务的真实机器人示范。",
+          "whyItMatters": "解读：完整流程和条件明确的失败比例有助于复现仿真到真实的迁移；零真实任务示范不代表无需真实标定、既有预训练模型或人工监护。",
+          "context": "近期精选补充。预印本首次提交：2026-12-14 10:32:50 UTC。实际读取范围：arXiv摘要与提交记录、项目页、官方仓库README及发布说明；未读完整31页报告或运行代码。结果限桌面取放、同一工作台和人工监护；INTACT集成代码仍列待开放。代码与资产采用不同许可，见仓库说明。",
+          "url": "https://github.com/inspatio/InSpatio-R2S2R",
+          "publisher": "InSpatio",
+          "publishedAt": "2026-12-14T10:32:50Z",
+          "category": "opensource",
+          "tags": [
+            "中国AI",
+            "机器人",
+            "可复现工具",
+            "仿真训练"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-15T11:07:11Z"
+        },
+        {
+          "id": "20261215-anthropic-economic-monthly",
+          "title": "Anthropic经济指数改为月度开放数据，要求把新系列作为独立基线",
+          "summary": "Anthropic宣布经济指数数据今后按月发布，本次标准化数据覆盖至2026年10月，包含Chat/Cowork、第一方API和Claude Code。团队统一了历史月份的采样、分类与过滤方式，并明确新系列应视为新基线，不宜直接与旧报告数值拼接；后续历史修订将记录在变更日志中。",
+          "whyItMatters": "解读：统一时间序列更便于研究任务使用变化，数据可比性说明同样重要；Claude用户的任务分布不能直接代表全社会就业或劳动替代程度。",
+          "context": "原文发布日期：2026-12-15。实际读取范围：官方发布正文中数据范围、四项方法变化、趋势与基线说明；未下载底层数据重新统计。新序列采用Sonnet 4.6统一分类，并更新职业和地理映射；发布频率提高不等于数据覆盖当月实时活动。",
+          "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+          "publisher": "Anthropic Economics",
+          "publishedAt": "2026-12-15",
+          "category": "research",
+          "tags": [
+            "开放数据",
+            "AI经济",
+            "研究方法"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-15T11:07:11Z"
+        },
+        {
+          "id": "20261215-anthropic-agent-team-scaling",
+          "title": "Anthropic披露智能体团队扩展实验，强调提速随任务与硬件条件变化",
+          "summary": "Anthropic报告比较10、30和100个智能体在14项内部受控任务上的协作，规模收益随任务而异。科学案例中，100个智能体约用一半时间达到10个团队的抗体设计预测评分；显微镜实验则显示，共享设备会限制继续扩张的收益。",
+          "whyItMatters": "解读：团队规模可能换取更短的搜索时间，但协调开销、评分可信度与设备瓶颈共同决定实际价值。",
+          "context": "原文发布日期：2026-12-15。实际读取范围：官网报告的总览、内部使用统计、14项受控测试及科学案例段落；未下载完整报告附件或复现实验。均为团队自报；抗体结果由结构模型预测，非湿实验验证，也不代表新药研发周期减半。",
+          "url": "https://www.anthropic.com/institute/scaling-agents",
+          "publisher": "The Anthropic Institute",
+          "publishedAt": "2026-12-15",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "多智能体",
+            "科学研究",
+            "评测边界"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-15T11:07:11Z"
+        },
+        {
+          "id": "20261215-openai-human-directed-research",
+          "title": "OpenAI阐述人类主导AI研究方案，明确不追求无人审查的完整自我改进闭环",
+          "summary": "OpenAI说明，自动化实验不等于完整递归自我改进；其所界定的完整闭环，是AI设计、训练并使用后继模型，而没有人类判断研究结果及是否扩大训练。公司称不追求该闭环，要求重要方法进入大规模训练前由人类负责人展示证据，并继续研究理解程度、监督工具与安全论证。",
+          "whyItMatters": "解读：关键在于监督是否有可验证的证据和责任人，而非只保留形式上的人工签字；后续量化指标与实际执行更值得跟踪。",
+          "context": "近期精选补充。原文发布日期：2026-12-14，官方页面未列时分。实际读取范围：官方立场文章正文，重点核验三项现行路径、RSI定义与安全论证要求。属于公司政策和研究意向，文章承认如何把理解程度转化为具体减速或暂停阈值仍是开放问题，不是外部审计结论。",
+          "url": "https://openai.com/index/preserving-human-understanding/",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-14",
+          "category": "policy",
+          "tags": [
+            "AI治理",
+            "人类监督",
+            "研发安全"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-15T11:07:11Z"
+        },
+        {
+          "id": "20261215-deepscan-rg4bp",
+          "title": "DeepScan-rG4BP结合高通量实验与卷积模型，筛选RNA结构结合蛋白",
+          "summary": "Nature Communications论文介绍HTRG4-SELEX平台，对267种人类RNA结合蛋白开展6408项并行筛选，识别92种高置信度RNA G-四链体结合蛋白。研究据此构建DeepScan-rG4BP，从氨基酸序列优先排序候选蛋白，并对少量候选进行实验验证，为研究RNA结构与蛋白相互作用提供资源。",
+          "whyItMatters": "解读：模型缩小候选范围、实验检验关键预测，是可跟进的AI辅助科学路径；预测网络中的每条边都不能自动视作已验证的生物机制。",
+          "context": "近期精选补充。原文发布日期：2026-12-14。实际读取范围：期刊摘要、引言、出版信息和代码链接；未逐节阅读方法、全部结果、补充材料或运行代码。摘要明确模型用于候选优先排序，实验验证只覆盖少量例子；不将其写成完整跨物种网络已被实验确认。",
+          "url": "https://www.nature.com/articles/s41467-026-79838-2",
+          "publisher": "Nature Communications",
+          "publishedAt": "2026-12-14",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "RNA",
+            "高通量实验",
+            "AI for Science"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-15T11:07:11Z"
+        },
+        {
+          "id": "20261215-frame-fea-benchmark",
+          "title": "FRAME用4363条数据评估AI读有限元结果，区分物理描述与改进建议",
+          "summary": "npj Computational Materials论文提出FRAME，将仿真背景和图像与物理分析、优化策略配对，形成4363条数据。研究比较通用多模态模型及开放视觉语言模型，发现领域微调对优化建议生成更有帮助；同时指出领先模型的差异可能落在不同参考答案带来的评测噪声范围内。",
+          "whyItMatters": "解读：读懂云图和给出有依据的重设计建议是两种能力；公开区分指标、参考答案与评审不确定性，有助于避免用流畅解释替代工程验证。",
+          "context": "原文发布日期：2026-12-15。实际读取范围：期刊摘要、资助与出版信息；未读取PDF、数据集或训练代码。摘要结合多类自动指标、模型裁判及三名领域专家的随机审查；模型裁判分数和事实覆盖度不能直接解释为工程设计安全率。",
+          "url": "https://www.nature.com/articles/s41524-026-02387-1",
+          "publisher": "npj Computational Materials",
+          "publishedAt": "2026-12-15",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "有限元分析",
+            "多模态",
+            "评测基准"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-15T11:07:11Z"
+        },
+        {
+          "id": "20261215-xizhi-power-financing",
+          "title": "悉智科技完成近1.5亿元A+轮，资金用于算力电源业务",
+          "summary": "36氪披露，宽禁带电力电子零部件供应商悉智科技近期完成近1.5亿元A+轮融资，由中微公司旗下智微基金领投，和利资本、广汽资本和老股东芯禾资本跟投。本轮资金将主要用于发展算力电源业务；快讯未提供具体电源产品的实测性能或交付进度。",
+          "whyItMatters": "解读：AI基础设施扩张也依赖供电环节。融资用途可以作为供应链动向观察，但无法据此判断器件效率、量产能力或订单兑现。",
+          "context": "原文发布日期：2026-12-15 11:51（北京时间）。实际读取范围：36氪原始快讯全文；未读取融资协议、客户订单、器件测试报告或公司财务。采用报道的“近1.5亿元”口径，不补入其他转述中的订单与技术指标。",
+          "url": "https://eu.36kr.com/zh/newsflashes/4112945308223238",
+          "publisher": "36氪",
+          "publishedAt": "2026-12-15T11:51:00+08:00",
+          "category": "business",
+          "tags": [
+            "中国AI",
+            "算力基础设施",
+            "供电"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-15T11:07:11Z"
+        },
+        {
+          "id": "20261215-oracle-q2fy27",
+          "title": "Oracle披露云基础设施收入增长146%，同时报告大额负自由现金流",
+          "summary": "Oracle公布截至2026年11月30日的2027财年第二季度结果：总收入约221亿美元，云基础设施收入100亿美元，同比增长146%；公司报告季度自由现金流为负244亿美元，称与数据中心提前交付、资本支出前移有关。公告同时披露Abilene吉瓦级AI数据中心园区完成建设。",
+          "whyItMatters": "解读：AI云需求、实际交付与资金消耗需要一起看；合同余额、融资安排和未来现金流目标都不等同于当期已经收取的现金。",
+          "context": "原文发布日期：2026-12-14（美国当地日期）。实际读取范围：官网财报公告正文及SEC同份附件中的收入、现金流、资金计划和前瞻性声明；未听业绩电话会或审计底层账目。146%为公司所列同比口径；未来资金充足与现金流转正属于公司前瞻判断。",
+          "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
+          "publisher": "Oracle",
+          "publishedAt": "2026-12-14",
+          "category": "business",
+          "tags": [
+            "AI云",
+            "数据中心",
+            "财报"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-15T11:07:11Z"
+        },
+        {
+          "id": "20261215-grok-bot-hosted-apps",
+          "title": "Grok Bot加入应用构建与发布流程，官方文档列明数据库、登录和预览权限",
+          "summary": "Grok Bot可把聊天中的应用需求交给Grok Build云端智能体，构建并托管仪表板、门户等网页应用。官方文档说明，需要时会自动配置Postgres数据库，私有及团队应用可使用登录保护；用户先预览并选择发布，发布前运行安全检查。个人和团队的公开分享权限不同。",
+          "whyItMatters": "解读：从写代码延伸到托管、身份与数据配置，降低了交付小型应用的操作门槛；应用能上线仍不代表业务逻辑、权限与长期维护无需检查。",
+          "context": "原文发布日期：TestingCatalog报道为2026-12-14 22:15 UTC，引用当日官方账号公告。实际读取范围：报道正文及官方Apps文档 https://docs.grok.com/grok-bot/apps 的构建、托管、分享和发布段落；技术事实以官方文档为据。文档本身未标发布日期，未运行产品，未采信未经官方确认的托管供应商说法。",
+          "url": "https://www.testingcatalog.com/grok-bot-can-now-build-and-deploy-apps-with-hosting-and-sign-in/",
+          "publisher": "TestingCatalog；技术核验：Grok官方文档",
+          "publishedAt": "2026-12-14T22:15:00Z",
+          "category": "product",
+          "tags": [
+            "智能体",
+            "应用开发",
+            "云端部署"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-15T11:07:11Z"
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-14T23:07:14.774Z"
+  "updatedAt": "2026-12-15T11:08:20.772Z"
 }
