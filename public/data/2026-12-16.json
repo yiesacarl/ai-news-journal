@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-16",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-15T23:02:26Z",
+      "searchCount": 32,
+      "collectionWindow": {
+        "start": "2026-12-12T23:02:26Z",
+        "end": "2026-12-15T23:02:26Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "lyria4-music-coproduction",
+          "title": "Google 发布 Lyria 4，支持歌曲结构规划与分轨、局部编辑",
+          "summary": "Lyria 4 将音乐生成扩展为可反复修改的制作流程：先规划带时间标记的歌曲结构，再围绕参考音频生成，并可调整指定片段、乐器或歌词。模型支持最长五分钟、48kHz音频，已在 Flow Music 等入口逐步推出。",
+          "whyItMatters": "音乐工具的实用性取决于能否保留满意部分并精修细节；原生编辑能力比反复重新生成整首歌更接近制作工作流。",
+          "context": "原文发布于2026-12-15 18:00 UTC。已读 DeepMind 官方公告正文、各入口可用性和脚注。Gemini 应用首批为符合条件的 Ultra 用户预览，编辑能力尚未在该入口全部开放；API 当前只支持器乐上传，不能把人声上传视作全平台功能。密集混音中的细微调整、复杂拍号和部分语言发音仍有限制，未实测模型。",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+          "publisher": "Google DeepMind",
+          "publishedAt": "2026-12-15T18:00:00Z",
+          "retrievedAt": "2026-12-15T22:58:40Z",
+          "category": "product",
+          "tags": [
+            "音乐生成",
+            "音频编辑",
+            "Lyria"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "flow-agent-multishot-preview",
+          "title": "Google Flow 智能体开启早期预览，在连续对话中制作多镜头视频",
+          "summary": "新版 Flow agent 可规划、生成和编辑最长60秒的多镜头视频，将镜头表、参考素材、旁白与配乐放进同一对话。用户可替换镜头或调整配音时序，并输出横屏、竖屏及方形版本。",
+          "whyItMatters": "把计划、素材生成与局部修改连接起来，可以减少视频创作在多个工具间搬运的步骤，适合观察智能体能否稳定完成较长制作任务。",
+          "context": "原文发布于2026-12-15 18:00 UTC。已读官方公告全文及可用性脚注。当前仅向符合资格的18岁以上 Google AI Ultra 用户在桌面网页提供早期预览，更广开放计划在2027年初。预览期规划与代码执行不另收费，但生成图片、视频仍消耗标准 Flow 积分；地区和功能因方案而异，未实测成片质量。",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+          "publisher": "Google Labs",
+          "publishedAt": "2026-12-15T18:00:00Z",
+          "retrievedAt": "2026-12-15T22:58:40Z",
+          "category": "product",
+          "tags": [
+            "视频制作",
+            "创作智能体",
+            "多镜头"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "google-mit-ai-science-early-insights",
+          "title": "Google 与 MIT FutureTech 研究：科研 AI 节时之外，验证成本同样突出",
+          "summary": "新研究汇集去标识的科学类 Gemini 交互、Antigravity 工作流、专业工具清单及1,647名科学家的两轮调查。使用AI的受访者自报平均每周节省约8小时；半数称会花超过四分之一的节省时间验证输出，36%认为主要瓶颈已转向实验、验证或写作。",
+          "whyItMatters": "评估科研 AI 不应只数生成了多少假设或代码，还需追踪验证负担和实验吞吐量；研究给出了同时观察使用方式与下游瓶颈的路径。",
+          "context": "原文发布于2026-12-15 15:00 UTC。已读官方介绍及《AI in Science: Early Insights》的数据方法、调查设计和局限部分，未逐项复核全部附录。交互与工作流来自 Google 产品；调查含7—8月美英样本及10月28日至12月7日跨71国样本，是非概率样本，存在选择偏差。节时为自报，不是因果实验，也不能外推为所有科学家的生产率增幅。",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+          "publisher": "Google / Google DeepMind / MIT FutureTech",
+          "publishedAt": "2026-12-15T15:00:00Z",
+          "retrievedAt": "2026-12-15T22:59:58Z",
+          "category": "research",
+          "tags": [
+            "AI科学",
+            "科研效率",
+            "实证研究"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "olm-pde-predictor-corrector",
+          "title": "OLM 将方程表征与经典求解器结合，研究统一求解30类偏微分方程",
+          "summary": "Operator Language Model 将文字描述、稀疏测量或少量样例映射到共同的方程潜在空间，先给出预测，再由经典数值求解器按识别出的方程进行校正。论文覆盖30类方程，并展示圆柱尾流和活体小鼠脑内流体测量的重建案例。",
+          "whyItMatters": "这条路线把可访问的自然语言输入与数值方法的约束连接起来；高精度来自学习模型和求解器协作，为科学计算提供了不同于逐题生成代码的研究方向。",
+          "context": "近期精选补充：arXiv v1提交于2026-12-14 17:57:26 UTC。已读摘要、正文预测—校正机制、数值精度结果和讨论局限，未逐项复核附录或运行实验；预印本未审稿。论文最低约10^-11的误差是部分基准经求解器校正后的相对L2误差，不是神经网络单独预测的普遍精度。方法受已训练方程族约束，激波与湍流等复杂系统仍有表示和计算困难。",
+          "url": "https://arxiv.org/abs/2612.22806",
+          "publisher": "arXiv / Brown University研究团队",
+          "publishedAt": "2026-12-14T17:57:26Z",
+          "retrievedAt": "2026-12-15T22:59:50Z",
+          "category": "research",
+          "tags": [
+            "科学计算",
+            "偏微分方程",
+            "混合方法"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "zevo-model-development-study",
+          "title": "Zevo 新论文报告139轮自动模型开发实验，公开训练与评测路径",
+          "summary": "Zevo 以多智能体协作组织数据准备、训练、推理和评估，并通过验证反馈决定下一轮实验。新论文涉及7个起始模型、14次运行与50套评测，累计139轮训练、3,224 GPU小时；按验证集选出的模型在留出测试上较起始模型平均提高11.79个百分点。",
+          "whyItMatters": "比单次自动调参更值得关注的是长程实验如何保存证据、隔离测试并继续迭代；公开系统便于研究者检查改进来自哪些训练选择。",
+          "context": "近期精选补充：arXiv v1提交于2026-12-14 18:57:06 UTC；PDF署12月15日，不能用排版日期替代提交时间。已读摘要、实验设置与模型改进结果，并核对 github.com/Zesearch/Zevo 的README和Apache-2.0许可。实验未设置统一的单次时间或算力上限，不能把胜过人类训练参考模型的分数写成等算力效率优势。仓库预览版早在9月发布，本条新增进展是研究论文与实验披露；未复现。",
+          "url": "https://arxiv.org/abs/2612.22933",
+          "publisher": "arXiv / Zesearch NLP Lab",
+          "publishedAt": "2026-12-14T18:57:06Z",
+          "retrievedAt": "2026-12-15T22:59:48Z",
+          "category": "research",
+          "tags": [
+            "自主科研",
+            "模型训练",
+            "可复现工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "hidream-api-world-bench",
+          "title": "HiDream 公开 API World 框架与基准，用可执行场景检验视频因果一致性",
+          "summary": "新技术报告将纯视频生成与显式世界状态结合：编码智能体构建可编辑的 Godot 场景，再由语义轨迹引导视频渲染。配套 API World Bench 提供38类任务、1,064个评测片段，检查物理约束、因果变化、跨视角持续性及反事实规则。",
+          "whyItMatters": "视频看起来逼真，并不意味着能持续遵守动作和物理约束；可执行状态与公开基准让这些能力更容易被分开检验。",
+          "context": "近期精选补充：arXiv v1提交于2026-12-14 14:53:51 UTC。已读报告摘要、结果讨论，并完整核对 github.com/HiDream-ai/API-World 的README、运行与评测要求。公开的是建模框架、代码及基准资产，不能据此宣称所有视频生成权重均已开放；渲染需另接语义条件视频模型，评测依赖VLM判定及SAM 3测量。作者自建基准成绩不等于通用物理能力，未运行代码。",
+          "url": "https://arxiv.org/abs/2612.22396",
+          "publisher": "arXiv / HiDream.ai",
+          "publishedAt": "2026-12-14T14:53:51Z",
+          "retrievedAt": "2026-12-15T23:00:12Z",
+          "category": "opensource",
+          "tags": [
+            "世界模型",
+            "视频评测",
+            "开源工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "irregular-series-b-200m",
+          "title": "AI 安全实验室 Irregular 完成2亿美元B轮，估值15亿美元",
+          "summary": "Irregular 宣布由 Greenoaks 领投的2亿美元B轮融资，Thrive、Sequoia、Redpoint 与 Swish 等参与。资金将用于研究和工程招聘、计算与训练基础设施，以及更自主AI系统的隔离与控制环境。",
+          "whyItMatters": "随着模型接入工具并持续执行任务，安全投入需要覆盖测试环境、权限和系统交互；第三方评估机构的能力与独立性也值得持续检验。",
+          "context": "公司公告发布于2026-12-15 09:00 UTC。已读 Irregular 经 Newswire 发布的全文，并交叉阅读 The Next Web 当日融资报道，核对金额、轮次、估值及资金用途。融资和合作关系为公司披露，不能据此保证模型安全；本条未把此前测试事故重新当作今日新事件，也未独立验证公告中的攻防能力提升数据。",
+          "url": "https://www.newswire.com/newsroom/en/computers-technology-and-internet/irregular-raises-200m-more-than-tripling-its-valuation-to-1.5b-as-front-1552597",
+          "publisher": "Irregular / Newswire",
+          "publishedAt": "2026-12-15T09:00:00Z",
+          "retrievedAt": "2026-12-15T23:00:10Z",
+          "category": "business",
+          "tags": [
+            "融资",
+            "AI安全",
+            "独立评估"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "openai-enterprise-signals-dec15",
+          "title": "OpenAI 企业数据更新：高使用企业与中位组的用量差距扩大",
+          "summary": "OpenAI 报告，在其观测的企业客户中，每活跃用户输出token量的前10%企业与中间组差距，由5月4.9倍扩大到11月8.1倍。11月来自 Codex、ChatGPT Work 和 Dots 等智能体产品的输出token占比达到76%；部分获授权企业用户可查看组织基准。",
+          "whyItMatters": "企业AI采用的差别不仅在是否开通工具，也在任务范围与工作流设计；使用强度可以帮助发现采用差距，但应另行测量实际交付质量和收益。",
+          "context": "原文发布日期2026-12-15，未提供可靠精确时分。已读官方文章全文、分组定义、方法更新和访问脚注，未使用需要登录的组织数据。前沿组为每月按每活跃用户输出token排名的前10%，典型组为45—55百分位，成员可能变化；智能体使用以产品类型代理。输出token、客户案例和公司自身经验均不直接证明生产率或因果效果。",
+          "url": "https://openai.com/index/enterprise-ai-in-2027/",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-15",
+          "retrievedAt": "2026-12-15T22:58:38Z",
+          "category": "research",
+          "tags": [
+            "企业AI",
+            "采用研究",
+            "智能体"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "as1bench-agent-local-decisions",
+          "title": "AS1Bench 用15,696条样本评估智能体局部决策，长轨迹核验仍是难点",
+          "summary": "腾讯团队提出覆盖8个领域、80项任务的文本决策基准，将技能选择、记忆相关性、完成核验与安全检查统一为分类、二元判断或有序打分。18个决策模型中，17个在智能体原生题上的表现低于改编题，差距集中在长轨迹完成核验等环节。",
+          "whyItMatters": "智能体能调用工具，不代表能正确判断任务是否已经完成；组件级基准有助于定位核验、反思与失败归因的薄弱处。",
+          "context": "近期精选补充：arXiv v1提交于2026-12-14 16:34:10 UTC。已读摘要、评测协议及局限章节，核对数据公开入口 huggingface.co/datasets/tencent/AS1Bench，未复现实验。局部固定状态正确率不是端到端任务成功率；不同模型输入上限不同，双教师一致筛选可能保留共同偏差。基准使用公开数据且无私有留出集，训练污染无法排除；预印本未审稿。",
+          "url": "https://arxiv.org/abs/2612.22634",
+          "publisher": "arXiv / 腾讯微信研究团队",
+          "publishedAt": "2026-12-14T16:34:10Z",
+          "retrievedAt": "2026-12-15T22:59:46Z",
+          "category": "research",
+          "tags": [
+            "智能体评测",
+            "结构化决策",
+            "基准"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "tam-3d-tracking-manipulation",
+          "title": "Track Action Model 将三维点追踪器转为机器人操作策略",
+          "summary": "TAM 从一帧RGB-D图像和指令预测场景中点的三维运动，再读取运动表示生成机械臂姿态与夹爪指令。作者以合成数据训练，在指定真实场景中测试遮挡、干扰物和倾倒任务，并用10次示范适配新任务与布局。",
+          "whyItMatters": "以几何运动而非完整画面生成来连接感知与动作，提供了一条研究仿真到真实迁移的路线；能否闭环纠错仍是落地关键。",
+          "context": "近期精选补充：arXiv v1提交于2026-12-14 18:58:06 UTC。已读摘要、合成训练数据、真实环境评测说明与结论局限。训练包含4万成功仿真片段；零样本评测每方法每组10次试验，部分成功计半分，倾倒项未评测不支持该任务的比较方法。当前需要深度输入且采用开环执行，代码与数据在论文中仍标为计划公开，未写成已可复现；预印本未审稿。",
+          "url": "https://arxiv.org/abs/2612.22942",
+          "publisher": "arXiv / KAIST与Queen Mary University of London研究团队",
+          "publishedAt": "2026-12-14T18:58:06Z",
+          "retrievedAt": "2026-12-15T22:59:50Z",
+          "category": "research",
+          "tags": [
+            "机器人",
+            "三维追踪",
+            "仿真迁移"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-15T23:02:27.035Z"
+}
