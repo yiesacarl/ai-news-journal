@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-17",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-16T23:07:31Z",
+      "searchCount": 44,
+      "collectionWindow": {
+        "start": "2026-12-13T23:07:31Z",
+        "end": "2026-12-16T23:07:31Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "ftc-google-gemini-coppa-20261216",
+          "title": "FTC 公布谷歌儿童隐私拟议和解，要求支付10亿美元并提供搜索选项",
+          "summary": "美国联邦贸易委员会指控谷歌在未充分通知家长并取得同意的情况下，默认向儿童开放 Gemini 聊天与搜索功能。双方同意的拟议命令包含10亿美元民事罚款。谷歌表示，未来数月将让学校管理员和使用 Family Link 的家长选择关闭 AI Overviews、AI Mode 与 Lens 的搜索体验。",
+          "whyItMatters": "默认启用 AI 的设计会直接影响家长和学校能否行使选择权。和解文件也提供了观察儿童账号同意机制与学校管理权限的具体案例。",
+          "context": "原文发布日期2026-12-16。已读 FTC 案件摘要、拟议命令的罚款条款及签署页，并对照谷歌教育公告、路透社报道。已提交版本的法官签署栏为空，报道时按拟议命令处理。谷歌所述搜索选项计划分阶段开放。",
+          "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini",
+          "publisher": "美国联邦贸易委员会",
+          "publishedAt": "2026-12-16",
+          "retrievedAt": "2026-12-16T23:05:49Z",
+          "category": "policy",
+          "tags": [
+            "儿童隐私",
+            "FTC",
+            "Google"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "pi1-action-native-robotics",
+          "title": "Physical Intelligence 发布 π₁，把机器人动作纳入多模态预训练",
+          "summary": "π₁ 以语言模型和自研视觉编码器为基础，在预训练中把机器人动作与图像、视频、语言一起学习。技术报告展示了烹饪、收纳和线束组装等任务，并在较长任务上比较了完整模型与同规模 Qwen3-VL 基底的方案。",
+          "whyItMatters": "动作参与预训练能否改善长程操作，是具身模型设计的一项实证问题。控制训练样本量的消融比较，让读者更容易判断收益来自哪里。",
+          "context": "官网发布条目日期2026-12-16，报告署2026年12月。已读取开放 PDF 的摘要、视觉编码器评测与第5.5节消融设置和图17。长程试验中的吞吐量同时受执行速度和失误恢复影响。结果来自团队所选机器人、任务及训练配置，未独立复现。",
+          "url": "https://www.pi.website/download/pi1.pdf",
+          "publisher": "Physical Intelligence",
+          "publishedAt": "2026-12-16",
+          "retrievedAt": "2026-12-16T23:07:31Z",
+          "category": "research",
+          "tags": [
+            "机器人",
+            "多模态预训练",
+            "长程操作"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "gemini-live-duplex-1-launch",
+          "title": "Google 推出 Gemini Live Duplex 1，支持边听边看边说",
+          "summary": "Google 发布两款实时对话模型。Gemini Live 1 面向多语种生产应用，可在手机 Gemini Live 使用。Duplex 1 支持听、说与视频感知同时进行，主要针对英语优化。两款模型均可通过 Google AI Studio 体验，并接入 Live Interactions API。",
+          "whyItMatters": "全双工交互允许用户在系统说话时补充内容或展示画面，对语音协作工具而言，处理插话与重叠语音和缩短应答延迟同样重要。",
+          "context": "原文发布于2026-12-16 20:00 UTC。已读官方公告的模型定位、交互说明与可用性段落。此次新增点是全双工模型及开发接口。手机端可用性说明对应 Live 1，厂商引用的语音榜单受各评测配置约束，未实测。",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "publisher": "Google DeepMind",
+          "publishedAt": "2026-12-16T20:00:00Z",
+          "retrievedAt": "2026-12-16T23:04:49Z",
+          "category": "product",
+          "tags": [
+            "全双工",
+            "语音交互",
+            "Gemini"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "house-democratic-ai-rights-framework-20261216",
+          "title": "美国众议院民主党公布 AI 权利框架，提出前沿模型部署前审查",
+          "summary": "众议院民主党人工智能与创新经济委员会提出下一届国会的 AI 政策框架，主张对前沿模型进行限时的强制部署前审查，并让受就业、住房、信贷等重大决定影响的人获知 AI 的使用情况、请求由人作出决定。框架还讨论了数据中心影响与劳动者保护。",
+          "whyItMatters": "提案把模型安全和实际部署中的知情、申诉安排放进同一议程，后续可观察各项原则如何写入具体法案。",
+          "context": "原文发布日期2026-12-16。已读众议院民主党领袖办公室通稿及框架 PDF 首页、前沿模型审查、重大决定和数据中心相关段落，并对照路透社当日报道。办公室预计第120届国会初期表决相关决议，具体条款仍有待立法及审议。",
+          "url": "https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation",
+          "publisher": "美国众议院民主党领袖办公室",
+          "publishedAt": "2026-12-16",
+          "retrievedAt": "2026-12-16T23:05:47Z",
+          "category": "policy",
+          "tags": [
+            "前沿模型",
+            "政策提案",
+            "人工复核"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "battery-capacity-trajectory-cascaded-ml",
+          "title": "研究用早期循环数据重建电池容量衰减曲线",
+          "summary": "论文将早期充放电信息编码成三通道图像，先预测容量降到不同阈值的循环次数，再用含两阶段衰减的模型约束整条曲线。五个数据集各自进行五折交叉验证时，寿命终点的平均绝对百分比误差为5.0%至6.7%，容量曲线为0.53%至0.98%。",
+          "whyItMatters": "整条衰减轨迹能帮助研究者识别变化阶段，比单一寿命终点提供更多诊断信息。论文给出了数据和代码入口，便于重测。",
+          "context": "期刊发布于2026-12-16。已读摘要、数据集说明、交叉验证方法及数据和代码声明。相同循环协议的电芯分入同一折，五组结果来自各数据集内部验证。电动车工况包含实验室模拟放电，不能直接外推到车队。代码 https://doi.org/10.5281/zenodo.23271814 ，未复现。",
+          "url": "https://www.nature.com/articles/s41467-026-81194-0",
+          "publisher": "Nature Communications",
+          "publishedAt": "2026-12-16",
+          "retrievedAt": "2026-12-16T23:05:10Z",
+          "category": "research",
+          "tags": [
+            "电池",
+            "机器学习",
+            "可复现研究"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "cloudflare-radar-2026-ai-crawling",
+          "title": "Cloudflare 年度报告区分搜索爬虫、AI 训练爬虫与代理流量",
+          "summary": "Cloudflare 称，2026年其网络上的 HTML 内容请求有约60%来自自动程序。按已验证机器人的请求分类，11月搜索爬虫约占19%，AI 训练爬虫约占18%。替用户访问页面的 AI 代理还被单独统计。",
+          "whyItMatters": "网站运营者可按请求用途评估基础设施成本与内容分发。搜索索引、训练采集和代理替用户访问，对站点的价值和负担可能不同。",
+          "context": "原文发布于2026-12-16 14:01 UTC。已读 Radar 年度博客的自动化流量章节及已验证机器人说明。60%对应 Cloudflare 网络上的 HTML 请求，19%与18%的分母是11月已验证机器人请求。统计覆盖与分类均限于该平台观测。",
+          "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+          "publisher": "Cloudflare Radar",
+          "publishedAt": "2026-12-16T14:01:07Z",
+          "retrievedAt": "2026-12-16T23:04:49Z",
+          "category": "research",
+          "tags": [
+            "互联网测量",
+            "AI爬虫",
+            "网络流量"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "meridian-lightyear-seed",
+          "title": "子午线光年披露亿元级种子轮，资金投向物理 AI 模型研发",
+          "summary": "36氪硬氪采访披露，子午线光年完成亿元级种子轮，高瓴创投领投，红杉中国与 L2F 光源创业者基金跟投。新资金用于技术迭代、团队与商业化。创始团队将互联网视频用于物理状态表征的预训练，并计划在2027年春节前推出 Orca 2.0。",
+          "whyItMatters": "具身智能的数据采集成本高，互联网视频能否减少对标注真机轨迹的依赖，关系到模型适配新场景的投入。",
+          "context": "原文发布于2026-12-16 09:30（北京时间）。已读硬氪原创报道和创始人采访。融资规模沿用原文“亿元级”，交割具体日期未披露。技术路线及产品时间表为团队陈述，未复核模型实验。",
+          "url": "https://eu.36kr.com/zh/p/4113246622615299",
+          "publisher": "36氪·硬氪",
+          "publishedAt": "2026-12-16T09:30:00+08:00",
+          "retrievedAt": "2026-12-16T23:04:50Z",
+          "category": "business",
+          "tags": [
+            "融资",
+            "物理AI",
+            "世界模型"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "manifest-harbor-hub-seed",
+          "title": "Manifest 获6000万美元种子轮融资，推出 Harbor Hub",
+          "summary": "Terminal-Bench 团队围绕开源评测框架 Harbor 成立 Manifest。投资方披露6000万美元种子轮，并公布 Harbor Hub，用于集中管理评测环境、运行过程和结果。既有 Harbor 格式仍是组织任务与验证器的基础。",
+          "whyItMatters": "智能体评测往往需要一起交付任务、环境和判定逻辑。可共享的格式和运行记录有助于复查分数并追踪回归。",
+          "context": "近期精选补充。a16z 原文发布于2026-12-15 17:45 UTC，已读其投资说明和参投方 Amplify Partners 当日公告，交叉核对产品及融资金额。Harbor Hub 是本次推出的平台，Harbor 开源框架此前已存在。未试用平台，也未采用投资方的规模估计。",
+          "url": "https://a16z.com/announcement/investing-in-manifest/",
+          "publisher": "Andreessen Horowitz",
+          "publishedAt": "2026-12-15T17:45:47Z",
+          "retrievedAt": "2026-12-16T23:05:47Z",
+          "category": "business",
+          "tags": [
+            "融资",
+            "智能体评测",
+            "Harbor"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "agent-echo-hidden-profile-benchmark",
+          "title": "多智能体评测发现，重复共享事实可能淹没少数关键证据",
+          "summary": "论文构造关键信息分散、共同信息却指向错误答案的决策任务。研究发现，扩充智能体会增加重复证据的权重。团队让智能体交换事实指纹，只转发对方缺少的条目，以降低重复并改善测试准确率，代码和数据已公布。",
+          "whyItMatters": "在评审、搜索与汇总等任务中，增加角色可能增加重复发言。追踪证据来源和独有信息可帮助检查分工是否真正提供互补性。",
+          "context": "近期精选补充。arXiv v1于2026-12-15 11:35:58 UTC提交。已读摘要、表1试验设计、局限部分及 AgentEcho 仓库 README。HiddenBench 包含58个四智能体任务、7个三智能体任务，每任务五次会话。方法假设合作方如实报告、事实可明确列举，主要评测为英文；预印本未审稿，未运行代码。仓库 https://github.com/EonHao/AgentEcho 。",
+          "url": "https://arxiv.org/abs/2612.24280",
+          "publisher": "arXiv / Enhao Huang 等",
+          "publishedAt": "2026-12-15T11:35:58Z",
+          "retrievedAt": "2026-12-16T23:05:14Z",
+          "category": "research",
+          "tags": [
+            "多智能体",
+            "证据去重",
+            "开放评测"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "astrowm-transient-forecast",
+          "title": "AstroWM 用递归预测研究天文暂现源的亮度、峰值与颜色变化",
+          "summary": "模型把新观测更新到有限大小的记忆中，结合观测间隔与配置预测未来状态，并约束一步预测与多步预测在同一时点保持一致。团队以 Zwicky Transient Facility 数据比较亮度、峰值时间、可探测时长与颜色演化四项任务。",
+          "whyItMatters": "稀疏而不规则的观测需要判断何时值得继续观测。将观测配置与演化状态一起建模，为资源有限的后续观测提供可检验的思路。",
+          "context": "近期精选补充。arXiv v1于2026-12-14 18:59:32 UTC提交。已读摘要、正文基准构建与时间防泄漏设置。样本为有光谱分类的较亮暂现源，按峰值年份划分训练和测试，预测只用当时及以前的告警。结果限于回顾性基准，预印本未审稿，未复现。",
+          "url": "https://arxiv.org/abs/2612.24370",
+          "publisher": "arXiv / Jingyi Liu 等",
+          "publishedAt": "2026-12-14T18:59:32Z",
+          "retrievedAt": "2026-12-16T23:06:14Z",
+          "category": "research",
+          "tags": [
+            "天文学",
+            "暂现源",
+            "科学预测"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-16T23:07:31.652Z"
+}
