@@ -192,7 +192,205 @@
           "importance": 3
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-16T11:04:50Z",
+      "searchCount": 36,
+      "collectionWindow": {
+        "start": "2026-12-13T11:01:04Z",
+        "end": "2026-12-16T11:04:50Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "20261216-gemini-decision-2",
+          "title": "Google发布Gemini Decision 2，扩展长上下文与原生多模态判定",
+          "summary": "Google推出Gemini Decision 2，针对同一文本、图片、音频、视频或PDF输入，直接返回固定选项的概率分数，支持是非、选择和量表问题。官方说明可处理最高256K token上下文，已在AI Studio提供，并进入Gemini for business公开预览。",
+          "whyItMatters": "解读：把路由、检索重排和质量检查交给专用判定接口，有助于减少自由文本解析；概率阈值仍需按实际业务校准。",
+          "context": "近期精选补充。原文发布日期：2026-12-15，页面未列时分。实际读取范围：官方公告正文、用途、接口示例及可用性说明；未调用API或复测。时延与准确性为官方所引测试结果，不据此推定所有长输入均能在同一时延内完成。",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "publisher": "Google DeepMind",
+          "publishedAt": "2026-12-15",
+          "category": "product",
+          "tags": [
+            "决策模型",
+            "多模态",
+            "智能体基础设施"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-16T11:04:50Z"
+        },
+        {
+          "id": "20261216-soniox-omnio",
+          "title": "Soniox发布Omnio，将语音、界面状态与异步工具连接到持续交互",
+          "summary": "Soniox发布Omnio交互模型，接收语音、文本、应用状态和事件，可在说话时继续监听，并在工具运行期间响应用户修改。界面由应用根据结构化工具结果渲染；复杂研究任务可转交外部模型。公告称API已可用，支持60多种语言。",
+          "whyItMatters": "解读：持续交互需要同时管理对话、界面和任务进度；状态与事件接口为开发者提供了比单轮语音问答更完整的集成方式。",
+          "context": "近期精选补充。原文发布日期：2026-12-15，未列时分。实际读取范围：官方公告的状态、双工交互、工具、隐私和可用性段落；未运行演示或复测。能力为厂商自述，未把连续监听、业务规则遵循或工具执行写成独立验证的可靠性结论。",
+          "url": "https://soniox.com/blog/introducing-soniox-omnio",
+          "publisher": "Soniox",
+          "publishedAt": "2026-12-15",
+          "category": "product",
+          "tags": [
+            "语音AI",
+            "实时交互",
+            "工具调用"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-16T11:04:50Z"
+        },
+        {
+          "id": "20261216-phonon-small-weights",
+          "title": "Gradium开放三款小型英文Phonon权重，最小q8下载含编解码器为11.5MB",
+          "summary": "Gradium发布Phonon 4.5M、6.8M和13M三款小型英文语音合成模型，q8下载体积含编解码器分别约11.5、14.6和22.1MB。新解码器从旧版10.3M参数缩至2.7M；模型名称仅计主网络，因此4.5M款完整参数约7.2M。权重采用CC BY-NC 4.0。",
+          "whyItMatters": "解读：模型与编解码器一起缩小，才更接近低资源设备部署需求；下载体积仍不能替代运行内存、设备延迟和文本准确性的实测。",
+          "context": "近期精选补充。原文发布日期：2026-12-15。实际读取范围：团队在Hugging Face发布的公告、体积表、架构、评测方法和许可段落；未下载运行或试听。当前三款为英文模型，许可限制非商业用途，不能概括为可自由商用。听测仅覆盖20个英文句子。",
+          "url": "https://huggingface.co/blog/phonon-small",
+          "publisher": "Gradium／Hugging Face",
+          "publishedAt": "2026-12-15",
+          "category": "opensource",
+          "tags": [
+            "开放权重",
+            "端侧AI",
+            "语音合成",
+            "可复现工具"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-16T11:04:50Z"
+        },
+        {
+          "id": "20261216-lento-resource-release",
+          "title": "近期精选补充：Lento开放具身模型与推理资源，时延需区分GPU与网络条件",
+          "summary": "中国科学报报道，正行创新等团队12月14日宣布开放Lento 1.0及RUAInfer。官方模型卡说明，模型以6584条纯仿真轨迹训练，围绕紧凑机器人接口生成动作代码；在单臂Franka的40次试验中成功33次。模型卡所列0.89秒真机动作时延使用8张H100，且排除网络传输。",
+          "whyItMatters": "解读：接口、模型与推理系统协同是降低机器人动作延迟的一条路线；零真实示范训练仍依赖感知组件、标定与具体执行环境。",
+          "context": "近期精选补充。原文转载日期：2026-12-16；所报道开源公告为12月14日，论文首版为12月11日。实际读取范围：中国科学报转载正文，以及官方RPent README和模型卡 https://huggingface.co/RLinf/Lento-1.0 。未运行代码或读完整论文。模型卡将仿真0.57秒限定为1张B300，真机0.89秒为8张H100，不能合称单卡表现。",
+          "url": "https://www.ncsti.gov.cn/kjdt/kjrd/202612/t20261216_269697.html",
+          "publisher": "中国科学报（国际科创中心转载）；技术核验：RLinf",
+          "publishedAt": "2026-12-16",
+          "category": "opensource",
+          "tags": [
+            "中国AI",
+            "具身智能",
+            "开放资源",
+            "推理条件"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-16T11:04:50Z"
+        },
+        {
+          "id": "20261216-kddi-model-design-agent",
+          "title": "KDDI将模型设计智能体部署至日本商用网络，自动筛选与核验特征",
+          "summary": "KDDI与KDDI Research公告，已在日本商用网络部署智能体技术，为网络优化用的分布式强化学习模型自动设计输入特征。系统先组织3GPP等领域知识，再由多个智能体选取特征、独立智能体检查其可采集性及知识一致性。公司称原约一个月的设计流程缩至约一周。",
+          "whyItMatters": "解读：把领域知识和独立检查接入模型设计流程，比直接让通用模型读取大量规范更贴近电信工程约束；设计提速与实际网络质量改善需要分别衡量。",
+          "context": "原文发布日期：2026-12-16。实际读取范围：KDDI Research官方公告正文及注释，80%指模型设计时间而非用户网速提升。未读取内部测试数据或独立审计。与RAN数字孪生连接、覆盖验证到上线的完整自演进流程仍是后续目标。",
+          "url": "https://www.kddi-research.jp/english/newsrelease/2026/121601.html",
+          "publisher": "KDDI／KDDI Research",
+          "publishedAt": "2026-12-16",
+          "category": "product",
+          "tags": [
+            "电信网络",
+            "工程AI",
+            "多智能体",
+            "实际部署"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-16T11:04:50Z"
+        },
+        {
+          "id": "20261216-st-lumiere-almae",
+          "title": "意法半导体发布ST Lumiere，整合Almae激光技术与光互连制造能力",
+          "summary": "意法半导体公告通过协议引入Almae的专业研发人员、独家技术许可及既有制造产能，并推出ST Lumiere光互连平台。平台组合磷化铟激光、硅光、BiCMOS和控制用嵌入式非易失存储技术，面向AI数据中心的光引擎开发；法国Tours激光产品大规模制造仍处于扩产准备路径。",
+          "whyItMatters": "解读：AI集群的有效利用率也受数据搬运约束，光源、电子器件、封装与量产协同是需要持续跟踪的基础设施环节。",
+          "context": "原文发布日期：2026-12-16 01:00美国东部时间（06:00 UTC）。实际读取范围：公司经GlobeNewswire发布的公告正文及制造路线附录。协议不等同于收购Almae整家公司；未披露交易金额或独立性能测试，未来扩产不能写成全部已量产。",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422336/0/en/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-the-industry-s-most-comprehensive-semiconductor-technology-platform-to-tackle-the-ai-infrastructure.html",
+          "publisher": "STMicroelectronics／GlobeNewswire",
+          "publishedAt": "2026-12-16T06:00:00Z",
+          "category": "business",
+          "tags": [
+            "AI基础设施",
+            "光互连",
+            "半导体"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-16T11:04:50Z"
+        },
+        {
+          "id": "20261216-deltic-prea",
+          "title": "DELTIC AI披露数千万元Pre-A轮，聚焦企业AI治理与专属模型服务",
+          "summary": "DELTIC AI披露完成数千万元Pre-A轮融资，投资方为智谱国泰海通基金与星连资本，资金用于模型研发、人才招募和运营。文章介绍其企业AI安全治理平台，以及经授权汇集任务、人工修正和验收信息，再提供模型后训练与推理部署的服务路线。",
+          "whyItMatters": "解读：模型调用管理与企业任务验收相连接，能否形成可测量的成本、权限和质量管理，是比单纯Token规模更有用的观察维度。",
+          "context": "原文发布日期：2026-12-16 16:38（北京时间）。实际读取范围：36氪平台文章的融资、产品、业务和作者信息。作者星连资本为本轮投资方，属于利益相关方披露，非独立评测；未审计交割、客户效果或产品性能，不转述文中的市场预测为事实。",
+          "url": "https://eu.36kr.com/zh/p/4114498885375622",
+          "publisher": "星连资本（36氪平台）",
+          "publishedAt": "2026-12-16T16:38:00+08:00",
+          "category": "business",
+          "tags": [
+            "中国AI",
+            "企业AI",
+            "安全治理",
+            "融资"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-16T11:04:50Z"
+        },
+        {
+          "id": "20261216-agent-weak-lensing-journal",
+          "title": "宇宙学智能体研究发表于期刊：人类引导方案登顶一项隐藏数据榜单",
+          "summary": "Communications AI & Computing论文介绍多智能体构建弱引力透镜参数推断管线。在公开限时挑战中，完全自主探索未达到专家水平；加入人类判断和迭代指导后，方案在三项最终榜单之一排名第一。最终管线结合参数高效卷积网络、已知参数网格上的似然校准与正则化，论文提供代码和数据入口。",
+          "whyItMatters": "解读：隐藏测试数据为方法改进提供可检验反馈，也揭示选题、方向取舍和结果审查仍需要人参与；局部榜单胜出不代表全面替代宇宙学专家。",
+          "context": "近期精选补充。期刊原文发布日期：2026-12-15，比赛发生于2025年，不能写成今日赛事结果。实际读取范围：论文摘要、引言、数据与代码可用性声明，及剑桥大学供稿的研究报道；未逐节核验全部结果或运行代码。代码入口：https://github.com/tombo367/fair_universe_cmbagent 。",
+          "url": "https://www.nature.com/articles/s44488-026-00040-w",
+          "publisher": "Communications AI & Computing",
+          "publishedAt": "2026-12-15",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "宇宙学",
+            "人机协作",
+            "可复现研究"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-16T11:04:50Z"
+        },
+        {
+          "id": "20261216-peer-review-three-tier",
+          "title": "同行评审观点提出三级AI使用框架，将能力边界与人类责任分开",
+          "summary": "Nature Computational Science文章综合2023至2026年的出版政策、用户调查和经验评估，提出三级框架：可基准化的检查适合自动验证，需要核实的分析由人监督辅助，评价性判断由人主导。作者区分可随模型进步移动的能力边界，以及仍应由人承担的责任边界。",
+          "whyItMatters": "解读：这一分类有助于期刊和会议按任务分配监督强度；模型能完成某一步，不自动意味着保密、问责和评价权可以一并转交。",
+          "context": "近期精选补充。原文发布日期：2026-12-15。实际读取范围：期刊摘要、图题、出版及数据可用性说明；正文受订阅限制，未读取完整文章或付费内容。属于Perspective与证据综合，未将框架写成已完成随机试验的制度。作者提供政策与研究在线追踪资源。",
+          "url": "https://www.nature.com/articles/s43588-026-01085-8",
+          "publisher": "Nature Computational Science",
+          "publishedAt": "2026-12-15",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "同行评审",
+            "研究治理",
+            "人类责任"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-16T11:04:50Z"
+        },
+        {
+          "id": "20261216-clinical-training-firewall",
+          "title": "临床教学观点提出：先独立验证基础能力，再开放AI辅助并持续复核",
+          "summary": "npj Digital Medicine观点文章提出“教育防火墙”：学员先在没有AI辅助的条件下通过基础解读能力验证，才获得AI使用权限；若能力下降，可撤回权限。文章以放射学为例，结合刻意练习与适度学习困难的理论，讨论如何兼顾专家能力形成及AI素养。",
+          "whyItMatters": "解读：医疗教学中应分别评估AI辅助后的任务表现与学员独立能力；分阶段、可复核的使用权限为后续研究提供了具体治理假设。",
+          "context": "原文发布日期：2026-12-16。实际读取范围：期刊摘要、资助、利益冲突及出版信息；未读取PDF正文。属于尚待验证的教育治理框架，未报告新临床试验；作者披露医学影像企业任职或权益，文章说明并不评估或依赖某一商业产品。",
+          "url": "https://www.nature.com/articles/s41746-026-03543-z",
+          "publisher": "npj Digital Medicine",
+          "publishedAt": "2026-12-16",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "医学教育",
+            "AI素养",
+            "能力评估"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-16T11:04:50Z"
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-15T23:02:27.035Z"
+  "updatedAt": "2026-12-16T11:06:08.507Z"
 }
