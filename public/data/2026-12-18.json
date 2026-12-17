@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-18",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-17T23:02:43Z",
+      "searchCount": 34,
+      "collectionWindow": {
+        "start": "2026-12-14T23:02:43Z",
+        "end": "2026-12-17T23:02:43Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "claude-quick-write-20261217",
+          "title": "Claude 桌面端测试跨应用口述输入，手机端加入实时翻译",
+          "summary": "Anthropic 开始测试 Quick Write。用户按住快捷键说话后，文字会写入当前应用的光标位置，也可以请求起草或修改选中的文字。手机端新增双人实时语音翻译测试。",
+          "whyItMatters": "语音输入扩展到现有应用后，权限设计会直接影响它的实用性。厂商同时承担如何清楚告知用户保留哪些输入的责任。",
+          "context": "官方原文日期2026-12-17。已读功能、适用计划和数据处理说明。Quick Write 面向个人计划测试，Linux 需 X11。厂商称按键期间才监听且不截屏，整理后的文本会保存。实时翻译面向符合条件的移动端付费用户，未实测。",
+          "url": "https://claude.com/resources/articles/talk-instead-of-type",
+          "publisher": "Anthropic",
+          "publishedAt": "2026-12-17",
+          "retrievedAt": "2026-12-17T23:00:39Z",
+          "category": "product",
+          "tags": [
+            "语音交互",
+            "桌面应用",
+            "实时翻译"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "evoinf-infinigence-launch",
+          "title": "无问芯穹发起 EvoInf，开放 GPU 算子与推理优化项目",
+          "summary": "首批项目分别面向算子调优、端到端推理优化和特定硬件上的专用推理引擎。EvoKernel 让编码智能体提交候选实现，再在真实 GPU 上测试和分析性能。沐曦披露其参与首日适配。",
+          "whyItMatters": "推理加速依赖具体硬件、模型和负载。将优化决策与实际测量结果一起保存，有助于复用工程经验和审查性能回归。",
+          "context": "合作方公告记载发布于2026-12-17。已读沐曦公告及 EvoKernel 仓库架构和运行说明。沐曦的演示针对 GLM-5.3-Flash 单并发推理，不将厂商结果外推到其他负载或平台。未运行代码。仓库 https://github.com/infinigence/EvoInf-EvoKernel 。",
+          "url": "https://www.metax-tech.com/ndetail/12718.html",
+          "publisher": "沐曦股份",
+          "publishedAt": "2026-12-17",
+          "retrievedAt": "2026-12-17T23:00:39Z",
+          "category": "opensource",
+          "tags": [
+            "GPU",
+            "推理优化",
+            "开源工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "four-states-frontier-ai-lawsuit",
+          "title": "美国四州起诉多家 AI 公司，申请高风险系统的独立安全评估",
+          "summary": "罗得岛州、肯塔基州、新墨西哥州和新罕布什尔州检察长在罗得岛联邦地区法院起诉多家 AI 公司。四州同时申请初步禁令，要求部分被告在独立第三方确认安全前暂停训练和发布新的高风险系统。",
+          "whyItMatters": "诉讼尝试通过法院程序推动部署前评估。禁令范围、评价标准及法院如何处理申请，关系到这一路径的实际约束力。",
+          "context": "近期精选补充。州检察长办公室原文日期2026-12-16。已读公告的当事方、诉求和禁令动议段落，并对照美联社当日报道。相关风险陈述是原告主张，本次核验所见进展为起诉和提出动议，尚未核实法院批准禁令。",
+          "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+          "publisher": "罗得岛州检察长办公室",
+          "publishedAt": "2026-12-16",
+          "retrievedAt": "2026-12-17T23:00:42Z",
+          "category": "policy",
+          "tags": [
+            "AI治理",
+            "独立评估",
+            "美国诉讼"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "google-research-activation-fund",
+          "title": "Google.org 支持九个科研机构开展 AI 假设的实际验证",
+          "summary": "Google.org 和 Google DeepMind 公布研究验证资助计划，为九个机构提供资金、算力和模型工具访问。项目涉及癌症风险、罕见病和农业保存等方向，重点在把 AI 辅助提出的假设带入实际实验。",
+          "whyItMatters": "提出可检验的想法与获得实验结果需要不同资源。将资助投向验证环节，便于后续观察 AI 是否帮助研究团队更快排除错误假设。",
+          "context": "官方原文发布于2026-12-17 17:00 UTC。已读计划正文、受助项目清单和资助说明。公告描述的是获支持的研究计划，相关效果仍待各团队实验检验。",
+          "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+          "publisher": "Google.org",
+          "publishedAt": "2026-12-17T17:00:00Z",
+          "retrievedAt": "2026-12-17T23:00:38Z",
+          "category": "research",
+          "tags": [
+            "科研资助",
+            "科学发现",
+            "实验验证"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "aimnet2-pd-publication",
+          "title": "AIMNet2-Pd 期刊论文公开，检验钯催化模型的迁移范围",
+          "summary": "研究用机器学习近似钯催化交叉偶联中的能量与结构计算。摘要称，在论文的参考量子力学比较中，能量误差约为1至2千卡每摩尔，结构差异约0.1埃，并报告对部分训练范围外钯配合物的迁移测试。",
+          "whyItMatters": "经过验证的模型可用来缩小候选筛选范围，让更昂贵的计算或实验集中于少量候选。数据与代码入口便于检验迁移表现。",
+          "context": "期刊版发布日期2026-12-17，仓库已列有2025年早期预印本。仅读期刊摘要、数据和代码可用性声明，另读 AIMNet2 仓库说明。误差限于论文中的参考计算与测试体系，未重算。仓库 https://github.com/isayevlab/aimnetcentral 。",
+          "url": "https://www.nature.com/articles/s43588-026-01106-6",
+          "publisher": "Nature Computational Science",
+          "publishedAt": "2026-12-17",
+          "retrievedAt": "2026-12-17T23:01:19Z",
+          "category": "research",
+          "tags": [
+            "计算化学",
+            "机器学习势",
+            "可复现研究"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "crux-energy-financing-series-c",
+          "title": "Crux 完成1亿美元 C 轮，扩展能源项目融资平台",
+          "summary": "Crux 向 TechCrunch 确认完成1亿美元 C 轮，由 G2 Venture Partners 和 CalSTRS 领投。公司经营能源项目融资平台，服务项目开发方和出资方。",
+          "whyItMatters": "数据中心扩张正在增加供电需求。融资平台能否缩短项目获得资金的时间，将影响部分供电项目推进的速度。",
+          "context": "原创采访发布于2026-12-17 15:00 UTC。已读 TechCrunch 对公司及联合创始人的直接采访正文，并核对其转载。融资用途属于企业层面的平台扩张，未披露这笔资金全部投向数据中心供电。",
+          "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+          "publisher": "TechCrunch",
+          "publishedAt": "2026-12-17T15:00:00Z",
+          "retrievedAt": "2026-12-17T23:00:38Z",
+          "category": "business",
+          "tags": [
+            "融资",
+            "能源基础设施",
+            "数据中心"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "apr-agent-26b-preview",
+          "title": "ServiceNow 开放 Apriel Agent Preview 权重，聚焦企业工作流",
+          "summary": "Apriel Agent Preview 基于 Gemma 4 26B-A4B-it 后训练。团队用可验证任务、分阶段训练与合并技术改进跨应用流程和客服表现，发布 MIT 许可的模型权重。模型支持图像和文本输入，可输出文本与工具调用。",
+          "whyItMatters": "开放权重使团队能够在自有环境中审查企业任务表现。评估时可重点检查跨步骤约束遵守情况，包括中途改用工具或更换应用之后。",
+          "context": "近期精选补充。arXiv v1于2026-12-15 23:44:14 UTC提交。已读摘要、报告训练成本与局限部分及模型卡。报告的约12,500 H100 GPU 小时覆盖监督微调和强化学习教师训练，未纳入数据生成、验证和开发实验。未运行模型。权重 https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview 。",
+          "url": "https://arxiv.org/abs/2612.25636",
+          "publisher": "ServiceNow CoreAI / arXiv",
+          "publishedAt": "2026-12-15T23:44:14Z",
+          "retrievedAt": "2026-12-17T23:01:19Z",
+          "category": "opensource",
+          "tags": [
+            "开放权重",
+            "企业智能体",
+            "后训练"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "deformer-twelve-stems",
+          "title": "DeFormer 分离12类乐器音轨，团队发布代码和检查点",
+          "summary": "DeFormer 将混合音乐拆为12类乐器和人声音轨，并在分离过程中让各音轨的信息交互。作者报告，在内部留出集上，12类音轨的平均 cSDR 为6.59 dB，较同目标数量下重新训练的四个基线中最佳者高1.06 dB。",
+          "whyItMatters": "分轨类别增加后，频谱重叠和弱音轨更容易造成串音。公开模型与可重跑的评测清单有助于判断它在哪些乐器上值得使用。",
+          "context": "近期精选补充。arXiv v1于2026-12-16 18:59 UTC提交。已读摘要、实验设置和官方仓库的检查点与测试说明。内部留出集包含2,640个四秒片段，艺人与训练集不重叠。外部 MoisesDB 子集缺少西塔琴，只统计11类。未运行代码。仓库 https://github.com/facebookresearch/DeFormer 。",
+          "url": "https://arxiv.org/abs/2612.27220",
+          "publisher": "Or Tal、Yossi Adi / arXiv",
+          "publishedAt": "2026-12-16T18:59:00Z",
+          "retrievedAt": "2026-12-17T23:01:19Z",
+          "category": "opensource",
+          "tags": [
+            "音源分离",
+            "开放模型",
+            "可复现工具"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "deep-polaron-tio2-transport",
+          "title": "DeepPolaron 用机器学习模拟二氧化钛中的电荷迁移",
+          "summary": "研究分别训练网络描述势能面和电荷分布，用于模拟金红石相与锐钛矿相二氧化钛里的电子和空穴极化子输运。摘要报告，相比第一性原理分子动力学，可模拟时间尺度延长约三个数量级。",
+          "whyItMatters": "更长的模拟有助于观察低频迁移事件，比较材料晶相和载流子类型。预测可靠性仍取决于训练数据质量及模拟假设。",
+          "context": "期刊发布日期2026-12-17。仅阅读摘要和期刊出版信息。时间跨度比较限于作者的绝热极化子输运方案，网络以密度泛函分子动力学数据训练。未读全文或复现实验。",
+          "url": "https://www.nature.com/articles/s41524-026-02415-0",
+          "publisher": "npj Computational Materials",
+          "publishedAt": "2026-12-17",
+          "retrievedAt": "2026-12-17T23:00:52Z",
+          "category": "research",
+          "tags": [
+            "材料模拟",
+            "分子动力学",
+            "科学发现"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "representation-ai-clinical-trials-us",
+          "title": "研究比较美国 AI 临床试验的招募代表性，发现两类人群仍偏少",
+          "summary": "研究用已公布结果的107项美国 AI 或机器学习相关试验，对比按起始年份和招募规模匹配的516项常规试验。按美国成年人口计算，拉丁裔和亚裔在两组的参与占比均偏低。黑人参与者在 AI 试验组中的代表性比值较高。",
+          "whyItMatters": "了解招募差异能帮助读者判断研究结论适用于哪些人群，也为后续研究如何报告样本分布提供依据。",
+          "context": "期刊发布日期2026-12-17。仅读摘要和出版信息。试验按检索词纳入，且必须已公布结果。比较分母为美国成年人口，结果不等同于按疾病患病率衡量的代表性，也不解释差异成因。",
+          "url": "https://www.nature.com/articles/s41746-026-03679-y",
+          "publisher": "npj Digital Medicine",
+          "publishedAt": "2026-12-17",
+          "retrievedAt": "2026-12-17T23:00:52Z",
+          "category": "research",
+          "tags": [
+            "临床试验",
+            "代表性",
+            "AI治理"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-17T23:02:43.911Z"
+}
