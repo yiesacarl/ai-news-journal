@@ -192,7 +192,198 @@
           "importance": 3
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-17T11:10:08Z",
+      "searchCount": 59,
+      "collectionWindow": {
+        "start": "2026-12-14T11:04:13Z",
+        "end": "2026-12-17T11:10:08Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "seedance-26-force-20261216",
+          "title": "火山引擎发布 Seedance 2.6，提升参考素材控制和视频编辑",
+          "summary": "火山引擎在上海原动力大会发布 Seedance 2.6 旗舰版和 Flash 版。发布稿称，相较 2.5，新版加强了参考素材控制、视频编辑和延长，并针对复杂指令、高动态动作及镜头调度做了改进。",
+          "whyItMatters": "编辑和延长能力关系到镜头能否在工作流中反复修改。两个版本也为创作者按镜头难度选择生成方案提供了空间。",
+          "context": "近期精选补充。火山引擎原稿于北京时间 2026 年 12 月 16 日 14:20 发布，已读存档中的 Seedance 章节及新华网同日大会报道。能力依据官方展示，新华网报道 API 将于近期上线。",
+          "url": "https://freewechat.com/a/MzI0NzU1NzI5NQ==/2247547408/1",
+          "publisher": "火山引擎",
+          "publishedAt": "2026-12-16T14:20:00+08:00",
+          "category": "product",
+          "tags": [
+            "视频生成",
+            "火山引擎",
+            "中国"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-17T11:10:08Z"
+        },
+        {
+          "id": "hf-tokenizers-v1-20261216",
+          "title": "Hugging Face 发布 Tokenizers 1.0，加入 WebAssembly 并公开兼容性测试",
+          "summary": "新版开源分词库加入 SIMD 预分词路径和 WebAssembly 绑定。团队以 0.23.3 为基线，用热门模型对应的 3,611 个独立分词器核查兼容性，并在 FineWeb 文档及对话测试中报告 99.99% 的编码结果得到相同的 token ID。",
+          "whyItMatters": "分词实现可随模型进入浏览器和边缘环境。公开的回归测试代码和结果能帮助模型维护者在迁移前核验自己的输入。",
+          "context": "2026 年 12 月 16 日发布，原文仅给出日期。已读发布博客的实现、兼容性和复现附录。匹配率按单次编码计，少量差异集中于部分文字系统的 BERT 风格分词器。",
+          "url": "https://huggingface.co/blog/tokenizers-v1-release",
+          "publisher": "Hugging Face",
+          "publishedAt": "2026-12-16",
+          "category": "opensource",
+          "tags": [
+            "分词",
+            "WebAssembly",
+            "可复现"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-17T11:10:08Z"
+        },
+        {
+          "id": "meta-muse-image-video-2-20261216",
+          "title": "Meta 推出 Muse Image 2 与 Video 2，将关键帧编辑接入视频生成",
+          "summary": "Meta 发布两款图像和视频模型。Muse 可生成带音频的视频，也可选中视频关键帧，用文字描述对相应时间点的画面修改。开发者可经 Meta Model API 和 Muse Code 接入。",
+          "whyItMatters": "关键帧编辑可以把修改约束到具体时间点，降低生成视频在剪辑流程中来回试改的成本。",
+          "context": "官方公告发布于 2026 年 12 月 16 日，页面仅给出日期。已读功能、开发者入口及应用集成段落。能力与接入描述来自 Meta。",
+          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+          "publisher": "Meta",
+          "publishedAt": "2026-12-16",
+          "category": "product",
+          "tags": [
+            "生成式媒体",
+            "视频编辑",
+            "开发者工具"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-17T11:10:08Z"
+        },
+        {
+          "id": "happyoyster-15-text-control-20261215",
+          "title": "阿里快乐生蚝 1.5 允许用实时文字指令改变场景",
+          "summary": "HappyOyster 1.5 在移动和镜头控制之外加入实时文字操作，用户可在交互中改变角色动作和环境。阿里称，更新后的系统支持三分钟或更长的连续实时交互。",
+          "whyItMatters": "直接调整持续生成中的场景，有助于实时试走位、镜头预演和互动叙事，也给长时场景一致性提出了可观察的要求。",
+          "context": "近期精选补充。产品于 2026 年 12 月 15 日宣布，已读阿里云社区 12 月 16 日官方发布稿的世界模型段落，并对照 IT之家 12 月 15 日发布会报道。时长为厂商披露。",
+          "url": "https://www.alibabacloud.com/blog/alibaba-unveils-happyoyster-1-5-world-model-and-qwen-audio-3-1-live-voice-model_603892",
+          "publisher": "阿里云",
+          "publishedAt": "2026-12-16",
+          "category": "product",
+          "tags": [
+            "世界模型",
+            "实时交互",
+            "中国"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-17T11:10:08Z"
+        },
+        {
+          "id": "britain-trusted-ai-guardrails-20261215",
+          "title": "英国政府公布《英国计划》的四项可信 AI 原则",
+          "summary": "英国首相府提出将 AI 纳入公共服务和经济战略，并列出人工控制、透明度、独立核验与防止滥用四项原则。透明度包括及时报告事故，独立核验要求外部专家能够检查开发方的风险管理。",
+          "whyItMatters": "这些原则给出了英国政府评估 AI 部署的方向，尤其是人工干预和外部核验能否在实际使用中落实。",
+          "context": "近期精选补充。AI 专题公告于 2026 年 12 月 15 日发布。已读首相府公告的原则与技术指引部分，并核对十年计划发布预告。公告描述政策方向，所引技术实践仍为自愿草案。",
+          "url": "https://www.gov.uk/government/news/prime-minister-plan-for-britain-will-treat-ai-as-foundational-to-the-economy",
+          "publisher": "英国首相府",
+          "publishedAt": "2026-12-15",
+          "category": "policy",
+          "tags": [
+            "AI治理",
+            "公共服务",
+            "英国"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-17T11:10:08Z"
+        },
+        {
+          "id": "sutherland-lean-further-proofs-20261216",
+          "title": "MIT 研究者完成 Lean 证明复核，额外核查 60 条定理",
+          "summary": "Andrew Sutherland 公布了对 Alpöge 等人所提交 Lean 项目的独立复核。项目列出的 62 条额外定理中，有 60 条被整理为仅依赖 Mathlib 的独立形式化陈述，均通过八项检查。",
+          "whyItMatters": "将形式化陈述与证明材料一起交付，使读者能复跑检查，也留下了审阅人类原命题与形式化版本是否对应的入口。",
+          "context": "原批定理在 2026 年 12 月 7 日公布，本条收录复核页明确标注于 12 月 16 日 16:08 UTC 完成的核查。已读复核报告的摘要、额外定理、检查器及限制部分。检查针对形式化命题。",
+          "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+          "publisher": "Andrew Sutherland（MIT）",
+          "publishedAt": "2026-12-16T16:08:00Z",
+          "category": "research",
+          "tags": [
+            "形式化数学",
+            "Lean",
+            "可复现"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-17T11:10:08Z"
+        },
+        {
+          "id": "lumbar-axial-mri-dataset-20261217",
+          "title": "Scientific Data 发布 500 名患者的腰椎 MRI 标注数据",
+          "summary": "研究团队发布来自 500 名去标识患者的腰椎轴位 MRI 数据，覆盖 12,345 张 T2 加权切片。资料包含三维 DICOM 序列，并对选定的二维切片提供专家核验的解剖分割、病变定位和狭窄分级标注。",
+          "whyItMatters": "统一标注使研究者能在同一批影像上比较分割、定位和严重程度分类。论文给出了数据存储库与处理代码入口。",
+          "context": "2026 年 12 月 17 日发表。已读论文摘要、标注说明及数据和代码可用性。标注覆盖选定二维切片，评估时需考虑采集与标注范围。",
+          "url": "https://www.nature.com/articles/s41597-026-09105-y",
+          "publisher": "Scientific Data",
+          "publishedAt": "2026-12-17",
+          "category": "research",
+          "tags": [
+            "医学影像",
+            "开放数据",
+            "MRI"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-17T11:10:08Z"
+        },
+        {
+          "id": "tapeless-adjoints-arxiv-2612-26419",
+          "title": "研究者用编写与复核智能体生成科学计算的逆向自动微分代码",
+          "summary": "研究团队让两个智能体按规则编写和检查 C++20/CUDA 的逆向自动微分代码，并以独立工具验证结果。作者在 264 次运行中测试 GradBench、数值核及行星内部模型 MAGRATHEA，报告每个目标最终都得到通过验证的伴随实现。",
+          "whyItMatters": "梯度实现是反演和优化中的重复工程。独立校验与可读源码让团队有机会检查生成代码里的数值错误，并评估耗时与内存的取舍。",
+          "context": "arXiv v1 于 2026 年 12 月 16 日 11:48:29 UTC 提交。仅阅读摘要、版本记录与代码入口说明。运行结果限于作者测试的任务和配置。",
+          "url": "https://arxiv.org/abs/2612.26419",
+          "publisher": "arXiv",
+          "publishedAt": "2026-12-16T11:48:29Z",
+          "category": "research",
+          "tags": [
+            "自动微分",
+            "科学计算",
+            "代码智能体"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-17T11:10:08Z"
+        },
+        {
+          "id": "generation-order-arxiv-2612-26031",
+          "title": "生成顺序对照实验发现，语言与图像偏好不同的 token 顺序",
+          "summary": "预印本固定因果注意力架构，分别控制训练和推理的 token 顺序。在作者的对照中，固定顺序在语言数据和常规线性动力系统上表现较好，随机顺序在图像和打乱后的线性动力系统上表现较好。",
+          "whyItMatters": "把生成顺序单独作为变量，帮助研究者判断在新模态上应该先尝试哪种解码策略。",
+          "context": "近期精选补充。arXiv v1 于 2026 年 12 月 16 日 07:12:18 UTC 提交。仅阅读摘要与版本记录，结果适用于论文的受控架构和实验数据。",
+          "url": "https://arxiv.org/abs/2612.26031",
+          "publisher": "arXiv",
+          "publishedAt": "2026-12-16T07:12:18Z",
+          "category": "research",
+          "tags": [
+            "生成模型",
+            "自回归",
+            "对照实验"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-17T11:10:08Z"
+        },
+        {
+          "id": "adapt-m-arxiv-2612-25728",
+          "title": "ADAPT-M 用实时观测调整机器人动作先验，多任务仿真成功率提高",
+          "summary": "ADAPT-M 让动作头依据当前观测预测潜在动作分布。作者报告，在仅替换先验、尚未引入强化学习时，监督微调的平均成功率在 LIBERO 上由 94.8% 升至 97.5%，在 RoboTwin2.0 上由 58.3% 升至 65.8%。",
+          "whyItMatters": "仅改动先验的对照，让研究者能观察这一组件对动作生成的影响，也为比较不同动作头提供了额外基线。",
+          "context": "近期精选补充。arXiv v1 于 2026 年 12 月 16 日 01:45:09 UTC 提交。仅阅读摘要与版本记录。所列百分比来自两个仿真基准。",
+          "url": "https://arxiv.org/abs/2612.25728",
+          "publisher": "arXiv",
+          "publishedAt": "2026-12-16T01:45:09Z",
+          "category": "research",
+          "tags": [
+            "机器人",
+            "动作生成",
+            "具身智能"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-17T11:10:08Z"
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-16T23:07:31.652Z"
+  "updatedAt": "2026-12-17T11:10:13.966Z"
 }
