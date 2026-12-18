@@ -192,7 +192,198 @@
           "importance": 3
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-18T11:08:23Z",
+      "searchCount": 51,
+      "collectionWindow": {
+        "start": "2026-12-15T11:03:41Z",
+        "end": "2026-12-18T11:08:23Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "mistral-5-nano-flash-preview-20261217",
+          "title": "Mistral 开放 5 Nano 与 Flash 预览权重，分别激活 70 亿和 240 亿参数",
+          "summary": "Mistral 与 NVIDIA 合作推出两款混合专家模型预览。Nano 总参数 950 亿、每次激活 70 亿，Flash 分别为 4220 亿和 240 亿。两款模型均提供权重下载和 API，使用带商业条件的 Mistral Ecosystem Open-Weight 5 许可。",
+          "whyItMatters": "激活参数影响每次推理的计算量，总参数仍关系到权重占用。团队可以据此比较托管和自部署成本，并单独核对商用许可。",
+          "context": "官方公告于 2026 年 12 月 17 日发布。已读模型规格、接入和许可部分。参数为厂商披露，当前为预览。",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "publisher": "Mistral AI",
+          "publishedAt": "2026-12-17",
+          "category": "opensource",
+          "tags": [
+            "开放权重",
+            "推理部署",
+            "混合专家模型"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-18T11:04:51Z"
+        },
+        {
+          "id": "inkling-interaction-preview-20261217",
+          "title": "Thinking Machines 开放 Inkling Interaction 体验，可边对话边处理任务",
+          "summary": "Inkling Interaction 持续接收语音和画面，可在单独的输出流中启动搜索或内容制作，再把结果带回对话。官方提供网页体验，开发者 API 已向部分设计伙伴开放，其他开发者可申请候补。",
+          "whyItMatters": "语音界面能否在查资料时继续听懂用户，直接影响它在辅导、屏幕协作和会议中的可用性。预览让开发者有了检验时机控制的入口。",
+          "context": "官方公告于 2026 年 12 月 17 日发布。已读功能演示、接入和限制部分。官方指出，模型即使较早判断出意图，也常等用户说完才调用工具。",
+          "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+          "publisher": "Thinking Machines Lab",
+          "publishedAt": "2026-12-17",
+          "category": "product",
+          "tags": [
+            "全双工",
+            "多模态",
+            "实时交互"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-18T11:05:42.530271Z"
+        },
+        {
+          "id": "feagine-fi1-preview-api-20261217",
+          "title": "擎羽科技开放 Fi-1-Preview 申请，测试同一模型跨机器人操作",
+          "summary": "擎羽科技开放机器人操作模型 Fi-1-Preview 的 API 申请与在线仿真。团队报告，在适配底层控制接口后，同一组模型权重可在未参与训练的机械臂与夹爪组合上执行已有技能，相关试验无需重新采集示范或更新权重。",
+          "whyItMatters": "跨本体迁移可能减少换用机械臂时的训练工作。底层接口适配及现场失败率仍是独立团队值得复测的两个环节。",
+          "context": "擎羽官方技术稿标注 2026 年 12 月，API 开放于 12 月 17 日由量子位报道。已读技术稿中的迁移实验与开放说明，并核对官方申请页。API 按项目审核，迁移效果来自厂商测试。",
+          "url": "https://feagine.com/blog/fi1",
+          "publisher": "擎羽科技",
+          "publishedAt": "2026-12-17",
+          "category": "product",
+          "tags": [
+            "中国",
+            "具身智能",
+            "机器人操作"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-18T11:07:04Z"
+        },
+        {
+          "id": "shanghai-ai-consumption-plan-20261217",
+          "title": "上海八部门公开“人工智能+消费”行动方案，部署终端与体验场景",
+          "summary": "上海市商务委等部门发布 2026 至 2028 年行动方案，覆盖智能终端、具身智能和智慧服务，并提出建设产品体验场景、运用算力券和模型券等既有工具、加强终端和智能体的安全测评。",
+          "whyItMatters": "方案把产品供给、线下试用和消费者保护放在同一政策框架内。责任单位清单便于后续追踪场景建设和测评落实。",
+          "context": "政府网站于 2026 年 12 月 17 日公开，文件落款 12 月 11 日，近期精选补充。已读总体目标、重点任务和保障措施。2028 年目标及支持措施属于计划。",
+          "url": "https://sww.sh.gov.cn/zwgkgfqtzcwj/20261217/87bd1e921e224c639f039798561f9627.html",
+          "publisher": "上海市商务委员会",
+          "publishedAt": "2026-12-17",
+          "category": "policy",
+          "tags": [
+            "中国",
+            "地方政策",
+            "AI消费"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-18T11:06:45Z"
+        },
+        {
+          "id": "polymer-hht-history-20261218",
+          "title": "聚合物性质预测加入合成与加工历史，公开 8,831 条文献记录",
+          "summary": "研究团队把聚合物配方、合成路径和加工条件转成文字，用冻结语言模型编码，再拟合性质。数据集从 1,277 篇论文整理 8,831 条记录，覆盖玻璃化转变温度、杨氏模量等六类性质。作者报告，整体平均预测表现较仅用结构的基线有所改善。",
+          "whyItMatters": "组成相同的材料可以因制备过程不同而表现迥异。开放记录、划分索引和训练代码，让其他团队能检验加工信息究竟在哪些性质上有用。",
+          "context": "Nature Communications 于 2026 年 12 月 18 日在线发表。已读摘要、方法、评估及代码和数据可用性部分。作者另按来源论文留出评估，并报告文献抽取存在误差。",
+          "url": "https://www.nature.com/articles/s41467-026-81103-5",
+          "publisher": "Nature Communications",
+          "publishedAt": "2026-12-18",
+          "category": "research",
+          "tags": [
+            "材料科学",
+            "聚合物",
+            "可复现"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-18T11:06:01.228702Z"
+        },
+        {
+          "id": "neutron-tomography-exposure-benchmark-20261218",
+          "title": "七档曝光的中子断层公开数据，为低剂量图像重建提供实测对照",
+          "summary": "团队公开考古铁钉与钢筋混凝土样本的原始中子投影和重建体积。曝光从 0.5 秒到 50 秒分七档，数据保留采集元信息，可用于比较去噪、稀疏视角重建和分割方法。",
+          "whyItMatters": "同类样本在不同曝光条件下的记录，能帮助研究者检查图像算法在低信噪比下能保住哪些腐蚀特征。",
+          "context": "Scientific Data 于 2026 年 12 月 18 日发表。已读采集、技术验证及数据可用性部分。论文发布的是实测数据资源，作者将重建与去噪列为应用方向。",
+          "url": "https://www.nature.com/articles/s41597-026-08880-y",
+          "publisher": "Scientific Data",
+          "publishedAt": "2026-12-18",
+          "category": "research",
+          "tags": [
+            "开放数据",
+            "断层成像",
+            "图像重建"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-18T11:06:01.088782Z"
+        },
+        {
+          "id": "supercapacitor-held-out-augmentation-20261218",
+          "title": "超级电容预测研究先隔离实测测试集，再增强小样本训练数据",
+          "summary": "研究汇集 69 条水系硫酸电解液条件下的超级电容电极实验记录。作者先按 80% 和 20% 划分真实训练与测试数据，只在训练侧进行物理约束下的合成增强，再用预留真实记录评估电容预测。",
+          "whyItMatters": "先划分再增强，能减少合成样本与测试样本相互泄漏，是小样本材料预测值得复用的评估设计。",
+          "context": "Scientific Reports 于 2026 年 12 月 18 日发表。已读摘要、数据划分方法与可用性说明。真实样本及电解液种类有限，增强代码可向作者合理申请。",
+          "url": "https://www.nature.com/articles/s41598-026-76458-0",
+          "publisher": "Scientific Reports",
+          "publishedAt": "2026-12-18",
+          "category": "research",
+          "tags": [
+            "材料科学",
+            "超级电容",
+            "小样本学习"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-18T11:06:01.548507Z"
+        },
+        {
+          "id": "lg-snu-physical-ai-joint-lab-20261218",
+          "title": "LG 电子与首尔大学签署协议，拟建物理 AI 联合研究中心",
+          "summary": "LG 电子和首尔大学机器人研究所签署合作备忘录，规划联合研究中心与模拟家庭环境的验证空间。合作涵盖环境感知、动作规划学习和精细控制，并拟在客厅、厨房等模拟场景测试移动、搬运和人机交互。",
+          "whyItMatters": "把场景建设与研究任务一起列出，便于观察家庭机器人如何从单个演示走向可重复验证的复合任务。",
+          "context": "LG 韩文公告于 2026 年 12 月 18 日公开。已读备忘录、研究方向和验证空间部分。中心和验证空间为拟建项目。",
+          "url": "https://lg.co.kr/media/release/30906",
+          "publisher": "LG 电子",
+          "publishedAt": "2026-12-18",
+          "category": "business",
+          "tags": [
+            "韩国",
+            "产学合作",
+            "具身智能"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-18T11:04:51Z"
+        },
+        {
+          "id": "senate-caissi-hearing-20261217",
+          "title": "美国参议院拨款小组审议 AI 测试能力，讨论增加 CAISSI 预算",
+          "summary": "美国参议院拨款小组听取 NIST 局长、CAISSI 代理负责人 Arvind Raman 的证词，讨论 AI 标准与模型评估能力。小组主席称，2026 财年支出计划为中心安排 1100 万美元，2027 财年法案草案提出至少 2500 万美元。",
+          "whyItMatters": "联邦评估机构能否扩大测试，取决于拨款和后续权限。听证会给出了预算讨论的具体基准。",
+          "context": "听证及参议员办公室公告日期均为 2026 年 12 月 17 日。已读主席开场陈述，核对委员会听证页面，并阅读 OpenAI 同日致委员会函的政策诉求。2500 万美元是草案金额。",
+          "url": "https://www.moran.senate.gov/newsroom/press-releases/video-sen-moran-leads-hearing-with-nist-director-to-examine-ai-standards-national-security-impacts/",
+          "publisher": "美国参议员 Jerry Moran 办公室",
+          "publishedAt": "2026-12-17",
+          "category": "policy",
+          "tags": [
+            "美国",
+            "AI治理",
+            "模型评估"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-18T11:06:45Z"
+        },
+        {
+          "id": "databricks-funding-unity-ontology-20261216",
+          "title": "Databricks 公布 40 亿美元战略融资，并介绍面向智能体的数据语义层",
+          "summary": "Databricks 宣布以 2360 亿美元估值筹集 40 亿美元战略资金，同时介绍 Unity Ontology，计划把企业数据中的业务对象与关系组织成智能体可使用的上下文。公司披露年化收入运行率超过 80 亿美元。",
+          "whyItMatters": "企业智能体能否正确理解内部指标和业务实体，影响它接入数据库后的表现。融资规模显示投资者为这类数据基础设施投入的资金量。",
+          "context": "近期精选补充。Databricks 于 2026 年 12 月 16 日发布公告。已读融资、收入指标及 Unity Ontology 部分。收入运行率为公司披露的年化指标。",
+          "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
+          "publisher": "Databricks",
+          "publishedAt": "2026-12-16",
+          "category": "business",
+          "tags": [
+            "战略融资",
+            "数据平台",
+            "企业智能体"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-18T11:05:43.821929Z"
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-17T23:02:43.911Z"
+  "updatedAt": "2026-12-18T11:08:29.461Z"
 }
