@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-19",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-18T23:05:04Z",
+      "searchCount": 33,
+      "collectionWindow": {
+        "start": "2026-12-15T23:05:04.000Z",
+        "end": "2026-12-18T23:05:04Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "google-gemini-helium",
+          "title": "Google 发布面向高负载任务的 Gemini Helium",
+          "summary": "Gemini Helium 提供 100 万 token 上下文，已开始向 Gemini API、AI Studio 等渠道推出。API 每百万输入和输出 token 分别定价 1.50 和 7.50 美元。",
+          "whyItMatters": "对批量处理和多步工作流而言，完成任务所需的输出量与等待时间，会和单价一起影响实际成本。",
+          "context": "Google 于 2026-12-18 发布。已读公告的成本与性能、上线范围段落。Google 称默认推理档达到 Hydrogen 的最高智力评分时，输出 token 用量少逾 40%。该对比取自公告给定的设置。",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "publisher": "Google",
+          "publishedAt": "2026-12-18",
+          "retrievedAt": "2026-12-18T23:03:29Z",
+          "category": "product",
+          "tags": [
+            "Gemini",
+            "推理成本"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "openai-gpt-live-1-2",
+          "title": "GPT-Live-1.2 在语音对话中持续处理实时画面",
+          "summary": "OpenAI 将全双工能力扩展至视频，模型可在开口回答的同时继续接收语音和画面。具备权限的用户可在 ChatGPT 移动端打开摄像头或共享手机屏幕，开发者也可通过 API 接入视频。",
+          "whyItMatters": "画面会在对话中变化，持续接收画面让远程协助或软件操作指导可以随步骤调整。",
+          "context": "OpenAI 于 2026-12-18 发布。已读官方公告的交互机制、开放范围及开发者段落，并核对系统卡。Free 和 Go 默认使用仅支持音频的 Quip。",
+          "url": "https://openai.com/zh-Hans-CN/index/introducing-gpt-live-1-2/",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-18",
+          "retrievedAt": "2026-12-18T23:03:29Z",
+          "category": "product",
+          "tags": [
+            "实时视频",
+            "多模态"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "lutnick-chip-location-rule-hearing",
+          "title": "美国商务部长在参议院听证会上称正拟订芯片位置验证规则",
+          "summary": "霍华德·卢特尼克在参议院银行委员会的出口管制听证会上表示，商务部正在准备要求芯片厂商加入位置验证能力的规则。具体适用范围和义务仍取决于正式文本。",
+          "whyItMatters": "若条文落地，先进 AI 芯片的出口合规可能从交付审查延伸到交付后的使用地点。",
+          "context": "近期精选补充。听证于 2026-12-17 举行。已读路透社于当天 21:28 UTC 发布的报道正文及听证引语，并用参议院委员会听证页面和书面证词核对日期、议题及证人。发言所述为拟议规则。",
+          "url": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/",
+          "publisher": "Reuters",
+          "publishedAt": "2026-12-17T21:28:11Z",
+          "retrievedAt": "2026-12-18T23:03:29Z",
+          "category": "policy",
+          "tags": [
+            "出口管制",
+            "AI 芯片"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "gke-env-rl-sandbox-scale",
+          "title": "Google Cloud 公开智能体训练环境编排工具 env-rl",
+          "summary": "Google Cloud 在 GKE 上扩展 Agent Substrate，并公开用于强化学习采样的 env-rl 代码。其单集群突发压测在不到 28 秒内启动 100 万个沙箱，厂商报告该次测试未出现启动失败。",
+          "whyItMatters": "智能体训练常需反复创建隔离执行环境。环境启动和镜像读取会影响训练设备等候的时间，公开代码为比较这些开销提供了入口。",
+          "context": "近期精选补充。Google Cloud 于 2026-12-17 发布。已读公告的压测设置、长时运行与镜像流式读取段落，以及项目仓库的 README。28 秒是厂商的突发启动指标，持续负载另行测试。",
+          "url": "https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s",
+          "publisher": "Google Cloud",
+          "publishedAt": "2026-12-17",
+          "retrievedAt": "2026-12-18T23:03:38Z",
+          "category": "opensource",
+          "tags": [
+            "强化学习",
+            "执行环境",
+            "Kubernetes"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "ramp-coatue-3-billion-round",
+          "title": "财务自动化公司 Ramp 融资 30 亿美元",
+          "summary": "Ramp 宣布完成 30 亿美元新增股权融资，估值 780 亿美元，由 Coatue 领投。公司计划增加对财务平台与 AI 产品的投入。",
+          "whyItMatters": "企业财务软件的 AI 应用可以直接进入采购审批、供应商付款和结账等日常流程。这轮融资提供了观察该方向投入规模的一个案例。",
+          "context": "近期精选补充。融资公告于 2026-12-16 发布。已读参与方 GIC 刊载的公告正文并核对路透社报道，金额与估值均为本轮融资披露。",
+          "url": "https://www.gic.com.sg/newsroom/all/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done/",
+          "publisher": "GIC / Ramp",
+          "publishedAt": "2026-12-16",
+          "retrievedAt": "2026-12-18T23:03:29Z",
+          "category": "business",
+          "tags": [
+            "融资",
+            "财务自动化"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "ageval-durable-agent-evaluation",
+          "title": "开源框架 Ageval 让长时智能体评测能从中断处恢复",
+          "summary": "Ageval 将交互日志与文件快照配对，支持中断续跑和同一进度的分支比较。在作者自建长任务、请求故障注入率为 10% 的实验里，续跑完成率为 75.6%，两个从头重跑的基线分别为 33.3% 和 37.8%。",
+          "whyItMatters": "可恢复的评测能降低偶发基础设施故障对结果的影响，也允许在同一个中间状态比较不同选择。",
+          "context": "近期精选补充。arXiv v1 于 2026-12-17 06:55 UTC 提交。已读预印本框架、实验与限制章节，以及 ZJU-REAL 的 GitHub README。所引数据来自作者设计的故障注入任务。",
+          "url": "https://arxiv.org/abs/2612.28044",
+          "publisher": "arXiv / Ageval 研究团队",
+          "publishedAt": "2026-12-17T06:55:04Z",
+          "retrievedAt": "2026-12-18T23:03:29Z",
+          "category": "opensource",
+          "tags": [
+            "智能体评测",
+            "实验复现"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "autocv-bench-delegated-vision",
+          "title": "AutoCV-Bench 比较模型独立开发与委派编码的视觉工程能力",
+          "summary": "研究团队用 46 个应用型计算机视觉问题，对比四个前沿模型独立开发和指导固定编码智能体两种配置。委派配置的模型平均分从 68.9 升至 69.5，按研究所用价格折算的平均单次开发成本降约 59%。",
+          "whyItMatters": "同一模型在规划和实现环节的表现可能不同。实验提供了一种实测分工是否划算的方法。",
+          "context": "近期精选补充。arXiv v1 于 2026-12-17 18:54 UTC 提交。已读论文基准设计、评测框架与表 2。成本和成绩只对应论文配置，各模型表现并非同步改善。",
+          "url": "https://arxiv.org/abs/2612.29408",
+          "publisher": "arXiv / AutoCV-Bench 研究团队",
+          "publishedAt": "2026-12-17T18:54:49Z",
+          "retrievedAt": "2026-12-18T23:03:29Z",
+          "category": "research",
+          "tags": [
+            "计算机视觉",
+            "智能体评测"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "arc-agi-3d-abstract-goals",
+          "title": "ARC-AGI-3D 让智能体从抽象目标推断三维场景中的操作",
+          "summary": "作者设计 48 个模拟任务，每项配标准和抽象指令，共 96 种变体。在高层控制评测中，最佳智能体配置完成 44 个变体，成功率 45.8%。20 名人类参与形成的评测记录为 846/960，约 88.1%。",
+          "whyItMatters": "成对任务能把理解抽象目标和执行操作放在相同初始条件下比较，帮助定位智能体究竟卡在哪一步。",
+          "context": "近期精选补充。arXiv v1 于 2026-12-17 14:40 UTC 提交。已读预印本的任务设计、评测与表现表。该组结果来自模拟环境与特定控制接口。",
+          "url": "https://arxiv.org/abs/2612.28817",
+          "publisher": "arXiv / ARC-AGI-3D 研究团队",
+          "publishedAt": "2026-12-17T14:40:56Z",
+          "retrievedAt": "2026-12-18T23:03:29Z",
+          "category": "research",
+          "tags": [
+            "具身智能",
+            "模拟评测"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "pediatric-noncycloplegic-refraction-ml",
+          "title": "研究用常规眼部测量估计学龄儿童主觉屈光度",
+          "summary": "一项纳入 11,694 名中国学龄儿童的横断面研究比较了六种模型。使用未散瞳验光和眼部生物测量数据时，随机森林在同中心独立测试集中的平均绝对误差为 0.547 屈光度，68.34% 的预测误差在 0.50 屈光度以内。",
+          "whyItMatters": "这为评估大规模视力筛查的辅助工具提供了量化依据。来自其他地区和设备的数据仍需验证。",
+          "context": "Scientific Reports 于 2026-12-18 发布同行评审后的早期版本。已读摘要、结果、方法及讨论的局限段落。研究来自单一地区和同一中心。",
+          "url": "https://www.nature.com/articles/s41598-026-84708-4",
+          "publisher": "Scientific Reports",
+          "publishedAt": "2026-12-18",
+          "retrievedAt": "2026-12-18T23:03:29Z",
+          "category": "research",
+          "tags": [
+            "医学研究",
+            "机器学习"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "buh-plant-functional-types-ml",
+          "title": "研究比较七种模型从生态耐受条件识别植物类型",
+          "summary": "研究者用爱琴海地区 355 种园林植物的 32 项生态描述变量，比较七种模型对乔木、灌木和草本的分类。随机森林在独立留出的 20% 数据上准确率为 90.1%，宏平均 F1 为 0.863。",
+          "whyItMatters": "将专家整理的生态耐受条件转成可检验的变量，有助于园林规划人员了解哪些环境特征支撑分类。",
+          "context": "Scientific Reports 于 2026-12-18 发布。仅读期刊原文摘要和出版信息，全文 PDF 未能打开。结果来自该地区样本，是否可迁移到其他地区仍需验证。",
+          "url": "https://www.nature.com/articles/s41598-026-84002-3",
+          "publisher": "Scientific Reports",
+          "publishedAt": "2026-12-18",
+          "retrievedAt": "2026-12-18T23:04:46Z",
+          "category": "research",
+          "tags": [
+            "生态学",
+            "园林设计",
+            "机器学习"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-18T23:05:04.757Z"
+}
