@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-20",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-19T23:07:22Z",
+      "searchCount": 50,
+      "collectionWindow": {
+        "start": "2026-12-16T23:07:22.000Z",
+        "end": "2026-12-19T23:07:22Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "anthropic-next-opus-pretraining-safeguards",
+          "title": "Anthropic 将在下一代 Opus 限制大语言模型预训练研究",
+          "summary": "Anthropic 宣布，下一代 Opus 将拒绝协助涉及大语言模型预训练的部分研究，包括训练数据、模型架构、优化器和扩展规律等。公司称界面会提示拦截，其他类型的机器学习工作通常不在这次限制范围内。",
+          "whyItMatters": "同一家模型供应商开始明确区分通用编程辅助和大模型研发辅助。依赖云端模型的研究团队需要把可用性和拦截范围纳入实验计划。",
+          "context": "近期精选补充。Anthropic 官方公告标注 2026-12-18。已读政策范围、实施方式与局限，并用路透社 12 月 19 日报道交叉核对。相关拦截从下一代 Opus 开始，属于厂商政策。",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "publisher": "Anthropic",
+          "publishedAt": "2026-12-18",
+          "retrievedAt": "2026-12-19T23:04:12Z",
+          "category": "policy",
+          "tags": [
+            "Claude",
+            "模型治理"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "prime-intellect-intellect4-open-weights",
+          "title": "Prime Intellect 开放长程智能体模型 INTELLECT-4 权重",
+          "summary": "INTELLECT-4 为混合专家模型，总参数 2840 亿，每次激活 130 亿，支持 100 万 token 上下文。团队以 DeepSeek-V4-Flash 为底座进行后训练，并公开权重和训练工具链。",
+          "whyItMatters": "持续运行的代码环境可让模型保留中间状态、调用工具并拆分任务。开放权重与配套框架为研究者验证模型和运行框架各自的作用提供了条件。",
+          "context": "近期精选补充。Prime Intellect 于 2026-12-18 发布。已读发布公告的结构、训练和评测说明，并核对 Hugging Face 模型卡。公告中的分数与选用的运行框架、任务和评测口径有关。",
+          "url": "https://www.primeintellect.ai/blog/intellect-4",
+          "publisher": "Prime Intellect",
+          "publishedAt": "2026-12-18",
+          "retrievedAt": "2026-12-19T23:04:40Z",
+          "category": "opensource",
+          "tags": [
+            "开放权重",
+            "智能体",
+            "长上下文"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "openai-etched-inference-kernel-trial",
+          "title": "OpenAI 与 Etched 公布 AI 优化推理算子的试验结果",
+          "summary": "OpenAI 称，其模型借助硬件文档从零实现了 Kimi-K3 的一个门控注意力算子，在 28 小时内达到估算性能上限的 97%。另一项从已有实现出发的实验，将单芯片预填充吞吐提高了约 14.2%。",
+          "whyItMatters": "新型加速器的可用性也取决于底层算子。该试验给出了评估 AI 能否缩短适配周期的具体样例。",
+          "context": "近期精选补充。OpenAI 于 2026-12-18 发布。已读公告的从零实现、预填充优化及数值一致性说明。97% 对应单个算子的估算上限，14.2% 对应另一项试验的已有优化基线。数据来自合作方报告。",
+          "url": "https://openai.com/index/faster-inference-with-etched/",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-18",
+          "retrievedAt": "2026-12-19T23:04:40Z",
+          "category": "research",
+          "tags": [
+            "推理优化",
+            "AI 芯片"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "nvidia-supersonic-humanoid-policy",
+          "title": "NVIDIA SuperSONIC 研究让同一人形机器人策略处理移动和抓放",
+          "summary": "研究团队在宇树 G1 上测试统一策略，覆盖行走、上下楼、操作门和抽屉以及抓取搬运。在五档 0.2 至 1.0 米每秒的前行指令中，实测速度的平均相对误差为 5%，团队列出的 SONIC 对照为 36%。",
+          "whyItMatters": "真实机器人需要一边移动一边操作物体。把它们放在同一个策略与实机评测里，有助于检验技能之间是否能衔接。",
+          "context": "近期精选补充。项目于 2026-12-18 公开技术报告和项目页。已读技术报告首页与摘要，以及官方项目页的任务、真机设置和运动对比。代码在项目页上仍标为待发布。",
+          "url": "https://nvlabs.github.io/SuperSONIC/",
+          "publisher": "NVIDIA Research",
+          "publishedAt": "2026-12-18",
+          "retrievedAt": "2026-12-19T23:04:25Z",
+          "category": "research",
+          "tags": [
+            "人形机器人",
+            "实机评测"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "microsoft-apm-openapm-1",
+          "title": "微软发布 APM 1.0，为智能体依赖引入兼容承诺",
+          "summary": "APM 1.0 发布稳定版 OpenAPM 规范，用清单与锁文件记录智能体所用的技能、插件和 MCP 服务。团队配置可纳入版本控制，开发者额外使用的个人运行框架可留在本地。",
+          "whyItMatters": "把智能体依赖纳入可复现安装与持续集成审核，可以让团队追踪实际加载的工具和配置版本。",
+          "context": "近期精选补充。GitHub 发布记录为 2026-12-18 19:35 UTC。已读 v1.0.0 发布说明的兼容承诺、升级变更和仓库 README。该版本移除了部分旧配置写法。",
+          "url": "https://github.com/microsoft/apm/releases/tag/v1.0.0",
+          "publisher": "Microsoft",
+          "publishedAt": "2026-12-18T19:35:12Z",
+          "retrievedAt": "2026-12-19T23:06:57Z",
+          "category": "opensource",
+          "tags": [
+            "开发工具",
+            "依赖管理",
+            "可复现"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "sharonai-brookfield-gpu-debt-facility",
+          "title": "Sharon AI 获 Brookfield 最高 4 亿美元 GPU 担保贷款额度",
+          "summary": "Sharon AI 公布最高 4 亿美元优先担保债务安排，额度分为最高 1.5 亿和 2.5 亿美元两部分，以 GPU 和已签合同的客户现金流作为融资支持。",
+          "whyItMatters": "算力供应商可用设备及合同现金流筹措扩容资金。分设额度也让读者能区分融资承诺与实际提款。",
+          "context": "近期精选补充。协议签订于 2026-12-17，公司于 2026-12-18 07:00 美东时间发布公告。已读公司公告及 SEC 8-K 贷款条款，4 亿美元为额度上限。",
+          "url": "https://sharonai.com/press-releases/sharon-ai-secures-us400-million-gpu-backed-debt-facility-with-brookfield/",
+          "publisher": "Sharon AI",
+          "publishedAt": "2026-12-18T12:00:00Z",
+          "retrievedAt": "2026-12-19T23:04:25Z",
+          "category": "business",
+          "tags": [
+            "算力基础设施",
+            "债务融资"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "unitree-g1-unifolm-wbt-v3",
+          "title": "宇树发布 G1 全身操作数据集 V3.0，覆盖 213 项任务",
+          "summary": "宇树发布逾 300 小时的 G1 真机全身操作数据，共 25,760 个轨迹片段。数据依 LeRobot v3.0 格式按任务拆分，可从 Hugging Face 的数据集合集访问。",
+          "whyItMatters": "同时记录移动与物体操作，为复现全身策略提供了公开的训练和比较材料。",
+          "context": "近期精选补充。宇树于 2026-12-17 发布说明。已读采集与格式段落并打开作者维护的数据合集。覆盖范围按发布方统计。",
+          "url": "https://huggingface.co/blog/unitreerobotics/unifolm-wbt-smpl-dataset-v30",
+          "publisher": "Unitree Robotics",
+          "publishedAt": "2026-12-17",
+          "retrievedAt": "2026-12-19T23:04:12Z",
+          "category": "opensource",
+          "tags": [
+            "机器人数据",
+            "LeRobot"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "anthropic-rattle-antt-preview",
+          "title": "Anthropic 公开面向程序验证的 Rattle 研究预览",
+          "summary": "Rattle 项目提供编译器、AnTT 证明工具及 x86/Linux 的形式模型。编译过程将函数合同转换为中间表示上的证明义务，再验证后端转换保存程序语义。",
+          "whyItMatters": "用可检查的合同验证关键程序行为，为审查由 AI 生成的代码提供了测试与人工评审之外的一种工具。",
+          "context": "近期精选补充。官方仓库于 2026-12-17 公开。已读 README 的设计、证明边界和维护状态，并与 RuntimeWire 的首发日期核对。源码到中间表示的前端转换属于信任基础，当前预览没有维护承诺。",
+          "url": "https://github.com/anthropics/rattle",
+          "publisher": "Anthropic",
+          "publishedAt": "2026-12-17",
+          "retrievedAt": "2026-12-19T23:04:25Z",
+          "category": "opensource",
+          "tags": [
+            "形式验证",
+            "编程语言"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "quijote-halo-catalogue-transformer",
+          "title": "预印本用 Transformer 从粗粒度模拟生成暗物质晕目录",
+          "summary": "研究把较低分辨率的暗物质场转换为模拟暗物质晕的三维位置、速度、质量和集中度。在论文的测试宇宙学参数组合中，所查尺度范围内的晕功率谱单极项残差在 10% 以内。",
+          "whyItMatters": "星系巡天分析需要大量模拟。较轻量的生成方案有机会扩大可做的不确定性分析，前提是保留关心的统计量。",
+          "context": "近期精选补充。arXiv v1 于 2026-12-17 01:57 UTC 提交。已读摘要、数据、方法及图 4。结果来自对 Quijote 模拟的对照，适用于论文质量阈值和波数 k≤0.6 h/Mpc 的测试范围。",
+          "url": "https://arxiv.org/abs/2612.27752",
+          "publisher": "arXiv / 论文作者",
+          "publishedAt": "2026-12-17T01:57:09Z",
+          "retrievedAt": "2026-12-19T23:04:40Z",
+          "category": "research",
+          "tags": [
+            "宇宙学",
+            "科学模拟"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "nedo-noetra-frontia-language-models",
+          "title": "日本 FRONTia 项目的两款 Noetra 模型开放非商用申请",
+          "summary": "日本新能源产业技术综合开发机构（NEDO）公布 1100 亿参数的稠密模型和 2260 亿参数的混合专家模型。开发方 Noetra 开始接受非商业用途的权重使用申请。",
+          "whyItMatters": "日本物理 AI 项目先建立语言和工具使用的基础能力。申请式供给为研究和商用部署划出了不同的访问范围。",
+          "context": "近期精选补充。NEDO 于 2026-12-18 发布。已读官方公告的项目目标、模型规模、评测和申请范围，并与 ITmedia 当天报道交叉核对。公告披露的是语言模型阶段成果。",
+          "url": "https://www.nedo.go.jp/news/press/AA5_101993.html",
+          "publisher": "NEDO",
+          "publishedAt": "2026-12-18",
+          "retrievedAt": "2026-12-19T23:06:57Z",
+          "category": "product",
+          "tags": [
+            "日本",
+            "语言模型",
+            "科研基础设施"
+          ],
+          "importance": 4
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-19T23:07:41.065Z"
+}
