@@ -184,7 +184,198 @@
           "importance": 3
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-19T11:01:11Z",
+      "searchCount": 50,
+      "collectionWindow": {
+        "start": "2026-12-16T11:00:00Z",
+        "end": "2026-12-19T11:01:11Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "deepseek-3fs-vnext-20261218",
+          "title": "DeepSeek 更新 3FS，公开推理缓存的分布式存储实测",
+          "summary": "3FS 的 vnext 分支加入纠删码和专用 KV 缓存客户端，客户端可直接访问存储服务的数据块接口。系统论文报告，在 DeepSeek 自有集群的一周观察中，V4-Flash 和 V4-Pro 的平均缓存命中率分别约为 95.0% 和 97.6%。",
+          "whyItMatters": "缓存放在独立存储集群，可以在推理节点扩缩时维持容量。公开实现和生产数据给其他团队比较存储成本、读带宽和延迟提供了依据。",
+          "context": "更新于 2026 年 12 月 18 日，已读官方 vnext README 和系统论文的推理缓存、集群及图 7、图 8 说明，并核对 IT之家 12 月 19 日报道。命中率来自指定模型与生产负载。",
+          "url": "https://github.com/deepseek-ai/3FS/blob/vnext/docs/3fs_paper.pdf",
+          "publisher": "DeepSeek",
+          "publishedAt": "2026-12-18",
+          "category": "opensource",
+          "tags": [
+            "中国",
+            "推理基础设施",
+            "分布式存储"
+          ],
+          "importance": 5,
+          "retrievedAt": "2026-12-19T10:58:58Z"
+        },
+        {
+          "id": "meta-muse-glimmer-15-20261218",
+          "title": "Meta 开放 Muse Glimmer 1.5 权重，提供本地推理工具",
+          "summary": "Meta 发布 300 亿参数的稠密多模态模型 Muse Glimmer 1.5，采用 Apache 2.0 许可，提供全精度、INT4 和 NVFP4 权重及推测解码用的小模型，并公开本地推理工具 muse-inference。",
+          "whyItMatters": "同一模型提供多种量化格式和推理入口，便于在自有硬件上分别测量显存占用、工具调用质量和生成速度。",
+          "context": "Meta 公告于 2026 年 12 月 18 日发布。已读参数规模、模型下载、量化格式和运行工具部分。单设备可运行性取决于硬件和量化配置。",
+          "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "publisher": "Meta",
+          "publishedAt": "2026-12-18",
+          "category": "opensource",
+          "tags": [
+            "开放权重",
+            "多模态",
+            "本地推理"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-19T10:57:52.988595Z"
+        },
+        {
+          "id": "miit-humanoid-standards-guide-20261218",
+          "title": "九部门公布人形机器人标准指南，提出到 2028 年完成至少 100 项关键标准",
+          "summary": "中国工信部等九部门发布 2026 版人形机器人产业标准体系建设指南，范围覆盖基础共性、类脑与智算、部组件、整机、应用及安全伦理。文件提出到 2028 年完成至少 100 项关键标准制定，并开展贯标工作。",
+          "whyItMatters": "统一测试和术语有助于比较不同机器人的能力与安全边界。指南给出了可以追踪的研制方向和时间节点。",
+          "context": "近期精选补充。工信部通知于北京时间 2026 年 12 月 18 日 08:47 公开，文件成文于 12 月 10 日。已读通知、指南的建设目标与体系结构。100 项是建设目标。",
+          "url": "https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_07ac797da30e4e739883264e1f5e65be.html",
+          "publisher": "工业和信息化部等九部门",
+          "publishedAt": "2026-12-18T08:47:00+08:00",
+          "category": "policy",
+          "tags": [
+            "中国",
+            "人形机器人",
+            "标准化"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-19T10:57:55Z"
+        },
+        {
+          "id": "horizon-journey-7p-20261218",
+          "title": "地平线公布征程 7P 智驾计算平台，计划 2027 年上市",
+          "summary": "地平线在技术生态大会上公布征程 7P。公司表示，平台搭载黎曼 BPU 与面向机器视觉的原生图像信号处理器，定位于支持迈向 L4 的自动驾驶系统，计划 2027 年推向市场。",
+          "whyItMatters": "把视觉预处理与计算架构合起来设计，会影响车端感知链路的时延和部署成本。最终系统能力还要看量产车辆及其运行范围。",
+          "context": "近期精选补充。官方账号于 2026 年 12 月 18 日发文，页面显示北京时间 10:42。已读官方发布正文，对照 IT之家大会报道。L4 是平台定位，2027 年为厂商计划。",
+          "url": "https://weibo.com/2/detail/5377426126800835",
+          "publisher": "地平线",
+          "publishedAt": "2026-12-18T10:42:00+08:00",
+          "category": "product",
+          "tags": [
+            "中国",
+            "汽车芯片",
+            "端侧AI"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-19T10:59:34.912664Z"
+        },
+        {
+          "id": "openai-codex-research-oversight-20261218",
+          "title": "OpenAI 内部研究测量科研监督，受访者答对约一半最重要的已作答问题",
+          "summary": "OpenAI 用分类器分析约 15 万个内部上下文窗口，并邀请研究人员回答有关自己近期 Codex 会话的问题。在他们给出最高重要性评分的决策中，已作答问题的正确率为 51%，三选一随机基线为 33%。",
+          "whyItMatters": "实验方法由智能体执行时，研究人员是否知道它改了什么，会直接影响结果的解释和复核。这项报告提供了一种检查监督是否到位的测量方法。",
+          "context": "OpenAI 于 2026 年 12 月 18 日发表。已读样本、问卷及结果部分。51% 的分母为该组已作答题目，结论限于内部工具与受访者。",
+          "url": "https://openai.com/index/human-oversight-of-ai-research/",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-18",
+          "category": "research",
+          "tags": [
+            "科研智能体",
+            "人工监督",
+            "评测"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-19T10:59:12Z"
+        },
+        {
+          "id": "us-reverse-acquihire-hsr-20261217",
+          "title": "美国司法部与 FTC 阐明技术许可加团队招聘交易的申报条件",
+          "summary": "两机构发布联合声明，解释同时取得技术许可和关键人员的交易，在构成资产收购并达到法定门槛时，可能触发《哈特—斯科特—罗迪诺法》的事前申报义务，即使没有收购整家公司。",
+          "whyItMatters": "AI 企业常用许可与招聘组合引入团队。声明增加了判断交易是否需要申报的具体依据。",
+          "context": "近期精选补充。美国司法部于 2026 年 12 月 17 日发布，已读司法部说明及 FTC 对同一政策的适用条件。是否申报取决于交易实质与法定门槛。",
+          "url": "https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability",
+          "publisher": "美国司法部、联邦贸易委员会",
+          "publishedAt": "2026-12-17",
+          "category": "policy",
+          "tags": [
+            "反垄断",
+            "美国",
+            "AI并购"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-19T10:57:18Z"
+        },
+        {
+          "id": "bis-entity-list-dec18-20261218",
+          "title": "美国 BIS 将 47 个实体列入出口管制清单，列明先进计算相关许可要求",
+          "summary": "美国商务部产业与安全局的规则新增 47 个实体，并修订三条现有记录，涉及 12 个列示目的地。部分条目涉及先进计算产品转移风险，面向特定实体的许可要求和审查政策列在规则表格中。",
+          "whyItMatters": "这是对具体交易对象的清单更新。云服务商与芯片供应商需要据条目核对许可要求。",
+          "context": "美国联邦公报预公开文本于 2026 年 12 月 18 日可查，规则注明同日生效、计划 12 月 22 日正式刊登。已读摘要、生效日期和清单说明，并对照路透社当日报道。",
+          "url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+          "publisher": "美国商务部产业与安全局",
+          "publishedAt": "2026-12-18",
+          "category": "policy",
+          "tags": [
+            "美国",
+            "出口管制",
+            "AI芯片"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-19T10:59:57Z"
+        },
+        {
+          "id": "mujoco-hybrid-analytic-diff-2612-29429",
+          "title": "MuJoCo Warp 研究直接求解仿真梯度，避免反向展开求解器迭代",
+          "summary": "研究者把隐式求导、自动微分和解析导数用于完整的 MuJoCo 仿真步。方法对收敛解作隐式求导，使用一次线性求解。团队在不改动前向动力学的条件下，实现可选反向计算，并演示了轨迹优化和系统辨识。",
+          "whyItMatters": "保留正向模拟机制，有助于在同一个仿真环境中优化机器人控制并减少对修改后模拟器的依赖。",
+          "context": "近期精选补充。arXiv v1 于 2026 年 12 月 17 日 18:58:36 UTC 提交。仅阅读摘要与提交记录。反向求解特性和实验来自作者，论文为预印本。",
+          "url": "https://arxiv.org/abs/2612.29429",
+          "publisher": "arXiv",
+          "publishedAt": "2026-12-17T18:58:36Z",
+          "category": "research",
+          "tags": [
+            "物理仿真",
+            "可微分",
+            "机器人"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-19T10:58:30Z"
+        },
+        {
+          "id": "peach-leaf-area-model-comparison-20261219",
+          "title": "桃树叶面积近似研究比较五类模型，重复验证显示小样本排名会变化",
+          "summary": "研究以八种桃基因型的 1307 片叶为样本，对长度和宽度预测面积的方法做 30 次随机 70/30 划分。在跨基因型平均验证误差上，模型树和支持向量回归较低，但与线性回归的差异在多重校正后仅在合并数据集和一种基因型上显著。",
+          "whyItMatters": "只需长度与宽度的预测方法有望减少破坏性测量。重复划分也揭示了只有一次训练和验证时，模型排名容易受抽样影响。",
+          "context": "Scientific Reports 于 2026 年 12 月 19 日发表。已读摘要、验证设计、误差比较与数据可用性。结果限于研究抽样的桃基因型与划分设置。",
+          "url": "https://www.nature.com/articles/s41598-026-84798-0",
+          "publisher": "Scientific Reports",
+          "publishedAt": "2026-12-19",
+          "category": "research",
+          "tags": [
+            "农业",
+            "小样本",
+            "模型比较"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-19T10:58:03.649080Z"
+        },
+        {
+          "id": "appier-iclr-merging-announcement-20261218",
+          "title": "Appier 公布三篇 ICLR 录用论文，其中一项用小模型寻找大模型合并系数",
+          "summary": "Appier 公布三项录用结果，涉及模型合并与持续学习。其中 αTransfer 在同一模型家族的小模型上先找合并系数，再移植到更大模型。论文摘要报告，在所测试的语言模型上，系数搜索最高提速 20 倍，内存下降 85%，性能相近。",
+          "whyItMatters": "搜索合并系数常要反复运行大模型。如果系数能在同一家族内复用，团队就有机会降低组合多任务模型的试验成本。",
+          "context": "Appier 于 2026 年 12 月 18 日公布录用消息。已读公司公告与 αTransfer 的 arXiv 摘要和版本记录，预印本 v1 于 10 月 6 日提交。数值限于文中模型和搜索任务。",
+          "url": "https://www.appier.com/en/press-media/appier-advances-ai-model-development-and-deployment-with-three-papers-accepted-at-iclr?hs_amp=true",
+          "publisher": "Appier",
+          "publishedAt": "2026-12-18",
+          "category": "research",
+          "tags": [
+            "模型合并",
+            "持续学习",
+            "ICLR"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-19T10:59:57Z"
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-18T23:07:32.710Z"
+  "updatedAt": "2026-12-19T11:01:11.816Z"
 }
