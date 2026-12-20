@@ -185,7 +185,198 @@
           "importance": 4
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-20T11:09:20Z",
+      "searchCount": 48,
+      "collectionWindow": {
+        "start": "2026-12-17T11:05:02Z",
+        "end": "2026-12-20T11:09:20Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "waico-first-council-20261219",
+          "title": "世界人工智能合作组织在上海举行首次理事会全体会议",
+          "summary": "首次理事会全体会议审议通过议事规则、秘书处工作条例与财务条例，并任命陈杰为首任秘书长。外交部称，各创始成员国约300名代表出席，讨论了2027年重点工作。",
+          "whyItMatters": "通过议事和财务规则后，可以跟踪成员国如何把治理交流转化为共同项目，以及秘书处随后公开哪些工作安排。",
+          "context": "外交部于北京时间 2026 年 12 月 19 日 22:41 发布。已读会议通报全文。通报记录已通过的内部规则和会议讨论。",
+          "url": "https://www.mfa.gov.cn/web/wjdt_674879/wjbxw_674885/202612/t20261219_12082991.shtml",
+          "publisher": "中华人民共和国外交部",
+          "publishedAt": "2026-12-19T22:41:00+08:00",
+          "category": "policy",
+          "tags": [
+            "中国",
+            "国际合作",
+            "AI治理"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-20T11:06:00Z"
+        },
+        {
+          "id": "beijing-humanoid-tianyi-3-20261219",
+          "title": "北京人形发布轮式机器人天轶 3.0，面向制造与物流作业",
+          "summary": "北京人形机器人创新中心在生态伙伴大会上发布天轶 3.0。现场报道显示，这款轮式人形机器人面向制造和物流等场景，厂商公布单臂最高负载11公斤，并配套部署工具链和自主标定方案。",
+          "whyItMatters": "工业现场更看重负载、标定和连续作业。轮式底盘与双臂组合提供了可与固定机械臂或移动搬运设备比较的方案。",
+          "context": "发布活动于北京时间 2026 年 12 月 19 日举行。已读主办方议程，核对 IT之家同日现场报道中的规格与场景。负载是发布规格。",
+          "url": "https://www.x-humanoid.com/ecology-conference",
+          "publisher": "北京人形机器人创新中心",
+          "publishedAt": "2026-12-19",
+          "category": "product",
+          "tags": [
+            "中国",
+            "具身智能",
+            "工业机器人"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-20T11:06:23.481998Z"
+        },
+        {
+          "id": "xinference-510-cache-scheduling-20261220",
+          "title": "Xinference 5.1.0 扩展跨卡缓存共享和请求调度",
+          "summary": "Xinference 5.1.0 将缓存共享与预填充、解码交接扩展到受支持的张量和流水线并行配置。支持的 Xavier 部署可让并发聊天复用共享前缀及正在处理的预填充工作。新版还补充了等待请求和缓存利用率指标。",
+          "whyItMatters": "部署团队可以结合队列和缓存指标判断首个 token 为什么变慢，并在切换并行配置前核对引擎支持。",
+          "context": "官方发布说明标注 2026 年 12 月 20 日。已读 v5.1.0 的缓存、调度、批处理和诊断条目。能力随引擎和模型配置而异。",
+          "url": "https://github.com/xorbitsai/inference/releases/tag/v5.1.0",
+          "publisher": "Xorbits",
+          "publishedAt": "2026-12-20",
+          "category": "opensource",
+          "tags": [
+            "中国",
+            "推理服务",
+            "KV缓存"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-20T11:07:31Z"
+        },
+        {
+          "id": "nvidia-nemotron-labs-cascade-3-20261218",
+          "title": "NVIDIA 开放 Cascade-3 权重，300亿总参数中激活30亿",
+          "summary": "NVIDIA 发布 Nemotron-Labs Cascade-3-30B-A3B。该混合专家模型沿用 Nemotron 3 Nano 的基础模型，后训练使用软件工程、终端操作和前端开发等任务。官方模型卡列出运行入口和 OpenMDW 1.1 许可。",
+          "whyItMatters": "较少的激活参数为部署团队提供了另一种计算量选项。模型卡便于在自己的代码任务中核验性能、资源占用与许可条件。",
+          "context": "近期精选补充。NVIDIA 研究页于 2026 年 12 月 18 日发布。已读研究页简介、官方模型卡的架构、许可和评测部分。参数和训练描述来自发布方。",
+          "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+          "publisher": "NVIDIA Research",
+          "publishedAt": "2026-12-18",
+          "category": "opensource",
+          "tags": [
+            "开放权重",
+            "混合专家模型",
+            "软件工程"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-20T11:07:31Z"
+        },
+        {
+          "id": "tether-qvac-grid-20261218",
+          "title": "Tether 开源 QVAC Grid，公开与 vLLM 和 SGLang 的推理对照",
+          "summary": "QVAC Grid 是面向专用 GPU 的 C++ 推理引擎，采用 Apache 2.0 许可。团队在8张 H100、64并发、DeepSeek V4.1 Flash、16K token 输入和1024 token 输出设置下，报告总生成吞吐比 vLLM 高24%，比 SGLang 高39%。",
+          "whyItMatters": "公开测试设置比单个峰值数字更适合做选型。团队可以按自己的上下文长度、并发量和硬件重新比较。",
+          "context": "近期精选补充。工程说明于 2026 年 12 月 18 日发布。已读实现原理、硬件和负载设置及吞吐对照。数据来自发布团队，基线为 vLLM 0.35.0 与指定 SGLang 开发版。",
+          "url": "https://qvac.tether.io/blog/qvac-grid-under-the-hood",
+          "publisher": "Tether QVAC",
+          "publishedAt": "2026-12-18",
+          "category": "opensource",
+          "tags": [
+            "推理引擎",
+            "C++",
+            "可复现评测"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-20T11:07:31Z"
+        },
+        {
+          "id": "google-spannercg-20261219",
+          "title": "Google Cloud 开放 SpannerCG，用代码图帮助智能体定位变更",
+          "summary": "SpannerCG 为仓库建立代码关系图，经 MCP 向编码工具提供导航和影响分析。Google 表示，在大型多文件开源仓库的内部 A/B 对照中，与常规文件搜索相比，最高节省50%的 token，并最多减少65%的工具调用。",
+          "whyItMatters": "共享代码图让团队能测试哪些导航任务适合用确定性的关系查询，也能把索引维护成本纳入整体评估。",
+          "context": "Google Cloud 于 2026 年 12 月 19 日发布。已读产品说明、测试口径和数据存放说明。两个比例均为内部对照的最高值。",
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "publisher": "Google Cloud",
+          "publishedAt": "2026-12-19",
+          "category": "opensource",
+          "tags": [
+            "代码索引",
+            "开发者工具",
+            "MCP"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-20T11:07:31Z"
+        },
+        {
+          "id": "darkbloom-amd-public-beta-20261217",
+          "title": "Darkbloom 算力市场开放公测，与 AMD 测试个人电脑推理",
+          "summary": "Darkbloom 开放闲置算力市场公测，并与 AMD 在 Ryzen AI Halo 开发平台展示加密文本推理。公测引入多台机器协作运行较大模型的软件，AMD 设备的接入简化仍在推进。",
+          "whyItMatters": "闲置设备能否提供稳定推理服务，需要观察接入成本、路由调度和实际可用性。公测把这些问题带到了真实供需环境。",
+          "context": "近期精选补充。Darkbloom 新闻稿于 2026 年 12 月 17 日美国东部时间 12:00 发布。已读公测范围、AMD 演示及多机协作段落。加密推理为厂商演示。",
+          "url": "https://www.prnewswire.com/news-releases/darkbloom-opens-public-beta-and-announces-amd-collaboration-to-expand-its-global-compute-marketplace-302970089.html",
+          "publisher": "Darkbloom",
+          "publishedAt": "2026-12-17T12:00:00-05:00",
+          "category": "business",
+          "tags": [
+            "分布式算力",
+            "AMD",
+            "推理服务"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-20T11:06:58Z"
+        },
+        {
+          "id": "china-rare-rain-autoencoder-20261219",
+          "title": "自编码器联合降水强度与空间分布，识别中国四类罕见降水形态",
+          "summary": "研究用1961至2022年夏季的中国逐日降水数据训练自编码器，根据重建误差找出异常降水图，再将事件聚为四种主要形态，分别集中在江淮、华南、华南沿海和华北平原。",
+          "whyItMatters": "空间结构补充了单点雨量阈值，便于研究者比较不同区域罕见降水背后的水汽输送与环流组合。",
+          "context": "npj Climate and Atmospheric Science 于 2026 年 12 月 19 日发表。已读论文摘要、数据、异常识别和聚类方法。四类形态来自历史样本分析。",
+          "url": "https://www.nature.com/articles/s41612-026-01618-y",
+          "publisher": "npj Climate and Atmospheric Science",
+          "publishedAt": "2026-12-19",
+          "category": "research",
+          "tags": [
+            "中国",
+            "气候科学",
+            "极端降水"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-20T11:08:01Z"
+        },
+        {
+          "id": "polarizable-atomic-multipoles-20261219",
+          "title": "材料模拟研究用可极化原子多极矩描述长程静电作用",
+          "summary": "研究团队从能量和力数据学习原子的单极、偶极和四极成分，再用线性响应描述非局域的电荷转移与极化。作者在四组基准与四类短程势架构中报告，多极矩和响应项通常改善势能面预测，长程作用重要的体系中改善更明显。",
+          "whyItMatters": "同一套势模型能兼顾原子受力和部分电学响应，有望减少针对每类极化敏感量单独构建模型的成本。论文提供数据、训练评估脚本与权重入口。",
+          "context": "Nature Communications 于 2026 年 12 月 19 日发表。已读摘要、结果概述及代码和数据可用性。结论来自论文所测基准与体系。",
+          "url": "https://www.nature.com/articles/s41467-026-79891-x",
+          "publisher": "Nature Communications",
+          "publishedAt": "2026-12-19",
+          "category": "research",
+          "tags": [
+            "材料科学",
+            "原子模拟",
+            "可复现"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-20T11:08:01Z"
+        },
+        {
+          "id": "wch-fh-rcc-wsi-20261220",
+          "title": "华西医院团队用全切片病理图像辅助识别罕见肾癌亚型",
+          "summary": "华西医院团队用785名患者的1014张常规染色切片开发并评估模型，研究包含一个训练队列和四个独立测试队列。在三个验证队列上，区分富马酸水合酶缺陷型肾细胞癌的 AUROC 为0.966至0.983。",
+          "whyItMatters": "这类罕见肿瘤的形态差异可能增加漏识别风险。研究检验了模型能否辅助病理人员挑出优先做确证检查的病例。",
+          "context": "Nature Communications 于 2026 年 12 月 20 日发表。已读摘要、队列、局限及数据可用性。研究为回顾性验证，部分影像数据须经审批申请，尚需前瞻性验证。",
+          "url": "https://www.nature.com/articles/s41467-026-80959-x",
+          "publisher": "Nature Communications",
+          "publishedAt": "2026-12-20",
+          "category": "research",
+          "tags": [
+            "中国",
+            "数字病理",
+            "医学影像"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-20T11:08:01Z"
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-19T23:07:41.065Z"
+  "updatedAt": "2026-12-20T11:09:20.975Z"
 }
