@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-21",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-20T23:06:14Z",
+      "searchCount": 62,
+      "collectionWindow": {
+        "start": "2026-12-17T23:06:14.000Z",
+        "end": "2026-12-20T23:06:14Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "openai-bsd-rank-dec19",
+          "title": "OpenAI 公开有理数域椭圆曲线的 BSD 秩猜想证明主张",
+          "summary": "OpenAI 上传手稿，主张对任意有理数域上的椭圆曲线，有理点群的秩等于其 L 函数在中心点的消失阶。手稿明确指出，更强的首项系数公式仍未在一般情形确定。",
+          "whyItMatters": "秩等式是千禧难题的重要部分。公开手稿让数学界可以逐项审查证明及其适用边界。",
+          "context": "仓库将此批手稿标为 2026-12-19，公开提交时间为 12 月 20 日 00:37 UTC。已读手稿摘要、主定理和引言，并核对仓库更新说明、Clay 数学研究所题目及 The Verge 报道。进展仍是公开证明主张，独立核验与官方认可待定。",
+          "url": "https://github.com/openai/math/blob/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026/paper.pdf",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-20T00:37:23Z",
+          "retrievedAt": "2026-12-20T23:04:20Z",
+          "category": "research",
+          "tags": [
+            "数学",
+            "椭圆曲线"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "washington-post-ipsos-ai-crisis-dec2026",
+          "title": "美国民调显示，约七成受访者担忧一年内出现重大 AI 危机",
+          "summary": "《华盛顿邮报》和 Ipsos 最新披露的调查结果显示，约七成美国成年受访者担忧 AI 在未来一年引发重大危机，25% 表示非常担忧，68% 认为联邦政府的监管力度不足。",
+          "whyItMatters": "将危机担忧与监管态度放在同一份调查中，有助于理解政策讨论所处的公众环境。",
+          "context": "调查结果报道于 2026-12-20 11:00 UTC 发布，访问在 12 月 4 至 8 日进行。已读联合调查方的结果正文和方法，并对照 Ipsos 的同一轮调查说明。全国样本为 2,473 名成年人，整体抽样误差约为正负 2 个百分点。",
+          "url": "https://www.washingtonpost.com/technology/2026/12/20/most-americans-fear-ai-will-cause-major-crisis-want-regulation/",
+          "publisher": "The Washington Post / Ipsos",
+          "publishedAt": "2026-12-20T11:00:00Z",
+          "retrievedAt": "2026-12-20T23:05:07Z",
+          "category": "community",
+          "tags": [
+            "公众态度",
+            "AI 治理"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "asus-ai-server-southeast-asia-pause",
+          "title": "华硕董事长称公司主动暂停部分东南亚 AI 服务器项目出货",
+          "summary": "华硕董事长施崇棠在台北受访时称，公司为美国出口管制归类中的部分东南亚项目主动暂停出货并申请核准，产能将优先供应欧美云端客户。",
+          "whyItMatters": "这一企业决策显示，出口许可审查已经影响服务器交付顺序和地区产能分配。",
+          "context": "中央社于 2026-12-20 当地时间 19:30 首发。已读现场采访报道正文，并对照台湾《经济日报》的现场报道。暂停范围和安排为董事长说明。",
+          "url": "https://www.cna.com.tw/news/afe/202612200140.aspx",
+          "publisher": "中央社",
+          "publishedAt": "2026-12-20T19:30:00+08:00",
+          "retrievedAt": "2026-12-20T23:03:11Z",
+          "category": "business",
+          "tags": [
+            "AI 服务器",
+            "供应链",
+            "出口管制"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "faa-smart-whistleblower-disclosure",
+          "title": "美国空管人员向国会披露对 SMART 航路建议工具的安全疑虑",
+          "summary": "空管专家迈克尔·雷詹特通过律师向国会提交披露函，指称 FAA 的 SMART 工具在部分航路建议中没有充分反映天气与人员约束。FAA 对媒体表示会调查收到的报告。",
+          "whyItMatters": "航路建议系统会改变人工复核和交接流程。披露函提出了部署后应核验的具体流程问题。",
+          "context": "近期精选补充。披露函落款 2026-12-18。已读公开函件的概要与实施问题，并对照 CBS 当天的报道及 FAA 回应。函件所述问题属于提交方的指称，调查结论待定。",
+          "url": "https://whistleblower.org/wp-content/uploads/2026/12/Rejent-FAA-Disclosure.pdf",
+          "publisher": "Government Accountability Project",
+          "publishedAt": "2026-12-18",
+          "retrievedAt": "2026-12-20T23:05:07Z",
+          "category": "policy",
+          "tags": [
+            "航空监管",
+            "人工复核"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "andon-vending-bench-3-pair-agents",
+          "title": "Vending-Bench 3 让双智能体团队共同经营模拟售货机业务",
+          "summary": "Andon Labs 的第三版测试让两名智能体合营一年，以期末业务价值计分。每个模型运行六次，评测中 GPT-6.3 Astra 的平均模拟业务价值约 7.36 万美元，Claude Fable 5.2 约 1.30 万美元。",
+          "whyItMatters": "增加双智能体协作和扩张选项后，研究者可观察长任务中的分工、预算使用和经营决策。",
+          "context": "近期精选补充。Andon Labs 的公开发布帖为 2026-12-19 02:06 UTC。已读官方评测的规则、六次运行的汇总和局限说明。成绩是模拟业务价值，受任务环境与预算约束。",
+          "url": "https://andonlabs.com/evals/vending-bench-3",
+          "publisher": "Andon Labs",
+          "publishedAt": "2026-12-19T02:06:00Z",
+          "retrievedAt": "2026-12-20T23:04:51Z",
+          "category": "research",
+          "tags": [
+            "多智能体",
+            "长程评测"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "jmlr-acee-diffusion-causal-estimation",
+          "title": "JMLR 论文用扩散生成数据辅助估计因果效应",
+          "summary": "三位统计研究者提出 ACEE，用条件扩散模型生成未观察到的反事实结果，再用邻近样本的残差校正部分生成偏差。论文讨论了在观测数据中学习代理变量的条件，并公开实现。",
+          "whyItMatters": "科学研究中常无法让同一个体同时经历两种处理。该方法把生成模型接入因果估计，同时保留对代理变量与数据生成假设的检验。",
+          "context": "近期精选补充。期刊 PDF 标明 2026 年 12 月出版，STEM Synapse 记录上线日期为 12 月 19 日。已读期刊原文方法、理论条件和仿真设置，并打开作者代码。效果依赖代理充分性等假设。",
+          "url": "https://jmlr.org/papers/v27/25-0717.html",
+          "publisher": "Journal of Machine Learning Research",
+          "publishedAt": "2026-12-19",
+          "retrievedAt": "2026-12-20T23:04:51Z",
+          "category": "research",
+          "tags": [
+            "因果推断",
+            "扩散模型",
+            "可复现"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "nature-strategic-learning-reward-competition",
+          "title": "人机博弈研究发现，收益结构会限制策略学习",
+          "summary": "研究者用重复竞争游戏比较人与人、人与程序以及程序之间的行为，并用模型估计参与者是否根据对手的行为更新策略。实验显示，规则给予不同角色的影响力会改变高阶推理的收益。",
+          "whyItMatters": "评估人机策略强弱时，需要同时检查任务给每一方的行动空间和收益结构。",
+          "context": "近期精选补充。Nature Computational Science 期刊版标注 2026-12-18 发布。已读 Chapman 大学托管的作者稿摘要、实验与讨论。机器对手按研究设定的策略运行，结果适用于该博弈环境。",
+          "url": "https://www.chapman.edu/research/institutes-and-centers/economic-science-institute/_files/ifree-papers-and-photos/coricelli-belief-over-reward-in-human-and-ai-competition.pdf",
+          "publisher": "Nature Computational Science / 作者手稿",
+          "publishedAt": "2026-12-18",
+          "retrievedAt": "2026-12-20T23:05:07Z",
+          "category": "research",
+          "tags": [
+            "人机交互",
+            "博弈",
+            "行为实验"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "chonk-cpp-first-prebuilt-release",
+          "title": "社区项目 chonk.cpp 为本地 MoE 推理发布首批预编译包",
+          "summary": "chonk.cpp 在 llama.cpp 上增加专家显存缓存，将部分 PCIe 传输与推理计算重叠。首个公开发布包同时提供 Linux、Windows 的 CUDA 与 Vulkan 构建。",
+          "whyItMatters": "主机内存与显存之间的数据搬运是消费级显卡运行较大稀疏模型的瓶颈。该实现提供了可下载、可对照的实验载体。",
+          "context": "近期精选补充。首批预编译包 v1.1.0 于 2026-12-19 01:20 UTC 发布。已读项目 README 的硬件要求和 GitHub Releases 的构建说明。部分设置需要 64 GB 以上主机内存，速度随底座、量化与硬件变化。",
+          "url": "https://github.com/V3sr/chonk.cpp/releases",
+          "publisher": "chonk.cpp 项目",
+          "publishedAt": "2026-12-19T01:20:22Z",
+          "retrievedAt": "2026-12-20T23:03:24Z",
+          "category": "opensource",
+          "tags": [
+            "本地推理",
+            "MoE",
+            "llama.cpp"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "tencent-workbuddy-native-qwen4-max",
+          "title": "腾讯 WorkBuddy 内置模型接入阿里 Qwen4-Max",
+          "summary": "腾讯的桌面办公智能体 WorkBuddy 宣布接入阿里 Qwen4-Max。已有订阅用户优先使用，后续开放范围取决于可用资源。",
+          "whyItMatters": "办公智能体开始把多个供应商的模型纳入同一入口。调用资格和逐步开放范围会影响企业的实际选型。",
+          "context": "近期精选补充。接入于 2026-12-19 公布，IT之家当天 12:06 北京时间发布报道。已读报道正文所列接入和开放范围，并对照新京报同日独立报道。未援引功能效果宣传。",
+          "url": "https://www.ithome.com/1/044/423.htm",
+          "publisher": "IT之家",
+          "publishedAt": "2026-12-19T12:06:28+08:00",
+          "retrievedAt": "2026-12-20T23:04:20Z",
+          "category": "product",
+          "tags": [
+            "腾讯",
+            "阿里",
+            "办公智能体"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "openai-skydive-windows-access",
+          "title": "OpenAI 将 Skydive 桌面语音控制扩展到 Windows",
+          "summary": "ChatGPT Windows 桌面版新增 Skydive，用户可以在语音交互中让助手看屏幕并协助操作。部分订阅档位同期获得限时每周一小时的体验额度。",
+          "whyItMatters": "Windows 支持扩大了桌面助手的覆盖范围，也让权限、任务暂停与企业配置成为部署时需要核对的条件。",
+          "context": "近期精选补充。OpenAI 原公告于 2026-12-18 更新 Windows 支持。已读该更新与官方帮助中心的 Windows 段落，并核对 The Verge 对限时体验的报道。归档中的 12 月 15 日早报报道的是首次登陆 macOS。",
+          "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-18",
+          "retrievedAt": "2026-12-20T23:04:20Z",
+          "category": "product",
+          "tags": [
+            "Windows",
+            "桌面智能体",
+            "语音交互"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-20T23:06:42.780Z"
+}
