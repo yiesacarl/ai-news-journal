@@ -188,7 +188,198 @@
           "importance": 3
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-21T11:04:35Z",
+      "searchCount": 82,
+      "collectionWindow": {
+        "start": "2026-12-18T11:00:00Z",
+        "end": "2026-12-21T11:04:35Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "tencent-worldmirror3-arxiv-2612-30758",
+          "title": "腾讯混元 WorldMirror 3 报告单卡可重建两千帧以上的三维场景",
+          "summary": "WorldMirror 3 采用分层注意力，在多数层中通过几何关系筛选需要比较的图像区域。作者报告，在600帧实验中，推理速度为 VGGT 的4.5倍。在同一实验硬件上，新模型可处理2000帧以上，VGGT 则耗尽显存。",
+          "whyItMatters": "多视角越密集，常规全局注意力的开销越高。论文给出了压缩开销的设计和对照，方便进一步检验长视频重建能否在较少硬件上完成。",
+          "context": "近期精选补充。arXiv v1 于 2026 年 12 月 18 日 13:37:53 UTC 提交。已读预印本摘要、版本记录和作者项目页的架构、长序列对照。速度和容量来自作者的测试。",
+          "url": "https://arxiv.org/abs/2612.30758",
+          "publisher": "腾讯混元研究团队 / arXiv",
+          "publishedAt": "2026-12-18T13:37:53Z",
+          "category": "research",
+          "tags": [
+            "中国",
+            "三维重建",
+            "计算机视觉"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-21T11:02:35Z"
+        },
+        {
+          "id": "china-nda-data-infrastructure-draft-20261220",
+          "title": "国家数据局就数据基础设施行动计划征求意见，拟完善 AI 数据服务",
+          "summary": "征求意见稿提出建设覆盖高质量数据集、智能体运行和数据管线的服务能力，并将异构计算协同、长记忆存储、向量数据库等列为攻关方向。公开征求意见至12月26日。",
+          "whyItMatters": "这些建设方向涉及模型训练、部署与数据再利用。草案明确了意见征集节点，便于跟踪哪些技术目标最终进入计划。",
+          "context": "近期精选补充。国家数据局综合司于北京时间 2026 年 12 月 20 日发布。已查看官方征求意见入口，并读公告及意见稿转载中的技术攻关和 AI 数据服务段落。文件为征求意见稿。",
+          "url": "https://www.nda.gov.cn/sjj/hdjl/yjzq/yjzqform/list/index_pc.html?code=ff808081-a22a1167-01a2-91ce04d0-5e1f",
+          "publisher": "国家数据局综合司",
+          "publishedAt": "2026-12-20",
+          "category": "policy",
+          "tags": [
+            "中国",
+            "数据基础设施",
+            "征求意见"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-21T11:03:16Z"
+        },
+        {
+          "id": "us-senate-chip-security-passage-20261220",
+          "title": "美国参议院通过含《芯片安全法案》的出口管制立法",
+          "summary": "参议院通过含《芯片安全法案》的出口管制立法。发起人办公室称，相关条款要求对受管制芯片使用位置验证或其他防转移机制，并要求研究更多芯片安全措施。",
+          "whyItMatters": "立法进展让芯片防转移规则进入下一阶段。最终义务仍取决于后续立法与实施文本。",
+          "context": "美国参议员 Tom Cotton 办公室于 2026 年 12 月 20 日发布。已读参议院通过声明和条款概要，对照美联社报道。进展为参议院通过。",
+          "url": "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/",
+          "publisher": "美国参议员 Tom Cotton 办公室",
+          "publishedAt": "2026-12-20",
+          "category": "policy",
+          "tags": [
+            "美国",
+            "AI芯片",
+            "立法"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-21T11:02:03Z"
+        },
+        {
+          "id": "sg-megaspeed-inspector-20261221",
+          "title": "新加坡发布公报，委任检查员调查 Megaspeed 等四家公司",
+          "summary": "新加坡政府公报列出 Megaspeed International 等四家公司，并依据《公司法》委任检查员调查公司事务、向部长提交意见。该任命发生在对相关算力公司合规情况的审查背景下。",
+          "whyItMatters": "公司事务调查与海外出口管制清单属于不同的程序。委任令明确了调查主体与范围，后续判断取决于调查结果。",
+          "context": "原令于新加坡时间 2026 年 12 月 21 日 10:30 首次公布，署期12月20日。已读政府公报原件的镜像及路透社报道。公报记录的是启动调查的行政决定。",
+          "url": "https://www.sgpbusiness.com/get-pdf/eg/ab9e37a8-fce9-11f1-90e9-f8bc1255ffa2",
+          "publisher": "新加坡政府公报",
+          "publishedAt": "2026-12-21T10:30:00+08:00",
+          "category": "policy",
+          "tags": [
+            "新加坡",
+            "算力合规",
+            "政府公报"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-21T11:02:35Z"
+        },
+        {
+          "id": "wolters-kluwer-zeno-acquisition-20261218",
+          "title": "Wolters Kluwer 完成收购法律 AI 公司 Zeno，对价最高3000万欧元",
+          "summary": "Wolters Kluwer 完成收购荷兰法律 AI 公司 Zeno，先付2000万欧元，其余对价与业绩目标挂钩。Zeno 团队将组成新的研发小组，与 Libra 法律工作平台团队合作。",
+          "whyItMatters": "交易体现法律内容提供商与检索推理工具的整合。后续可以检验权威资料、引证追溯和工作流整合的实际效果。",
+          "context": "近期精选补充。公司公告日期为 2026 年 12 月 18 日，荷兰金融市场管理局登记时间为当地14:08。已读公司公告中的交易条款和团队安排，并核对登记记录。",
+          "url": "https://www.wolterskluwer.com/en/news/wolters-kluwer-acquires-dutch-legal-ai-provider-zeno",
+          "publisher": "Wolters Kluwer",
+          "publishedAt": "2026-12-18",
+          "category": "business",
+          "tags": [
+            "并购",
+            "法律AI",
+            "荷兰"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-21T11:02:35Z"
+        },
+        {
+          "id": "kunwei-robot-force-sensors-series-c-20261218",
+          "title": "坤维科技完成 C 轮融资，资金投向力传感器研发和扩产",
+          "summary": "据36氪报道，多维力传感器企业坤维科技完成 C 轮融资，由国器元禾领投，中航弘华和荣耀集团跟投。坤维官网列出面向人形机器人的六维力传感器产品。本轮资金计划用于研发、产能扩张和市场推广。",
+          "whyItMatters": "六维力传感器能同时测量多个方向的力和力矩，为接触状态估计和力控提供输入。融资的实际影响可观察产能与产品验证进展。",
+          "context": "近期精选补充。36氪于 2026 年 12 月 18 日 19:56 刊发。已读融资报道全文，并核对坤维官网的产品分类。报道未披露金额。",
+          "url": "https://eu.36kr.com/zh/newsflashes/4117668532817926",
+          "publisher": "36氪",
+          "publishedAt": "2026-12-18T19:56:00+08:00",
+          "category": "business",
+          "tags": [
+            "中国",
+            "机器人传感器",
+            "融资"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-21T11:01:07Z"
+        },
+        {
+          "id": "birdnet-shanghai-recorder-height-20261220",
+          "title": "上海城市森林鸟声研究发现，录音器高度会影响 AI 物种监测效率",
+          "summary": "研究人员在上海两处城市森林以四个高度同步录音，从2023年1月持续至2025年12月，再用 BirdNET-Analyzer 分类并按地区清单、置信度和出现频次筛选。两处森林的上层设备较快累积检测物种。",
+          "whyItMatters": "即使识别软件相同，传感器部署也能改变样本分布。跨地点比较物种数之前，统一或记录高度有助于区分真实差异与采样效应。",
+          "context": "研究于 2026 年 12 月 20 日发表。已读布点、分类筛选、采样效率及数据可用性。结果来自两处城市森林；论文公开整理后的232种鸟类名录。",
+          "url": "https://www.nature.com/articles/s44185-026-00180-3",
+          "publisher": "npj Biodiversity",
+          "publishedAt": "2026-12-20",
+          "category": "research",
+          "tags": [
+            "中国",
+            "生态监测",
+            "BirdNET"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-21T10:59:39.304503Z"
+        },
+        {
+          "id": "knee-triencoder-missing-input-20261221",
+          "title": "膝骨关节炎分级研究让同一模型处理临床记录缺失的情况",
+          "summary": "研究将膝关节 X 光的局部与全局特征和10项结构化临床变量融合，在训练时覆盖七种非空编码器组合。作者在8260张 X 光片的基准上报告宏平均 F1 为0.6792。去掉临床记录后，双影像分支无需重新训练，F1 为0.6797。",
+          "whyItMatters": "临床数据常分散在不同系统。显式测试输入缺失，可以发现模型对某类数据的依赖，为真实部署前的验证设计提供参考。",
+          "context": "Scientific Reports 于 2026 年 12 月 21 日发表。已读摘要、输入预处理和数据可用性。两项分数均来自同一研究基准，不能据此推断所有缺失场景的表现。",
+          "url": "https://www.nature.com/articles/s41598-026-84858-5",
+          "publisher": "Scientific Reports",
+          "publishedAt": "2026-12-21",
+          "category": "research",
+          "tags": [
+            "医学影像",
+            "多模态",
+            "缺失数据"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-21T10:59:39.255188Z"
+        },
+        {
+          "id": "japan-built-environment-validation-20261220",
+          "title": "日本六地研究用跨地与跨年验证评估建成环境健康模型",
+          "summary": "研究把日本六个市町的86项建成环境指标与2014至2018年16万余名参保者的资料结合，对比跨时间、跨地点及二者同时变化的模型表现，并分析居住区用地混合度、公园面积等特征与健康结局的关联。",
+          "whyItMatters": "城市预测模型的解释会受时间和地区变化影响。分别留出年份和区域是一种可以复用的验证设计，空间指标也有公开存档。",
+          "context": "Humanities and Social Sciences Communications 于 2026 年 12 月 20 日发表。已读摘要、样本人群、时空划分及数据可用性。结果是观察性关联。",
+          "url": "https://www.nature.com/articles/s41599-026-10513-z",
+          "publisher": "Humanities and Social Sciences Communications",
+          "publishedAt": "2026-12-20",
+          "category": "research",
+          "tags": [
+            "日本",
+            "城市研究",
+            "模型验证"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-21T10:59:39.535025Z"
+        },
+        {
+          "id": "red-sea-shipping-stgnn-20261220",
+          "title": "航运研究用时空图网络模拟红海中断对班轮连通性的影响",
+          "summary": "研究以44个沿海国家为网络节点，使用2006至2026年资料建立时空图神经网络，并以2023至2026年作为留出期。作者将部分航线距离增加30%至50%等条件作为反事实输入，比较航线调整和集装箱流量的变化。",
+          "whyItMatters": "图结构允许研究者把港口之间的连锁影响纳入情景比较。把假设条件写清楚，也便于检查结论对不同中断幅度是否敏感。",
+          "context": "Scientific Reports 于 2026 年 12 月 20 日在线发布已接收版本。已读摘要、时间划分、反事实设置及数据可用性。距离与连通性变化幅度属于设定情景。",
+          "url": "https://www.nature.com/articles/s41598-026-85031-8",
+          "publisher": "Scientific Reports",
+          "publishedAt": "2026-12-20",
+          "category": "research",
+          "tags": [
+            "航运",
+            "时空图网络",
+            "反事实模拟"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-21T10:59:39.146404Z"
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-20T23:06:42.780Z"
+  "updatedAt": "2026-12-21T11:04:36.786Z"
 }
