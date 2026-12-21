@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-22",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-21T23:04:08Z",
+      "searchCount": 44,
+      "collectionWindow": {
+        "start": "2026-12-20T23:04:08.000Z",
+        "end": "2026-12-21T23:04:08Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "anthropic-claude-opus-sonnet-56-release",
+          "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+          "summary": "Anthropic 推出两款面向编程、分析与设计的模型，单位 token 价格与各自上一代相同，Sonnet 5.6 成为 Claude 免费版默认模型。此前公布的预训练研究限制随 Opus 5.6 上线。",
+          "whyItMatters": "免费入口与 API 定价关系到实际覆盖面。同期上线的限制也会影响依赖模型辅助的大语言模型研发工作。",
+          "context": "Anthropic 于 2026-12-21 发布。已读官方公告的发布范围、定价及评测表，并以路透社报道交叉核对。本条记录两款模型实际上线，此前的政策预告已收录。",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "publisher": "Anthropic",
+          "publishedAt": "2026-12-21",
+          "retrievedAt": "2026-12-21T23:01:29Z",
+          "category": "product",
+          "tags": [
+            "Claude",
+            "模型发布"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "openai-voyager-gpt-ada-partner-access",
+          "title": "OpenAI 推出 Voyager，向部分合作机构开放 GPT-Ada",
+          "summary": "Voyager 以特定项目为单位向获选企业和研究机构提供模型能力，首款为 GPT-Ada。官方列出两种合作方式，机构可直接使用模型，也可由 OpenAI 研究人员代为进行实验。",
+          "whyItMatters": "合作式开放让部分机构可试用尚未普及的模型，也使通用评测难以直接代表参与者实际能访问的能力。",
+          "context": "OpenAI 于 2026-12-21 发布。已读官方公告的开放安排及早期案例，并与路透社正文交叉核对。公告中的案例来自发布方及合作方，开放范围由项目选择决定。",
+          "url": "https://openai.com/index/voyager/",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-21",
+          "retrievedAt": "2026-12-21T23:02:53Z",
+          "category": "product",
+          "tags": [
+            "GPT-Ada",
+            "科研合作"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "us-house-s6088-final-passage-382",
+          "title": "美国众议院以 331 票对 0 票通过芯片出口管制法案",
+          "summary": "美国众议院通过 S.6088《出口管制现代化法案》。在此前参议院已通过的基础上，法案获得两院批准，下一步交由总统处理。",
+          "whyItMatters": "众议院表决清除了这项立法的关键程序障碍，影响先进计算芯片出口许可和后续规则制定的预期。",
+          "context": "美国众议院书记官于 2026-12-21 公布第 382 号表决。已读正式投票记录、当日议事记录和美联社正文。收录节点为众议院通过，核验时总统签署尚待确认。",
+          "url": "https://clerk.house.gov/Votes/2026382",
+          "publisher": "美国众议院书记官",
+          "publishedAt": "2026-12-21",
+          "retrievedAt": "2026-12-21T23:02:53Z",
+          "category": "policy",
+          "tags": [
+            "立法",
+            "芯片出口"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "us-senators-nvidia-hugging-face-antitrust-letter",
+          "title": "四名美国参议员要求审查 NVIDIA 拟收购 Hugging Face",
+          "summary": "四名参议员致函美国司法部反垄断部门，要求审查 NVIDIA 拟收购 Hugging Face，并在认定违反反垄断法时阻止交易。议员关注模型与数据平台的接入条件和硬软件竞争。",
+          "whyItMatters": "开放模型高度依赖分发平台。审查诉求使收购后的平台准入和中立性成为交易的明确议题。",
+          "context": "沃伦参议员办公室于 2026-12-21 公开函件要点。已读发布正文的竞争担忧、交易背景和请求范围。此时能确认的是议员提出审查请求。",
+          "url": "https://www.warren.senate.gov/newsroom/press-releases/warren-schumer-cantwell-schiff-call-on-doj-to-scrutinize-nvidias-acquisition-of-hugging-face-and-block-transaction-if-it-finds-violations-of-antitrust-law/",
+          "publisher": "美国参议员伊丽莎白·沃伦办公室",
+          "publishedAt": "2026-12-21",
+          "retrievedAt": "2026-12-21T23:01:12Z",
+          "category": "policy",
+          "tags": [
+            "反垄断",
+            "模型分发"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "tractian-qia-series-d-additional-investment",
+          "title": "卡塔尔投资局追加参与工业 AI 公司 Tractian 的 D 轮",
+          "summary": "卡塔尔投资局确认投资 Tractian，沿用该轮披露的 14 亿美元估值。Tractian 面向工业设备提供状态监测和维护管理，这次追加投资的具体金额未公开。",
+          "whyItMatters": "工业 AI 的商业价值可通过设备运行与维护流程观察。这笔新增投资反映了工业基础设施场景受到机构资本关注。",
+          "context": "Tractian 于 2026-12-21 09:00 美东时间发布公告。已读公司公告全文的融资与业务说明，并与 QIA 当日公告核对。估值为融资披露口径。",
+          "url": "https://www.prnewswire.com/news-releases/tractian-secures-additional-funding-from-qia-in-series-d-fundraise-302972275.html",
+          "publisher": "Tractian",
+          "publishedAt": "2026-12-21T14:00:00Z",
+          "retrievedAt": "2026-12-21T23:00:58Z",
+          "category": "business",
+          "tags": [
+            "融资",
+            "设备维护"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "internscience-sage-a15-27b-weights",
+          "title": "上海人工智能实验室在魔搭公开 Sage-A1.5-27B 权重",
+          "summary": "团队发布 270 亿参数稠密版本，面向需要多轮检索、分析和核对的科研任务。模型卡列出并行分派子任务和核对证据两种用法，魔搭仓库标注 Apache 2.0。",
+          "whyItMatters": "可下载权重让实验室能在固定工具和任务条件下复核模型表现，并比较自动核验环节是否真正改善结果。",
+          "context": "魔搭项目于 2026-12-21 建立，平台记录为 05:30 UTC。已读发布方模型卡的架构、权重说明和评测表。分数由发布方给出，部分研究评测低于所列基础模型。",
+          "url": "https://www.modelscope.cn/models/InternScience/Sage-A1.5-27B",
+          "publisher": "上海人工智能实验室",
+          "publishedAt": "2026-12-21",
+          "retrievedAt": "2026-12-21T23:02:27Z",
+          "category": "opensource",
+          "tags": [
+            "科研智能体",
+            "开放权重"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "finerich-27b-document-model-weights",
+          "title": "inclusionAI 上传 FineRich-27B 图文理解模型权重",
+          "summary": "FineRich-27B 面向文字密集的图像，可读取图表细小标签、定位回答依据和解析文档表格。Hugging Face 的 27B 仓库新增 12 个权重分片及配套配置。",
+          "whyItMatters": "文档任务常同时要求回答和证据定位。发布权重及评测材料使第三方能够检查这些能力是否能迁移到自己的文档。",
+          "context": "权重上传记录为 2026-12-21 09:14 UTC，相关预印本首次提交于 12 月 7 日。已读模型卡、提交记录及预印本摘要。核验时权重卡未明确写出许可证。",
+          "url": "https://huggingface.co/inclusionAI/finerich_27B",
+          "publisher": "inclusionAI",
+          "publishedAt": "2026-12-21T09:14:21Z",
+          "retrievedAt": "2026-12-21T23:02:15Z",
+          "category": "opensource",
+          "tags": [
+            "文档理解",
+            "视觉定位"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "vafes-differentiable-free-energy-publication",
+          "title": "VaFES 期刊论文用生成模型描绘稀有事件的自由能面",
+          "summary": "VaFES 以可计算密度的生成模型拟合连续、可微的自由能面，并用模型采样过渡构型。作者在具备解析解的双稳态二聚体上报告均方根误差为 3.91×10⁻⁴ kBT。",
+          "whyItMatters": "一些物理过程的关键变化在常规模拟中很少出现。该方法提供了可与解析结果比较的替代计算路线。",
+          "context": "Nature Machine Intelligence 于 2026-12-21 发表期刊版。已读期刊摘要、代码可用性说明和作者仓库的双稳态算例。数值来自该解析基准，适用性仍取决于能量函数和模型表示。",
+          "url": "https://www.nature.com/articles/s42256-026-01361-2",
+          "publisher": "Nature Machine Intelligence",
+          "publishedAt": "2026-12-21",
+          "retrievedAt": "2026-12-21T23:02:35Z",
+          "category": "research",
+          "tags": [
+            "统计物理",
+            "稀有事件",
+            "可复现"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "npj-review-generative-ai-embodied-learning",
+          "title": "系统综述梳理 39 项生成式 AI 辅助具身学习研究",
+          "summary": "作者从四个数据库与引文追踪中筛得 39 项实证研究，归纳出模拟与角色扮演、探索与探究支持、反馈与调节三类设计。近四分之三的研究在高等教育中进行。",
+          "whyItMatters": "这份综述指出当前证据主要回答短期教学问题。要理解学习者在真实情境中的行动变化，需要更长跟踪和更直接的行为测量。",
+          "context": "npj Science of Learning 于 2026-12-21 发布经同行评审的早期版本。仅读原文摘要与出版信息。多数研究样本较小或中等、干预较短，摘要未报告统一效果量。",
+          "url": "https://www.nature.com/articles/s41539-026-00478-8",
+          "publisher": "npj Science of Learning",
+          "publishedAt": "2026-12-21",
+          "retrievedAt": "2026-12-21T23:02:34Z",
+          "category": "research",
+          "tags": [
+            "教育",
+            "系统综述"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "charls-nagala-diabetes-risk-ml-calibration",
+          "title": "中日队列研究检验糖尿病风险模型的跨人群表现",
+          "summary": "研究用中国 CHARLS 队列开发二型糖尿病风险模型，纳入 6,486 名基线无糖尿病的参与者。模型在日本 NAGALA 外部队列的 AUC 为 0.783，但预测风险与实际发生比例的校准存在偏差。",
+          "whyItMatters": "外部验证把排序能力和绝对风险估计分开。即使总体区分能力尚可，跨队列迁移仍需考虑随访和结局记录差异。",
+          "context": "Scientific Reports 于 2026-12-21 发布。已读原文摘要、队列与建模方法、外部验证段落。研究为观察性分析，两个队列的随访与结局确定方式不同。",
+          "url": "https://www.nature.com/articles/s41598-026-85157-9",
+          "publisher": "Scientific Reports",
+          "publishedAt": "2026-12-21",
+          "retrievedAt": "2026-12-21T23:01:46Z",
+          "category": "research",
+          "tags": [
+            "医学统计",
+            "外部验证"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-21T23:04:27.363Z"
+}
