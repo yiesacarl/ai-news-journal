@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-23",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-22T23:07:24Z",
+      "searchCount": 48,
+      "collectionWindow": {
+        "start": "2026-12-19T23:07:24Z",
+        "end": "2026-12-22T23:07:24Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "kimi-k32-flash-20261222",
+          "title": "Kimi 发布 K3.2 Flash：百万上下文，面向快速多模态与编程任务",
+          "summary": "Kimi 宣布 K3.2 Flash，支持百万 token 上下文及原生图像、视频理解，开始向网页、App、Kimi Work 和 Code 用户推出。官方称 API 与模型权重将在未来数周提供，当前不能视为已经开放。",
+          "whyItMatters": "解读：长上下文与较快响应的组合值得开发者评估；部署可用性需与尚待发布的 API、权重分开判断。",
+          "context": "原文发布：2026-12-22。读取范围：官方公告正文及可用性说明。发布页仅标日期，不据此断言在过去12小时内；速度和能力定位来自厂商，未独立运行测试。",
+          "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+          "publisher": "Kimi",
+          "publishedAt": "2026-12-22",
+          "retrievedAt": "2026-12-22T23:02:31Z",
+          "category": "product",
+          "tags": [
+            "Kimi",
+            "多模态",
+            "长上下文"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "deepmind-security-oversight-20261221",
+          "title": "DeepMind 披露代理行动前安全监督机制，开始面向部分产品推出",
+          "summary": "Google DeepMind 介绍独立的安全监督代理，在自主代理执行命令、访问链接等动作前进行检查。官方称其已用于 Google 内部开发者操作，并开始向 Antigravity Auto mode 部分关键动作及 Gemini App 代码执行推出。",
+          "whyItMatters": "解读：安全检查从对话文本延伸到实际工具动作，为部署自主代理提供了可参考的纵深防御设计。",
+          "context": "近期精选补充。原文发布：2026-12-21。读取范围：官方博客正文；未独立复现测试、未逐页审读附属技术白皮书。推出范围与内部使用规模均属官方陈述，不能理解为所有用户均已启用。",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "publisher": "Google DeepMind",
+          "publishedAt": "2026-12-21",
+          "retrievedAt": "2026-12-22T23:03:22Z",
+          "category": "product",
+          "tags": [
+            "代理安全",
+            "工具调用",
+            "纵深防御"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "cellpose4-journal-20261222",
+          "title": "Cellpose4 论文正式发表：将 SAM 与 DINO 预训练骨干用于生物图像分割",
+          "summary": "Nature Methods 发表 Cellpose4 研究，将 SAM v1 和 DINO v3 的预训练骨干接入 Cellpose 分割框架。作者报告其在所测图像类别迁移与多种成像扰动下具有较强鲁棒性，并提供代码、GUI 与在线试用入口。",
+          "whyItMatters": "解读：已有 Cellpose 工作流的实验室可据此评估迁移和微调方案；研究价值在于跨成像条件验证，而非仅增加模型参数。",
+          "context": "原文发布：2026-12-22。读取范围：原论文摘要、讨论节选、代码与数据可用性声明，并查看原仓库 README；未复现。这里报道正式论文发表，工具此前已有版本，不能写成当日首次开源。表现仅适用于论文所测数据。",
+          "url": "https://www.nature.com/articles/s41592-026-03283-8",
+          "publisher": "Nature Methods",
+          "publishedAt": "2026-12-22",
+          "retrievedAt": "2026-12-22T23:03:30Z",
+          "category": "research",
+          "tags": [
+            "显微成像",
+            "Cellpose",
+            "可复现工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "isman-ultrasound-clinical-20261222",
+          "title": "IS-MAN 机器人超声研究报告双中心、301 人前瞻验证",
+          "summary": "Nature Biomedical Engineering 发表 IS-MAN 研究，将多代理推理、视觉伺服与自适应控制连接到受监督的超声检查流程。在双中心、301 名参与者的前瞻随机交叉诊断研究中，论文报告扫描成功率91.7%，甲状腺结节风险分层的采集相关 AUC 为0.849。",
+          "whyItMatters": "解读：研究将医学 AI 从图像判读推进到实体采集流程，但其证据支持受监督使用，距离普遍替代临床专家仍有差距。",
+          "context": "原文发布：2026-12-22。读取范围：摘要、讨论节选、代码与数据声明；未审读全部方法、补充材料或复现。讨论指出部分精细任务仍弱于资深专家。患者级原始数据受限；代码声明提供 Apache 2.0 仓库。",
+          "url": "https://www.nature.com/articles/s41551-026-01856-8",
+          "publisher": "Nature Biomedical Engineering",
+          "publishedAt": "2026-12-22",
+          "retrievedAt": "2026-12-22T23:03:30Z",
+          "category": "research",
+          "tags": [
+            "医学AI",
+            "机器人",
+            "临床验证"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "programbench-pro-20261221",
+          "title": "ProgramBench Pro 开放完整应用重建评测，测试八小时软件开发能力",
+          "summary": "研究团队提出含37个成熟应用、覆盖5类界面的 ProgramBench Pro。代理只能通过黑盒界面探索参考软件，在8小时内独立实现；评测同时检查前端行为和后端状态。11个模型的21种配置中，论文报告最佳得分69.1，并提供评测仓库和轨迹。",
+          "whyItMatters": "解读：评测从单个补丁或页面截图扩展到完整使用场景，有助于识别编程代理在长期规划、功能覆盖和自测上的实际缺口。",
+          "context": "近期精选补充。原文 v1 提交：2026-12-21 03:51:21 UTC。读取范围：arXiv 摘要、HTML 论文评测方法及实验结果、项目页与原仓库 README；未运行评测。属预印本，分数受该任务集、8小时预算与验证器设计限制。",
+          "url": "https://arxiv.org/abs/2612.33947",
+          "publisher": "arXiv / ProgramBench Pro 团队",
+          "publishedAt": "2026-12-21T03:51:21Z",
+          "retrievedAt": "2026-12-22T23:03:22Z",
+          "category": "opensource",
+          "tags": [
+            "编程代理",
+            "评测",
+            "开源工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "runyoung-funding-20261222",
+          "title": "RunYoung Tech 宣布早期融资累计超过3亿元人民币",
+          "summary": "脑机接口公司 RunYoung Tech 宣布早期融资合计超过3亿元人民币，公告标题列明蚂蚁集团领投。公司将方向定位为基于脑部生物因果机制的模型底座，并向合作方提供模型、因果数据与闭环控制能力。",
+          "whyItMatters": "解读：资金流向反映投资者对脑机接口上游建模能力的关注；合作与融资信息不能代替临床或商业效果证据。",
+          "context": "原文发布：2026-12-22。读取范围：公司经 PR Newswire 发布的公告可读标题、融资首段和公司介绍。金额为早期融资合计，未据此声称单轮融资3亿元；模型定位和应用范围属公司陈述，未独立验证。",
+          "url": "https://www.prnewswire.com/news-releases/runyoung-tech-closes-over-rmb-300-million-in-early-stage-funding-led-by-ant-group-as-chinas-bci-sector-shifts-from-decoding-signals-to-understanding-the-brain-302973500.html",
+          "publisher": "RunYoung Tech / PR Newswire",
+          "publishedAt": "2026-12-22",
+          "retrievedAt": "2026-12-22T23:02:11Z",
+          "category": "business",
+          "tags": [
+            "融资",
+            "脑机接口",
+            "AI for Science"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "simmof-paper-20261222",
+          "title": "SimMOF 用多代理连接自然语言需求与金属有机框架模拟",
+          "summary": "Nature Communications 发表 SimMOF，尝试将自然语言材料研究需求转为带依赖关系的计划，生成可执行输入、调度多个代理运行模拟，再按原始问题汇总分析。论文以代表性案例展示自动组织金属有机框架模拟流程的能力。",
+          "whyItMatters": "解读：让代理处理参数、工具衔接和输入准备，有望降低计算材料研究的操作门槛；真实科研仍须校核模拟假设和结果。",
+          "context": "原文发布：2026-12-22。读取范围：原论文摘要及出版元数据，未阅读完整方法、案例、补充材料，也未运行系统。这里仅概述作者报告的流程与案例，不断言已证明通用自主科研能力或已经开源。",
+          "url": "https://www.nature.com/articles/s41467-026-80768-2",
+          "publisher": "Nature Communications",
+          "publishedAt": "2026-12-22",
+          "retrievedAt": "2026-12-22T23:03:30Z",
+          "category": "research",
+          "tags": [
+            "材料科学",
+            "多代理",
+            "模拟"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "dalpha-seriesa-20261221",
+          "title": "DALPHA 获3500万美元 A 轮融资，投入人类行为预测模型",
+          "summary": "韩国企业 AI 公司 DALPHA 宣布完成3500万美元 A 轮融资，资金将用于扩充研究与工程团队、计算基础设施，以及开发预测人与社会对决策反应的 Social World Models。其设想面向定价、需求与营销等商业决策。",
+          "whyItMatters": "解读：这笔投资体现了生成式 AI 之外对行为模拟的商业兴趣；能否可靠预测真实决策效果，仍需要公开基准和实际部署验证。",
+          "context": "近期精选补充。公告发布：2026-12-21 08:00美国东部时间，即13:00 UTC。读取范围：公司博客与 PR Newswire 公告正文。融资与用途按公司公告整理；行为预测属于研发目标，不写成已经验证的通用能力。",
+          "url": "https://dalpha.so/blog/dalpha-seriesa-news",
+          "publisher": "DALPHA",
+          "publishedAt": "2026-12-21T13:00:00Z",
+          "retrievedAt": "2026-12-22T23:03:22Z",
+          "category": "business",
+          "tags": [
+            "融资",
+            "世界模型",
+            "企业AI"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "iris-cvd-dataset-20261222",
+          "title": "IRIS-CVD 发布印度眼底数据描述，支持视网膜 AI 数据研究",
+          "summary": "Scientific Data 发表 IRIS-CVD 数据描述，包含来自印度单一医院230名成年患者的500张非散瞳彩色眼底照片，配有视网膜特征标注和分割掩码，部分图像关联临床元数据。论文给出印度生物图像档案的研究数据编号。",
+          "whyItMatters": "解读：带人工标注的地区性数据可用于分析视网膜模型的泛化与偏差；它提供研究材料，并未证明模型已能可靠预测心血管疾病。",
+          "context": "原文发布：2026-12-22；数据采集为2024-01至2025-06。读取范围：摘要、技术验证、数据与代码可用性声明。数据位于 IBIA，编号 OPTHS_1000000049；未下载或复查样本。本文未提供模型分析代码，230人单中心样本亦限制外推。",
+          "url": "https://www.nature.com/articles/s41597-026-07778-z",
+          "publisher": "Scientific Data",
+          "publishedAt": "2026-12-22",
+          "retrievedAt": "2026-12-22T23:05:38Z",
+          "category": "research",
+          "tags": [
+            "研究数据",
+            "眼底影像",
+            "数据质量"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "nature-ai-science-norms-20261222",
+          "title": "Nature 社论呼吁前沿 AI 实验室遵守科研透明与署名规范",
+          "summary": "Nature 刊发社论，关注前沿 AI 实验室公布科学成果的方式。其公开可读部分提出：研究方法和目标应更透明，成果应给予相关知识与数据贡献者适当署名和认可，以便学术共同体参与、检验和继续研究。",
+          "whyItMatters": "解读：当 AI 参与科研，读者除了看结论，还需要方法披露和贡献归属；这是一项学术治理倡议，并非新出台的强制规则。",
+          "context": "原文发布：2026-12-22。读取范围：期刊原站公开可读的前四段及元数据，未访问订阅后内容。条目仅整理社论的规范性主张，不转述或验证文中提及的具体科研突破。",
+          "url": "https://www.nature.com/articles/d41586-026-03980-6",
+          "publisher": "Nature（社论）",
+          "publishedAt": "2026-12-22",
+          "retrievedAt": "2026-12-22T23:06:16Z",
+          "category": "community",
+          "tags": [
+            "科研规范",
+            "透明度",
+            "AI for Science"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-22T23:07:24.466Z"
+}
