@@ -183,7 +183,198 @@
           "importance": 3
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-22T11:05:14Z",
+      "searchCount": 40,
+      "collectionWindow": {
+        "start": "2026-12-19T11:01:28Z",
+        "end": "2026-12-22T11:05:14Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "minimax-eda-four-partners-20261222",
+          "title": "MiniMax 与四家国产 EDA 企业合作，把模型接入芯片设计验证",
+          "summary": "MiniMax 宣布与华大九天、概伦电子、鸿芯微纳及芯和半导体合作，分别探索设计智能体、模拟、数字设计和封装。公司还披露，M4 与国产工具完成了一项百万门级加速器从 RTL 到版图的设计流程，并在两种 FPGA 平台验证。",
+          "whyItMatters": "芯片设计需要同时满足功能、时序和工艺约束。把专业工具和硬件验证纳入流程，能更具体地衡量模型在哪些环节可以辅助工程师。",
+          "context": "MiniMax 于 2026 年 12 月 22 日发布。已读合作、评测和数字设计验证部分。验证属于发布方所述项目，FPGA 结果不代表芯片已经流片。",
+          "url": "https://www.minimax.cn/blog/eda-chip-design",
+          "publisher": "MiniMax",
+          "publishedAt": "2026-12-22",
+          "category": "business",
+          "tags": [
+            "中国",
+            "芯片设计",
+            "EDA"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-22T11:02:13Z"
+        },
+        {
+          "id": "sap-pigment-exclusive-talks-20261222",
+          "title": "SAP 与 Pigment 进入独家收购谈判，拟扩展企业规划平台",
+          "summary": "SAP 和 Pigment 宣布进入独家谈判，计划把后者的企业规划软件与 SAP 系统结合。拟议交易须履行员工代表机构咨询和监管审批等条件，满足条件时预计于2027年上半年交割。",
+          "whyItMatters": "企业规划要在财务、销售和供应链之间共用假设。把规划工具接入现有企业记录系统，是观察 AI 如何进入预算和调度流程的实例。",
+          "context": "SAP 于 2026 年 12 月 22 日发布联合消息。已读交易状态、交割条件及产品整合方向。公告未披露交易价格。",
+          "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+          "publisher": "SAP News Center",
+          "publishedAt": "2026-12-22",
+          "category": "business",
+          "tags": [
+            "并购",
+            "企业规划",
+            "企业软件"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-22T11:02:13Z"
+        },
+        {
+          "id": "china-telecom-ai-second-investment-20261222",
+          "title": "中电信人工智能公司完成第二轮增资，引入多家战略投资者",
+          "summary": "中国电信披露，旗下人工智能公司完成第二轮增资，由国调基金二期领投，引入国开金融、东方明珠等机构，老股东中车资本跟投。增资在保持央企控股的前提下扩大股东范围。",
+          "whyItMatters": "国产基础模型的投入涉及研发、部署和行业合作。新股东结构为观察星辰大模型如何进入行业场景提供了线索。",
+          "context": "中国电信集团官网于 2026 年 12 月 22 日发布。已读集团公告的投资方、控股安排和首轮背景，并核对人民财讯报道。公告未列明融资金额。",
+          "url": "https://www.chinatelecom.com.cn/ct/news/jtxw/170077.html",
+          "publisher": "中国电信",
+          "publishedAt": "2026-12-22",
+          "category": "business",
+          "tags": [
+            "中国",
+            "融资",
+            "星辰大模型"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-22T11:04:05Z"
+        },
+        {
+          "id": "reflection-beam2-base-licensed-applications-20261221",
+          "title": "Reflection 开放 Beam 2.0 Base 授权申请，权重拟于明年交付",
+          "summary": "Reflection 邀请具备内部模型训练团队的企业申请 Beam 2.0 Base 授权。该模型共8390亿参数、激活390亿参数。公司计划在完成安全审查、正式发布后向获批伙伴交付基础权重，用于定制后训练。",
+          "whyItMatters": "直接取得基础权重会影响团队能否在自有环境中控制数据与后训练。申请资格、许可和实际交付时间是这项开放安排的关键。",
+          "context": "Reflection 于 2026 年 12 月 21 日发文。已读申请资格、专有许可和权重交付条件。当前开放的是申请，权重交付计划为2027年初。",
+          "url": "https://reflection.ai/blog/beam2-base-access",
+          "publisher": "Reflection AI",
+          "publishedAt": "2026-12-21",
+          "category": "product",
+          "tags": [
+            "基础模型",
+            "定制后训练",
+            "授权访问"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-22T11:02:13Z"
+        },
+        {
+          "id": "aws-agentcore-human-judge-calibration-20261221",
+          "title": "AWS 发布 AgentCore 评审校准示例，用专家标注检查模型评分",
+          "summary": "AWS 以保险理赔助手为例，从已有会话生成评估场景，由领域专家分别标注预期业务结果与实际表现，再比较候选评分模型。示例还用留出的场景核验规则修改，并对数据集与评分器保存版本。",
+          "whyItMatters": "自动评分只有和领域判断相符，才适合跟踪智能体迭代。把实际会话、专家判断和留出验证串起来，给团队提供了可以复用的评估流程。",
+          "context": "AWS 于 2026 年 12 月 21 日发表。已读数据集生成、专家打分、版本化和留出验证步骤。发布内容为操作示例，所用数据集生成功能此前已进入公开预览。",
+          "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+          "publisher": "AWS Machine Learning Blog",
+          "publishedAt": "2026-12-21",
+          "category": "product",
+          "tags": [
+            "智能体评估",
+            "人工评审",
+            "可复现流程"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-22T11:03:03Z"
+        },
+        {
+          "id": "smat-smt-agent-team-arxiv-2612-34628",
+          "title": "研究让智能体团队自行分工，约三小时从空仓库构建 SMT 求解器",
+          "summary": "华中科技大学、微软亚洲研究院和复旦大学团队提出 SMAT，让成员根据进展自行调整分工和团队规模。在一次从空仓库构建 SMT 求解器的实验中，团队峰值为147个活跃智能体，用时约三小时。作者用同一机器、输入和时限，与参赛求解器进行本地对照。",
+          "whyItMatters": "专业软件的复杂任务可以检验动态分工是否奏效。研究把组织方式、成本和基准条件列出来，便于评估并行收益。",
+          "context": "arXiv v1 于 2026 年 12 月 21 日 12:11:29 UTC 提交。已读摘要、实验方法与求解器案例。结论来自预印本的本地评测。",
+          "url": "https://arxiv.org/abs/2612.34628",
+          "publisher": "华中科技大学、微软亚洲研究院、复旦大学 / arXiv",
+          "publishedAt": "2026-12-21T12:11:29Z",
+          "category": "research",
+          "tags": [
+            "中国",
+            "多智能体",
+            "形式化工具"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-22T11:03:16Z"
+        },
+        {
+          "id": "cosit-robot-trial-record-arxiv-2612-34071",
+          "title": "CoSiT 用仿真试错记录辅助真机，同一策略在四项任务中减少动作段",
+          "summary": "CoSiT 从真实观测构造仿真场景，模拟机器人与物体的交互，再把试错记录提供给真机策略。作者报告，在四项任务的同一固定策略对照中，使用记录后动作段总数减少62.0%，主动执行时间减少39.7%。",
+          "whyItMatters": "先在仿真中积累试错记录，有望减少机械臂实测的时间和磨损。固定策略的对照能帮助区分记录的作用。",
+          "context": "近期精选补充。arXiv v1 于 2026 年 12 月 21 日 05:38:17 UTC 提交。已读预印本摘要、版本记录与作者项目页。两个比例为四项真机任务的合计结果。",
+          "url": "https://arxiv.org/abs/2612.34071",
+          "publisher": "CoSiT 作者 / arXiv",
+          "publishedAt": "2026-12-21T05:38:17Z",
+          "category": "research",
+          "tags": [
+            "机器人",
+            "仿真",
+            "操作评测"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-22T11:04:05Z"
+        },
+        {
+          "id": "fusemap-mouse-brain-atlases-20261221",
+          "title": "FuseMap 整合七套小鼠脑图谱，统一空间基因表达坐标",
+          "summary": "FuseMap 用自监督学习整合七套小鼠脑空间图谱，包含约1860万个细胞或测量点，覆盖434个切片。框架学习基因、细胞和位置的联合表示，可对齐细胞类型和脑区注释，并把新数据映射到共同坐标。",
+          "whyItMatters": "不同实验平台的检测范围与空间分辨率不同。统一表示便于比较已有图谱，公开代码和冻结分析档案可用于检查整合结果。",
+          "context": "Nature Methods 于 2026 年 12 月 21 日在线发表。已读期刊摘要、数据和代码可用性，以及项目文档。统计量来自论文纳入的七套小鼠脑图谱。",
+          "url": "https://www.nature.com/articles/s41592-026-03322-4",
+          "publisher": "Nature Methods",
+          "publishedAt": "2026-12-21",
+          "category": "research",
+          "tags": [
+            "脑图谱",
+            "空间转录组",
+            "开放代码"
+          ],
+          "importance": 4,
+          "retrievedAt": "2026-12-22T11:03:39Z"
+        },
+        {
+          "id": "caris-clinical-research-workflows-20261221",
+          "title": "CARIS 用人机协作流程组织临床数据研究，测试三类预测任务",
+          "summary": "CARIS 将研究方案、队列构建、模型训练和报告整理交给不同工具协同完成，原始患者数据留在机构端。作者在三个数据集上各做三次独立实验，覆盖重症监护再入院、术后急性肾损伤及合成数据上的糖尿病进展预测。",
+          "whyItMatters": "把原始数据访问限制在机构侧，并保留研究方案和人审环节，有助于检验哪些步骤可辅助执行、哪些仍须专业判断。",
+          "context": "Scientific Reports 于 2026 年 12 月 21 日在线发表已接收版本。已读摘要、数据集、实验设计和代码可用性。合成数据结果与真实队列结果适用范围不同。",
+          "url": "https://www.nature.com/articles/s41598-026-84877-2",
+          "publisher": "Scientific Reports",
+          "publishedAt": "2026-12-21",
+          "category": "research",
+          "tags": [
+            "临床研究",
+            "人机协作",
+            "可复现"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-22T11:04:05Z"
+        },
+        {
+          "id": "political-ranking-data-replication-20261222",
+          "title": "Scientific Data 发布52套排序数据，支持偏好模型与研究复现",
+          "summary": "研究团队整理了来自27项研究的52套排序数据，覆盖2005至2025年发表的文献，并用四项案例演示关键结果的复现。数据与构建脚本分别公开，可用于测试模型处理排序与偏好记录的表现。",
+          "whyItMatters": "真实排序记录中，候选集合、问题设计和记录方式往往不同。统一整理这些差异，让评估可以覆盖更多真实情境。",
+          "context": "Scientific Data 于 2026 年 12 月 22 日在线发表。已读摘要、复现概述及数据与代码可用性。条目来自作者选择的文献范围。",
+          "url": "https://www.nature.com/articles/s41597-026-08892-8",
+          "publisher": "Scientific Data",
+          "publishedAt": "2026-12-22",
+          "category": "research",
+          "tags": [
+            "开放数据",
+            "排序建模",
+            "社会科学"
+          ],
+          "importance": 3,
+          "retrievedAt": "2026-12-22T11:02:43.454030Z"
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-21T23:04:27.363Z"
+  "updatedAt": "2026-12-22T11:05:15.397Z"
 }
