@@ -3,7 +3,7 @@
   "date": "2026-12-23",
   "editions": {
     "morning": {
-      "publishedAt": "2026-12-22T23:07:24Z",
+      "publishedAt": "2026-12-22T23:09:06Z",
       "searchCount": 48,
       "collectionWindow": {
         "start": "2026-12-19T23:07:24Z",
@@ -52,7 +52,7 @@
           "title": "Cellpose4 论文正式发表：将 SAM 与 DINO 预训练骨干用于生物图像分割",
           "summary": "Nature Methods 发表 Cellpose4 研究，将 SAM v1 和 DINO v3 的预训练骨干接入 Cellpose 分割框架。作者报告其在所测图像类别迁移与多种成像扰动下具有较强鲁棒性，并提供代码、GUI 与在线试用入口。",
           "whyItMatters": "解读：已有 Cellpose 工作流的实验室可据此评估迁移和微调方案；研究价值在于跨成像条件验证，而非仅增加模型参数。",
-          "context": "原文发布：2026-12-22。读取范围：原论文摘要、讨论节选、代码与数据可用性声明，并查看原仓库 README；未复现。这里报道正式论文发表，工具此前已有版本，不能写成当日首次开源。表现仅适用于论文所测数据。",
+          "context": "原文发布：2026-12-22。读取范围：原论文摘要、讨论节选、代码与数据可用性声明，并查看原仓库 README；未复现。这里报道正式论文发表，工具此前已有版本，不能写成当日首次开源。表现仅适用于论文所测数据。 论文所列原仓库：https://github.com/MouseLand/cellpose 。",
           "url": "https://www.nature.com/articles/s41592-026-03283-8",
           "publisher": "Nature Methods",
           "publishedAt": "2026-12-22",
@@ -88,7 +88,7 @@
           "title": "ProgramBench Pro 开放完整应用重建评测，测试八小时软件开发能力",
           "summary": "研究团队提出含37个成熟应用、覆盖5类界面的 ProgramBench Pro。代理只能通过黑盒界面探索参考软件，在8小时内独立实现；评测同时检查前端行为和后端状态。11个模型的21种配置中，论文报告最佳得分69.1，并提供评测仓库和轨迹。",
           "whyItMatters": "解读：评测从单个补丁或页面截图扩展到完整使用场景，有助于识别编程代理在长期规划、功能覆盖和自测上的实际缺口。",
-          "context": "近期精选补充。原文 v1 提交：2026-12-21 03:51:21 UTC。读取范围：arXiv 摘要、HTML 论文评测方法及实验结果、项目页与原仓库 README；未运行评测。属预印本，分数受该任务集、8小时预算与验证器设计限制。",
+          "context": "近期精选补充。原文 v1 提交：2026-12-21 03:51:21 UTC。读取范围：arXiv 摘要、HTML 论文评测方法及实验结果、项目页与原仓库 README；未运行评测。属预印本，分数受该任务集、8小时预算与验证器设计限制。 已查看原仓库：https://github.com/Einsia/ProgramBench-Pro 。",
           "url": "https://arxiv.org/abs/2612.33947",
           "publisher": "arXiv / ProgramBench Pro 团队",
           "publishedAt": "2026-12-21T03:51:21Z",
@@ -194,5 +194,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-22T23:07:24.466Z"
+  "updatedAt": "2026-12-22T23:09:06.965Z"
 }
