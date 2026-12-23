@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-24",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-23T23:09:13Z",
+      "searchCount": 36,
+      "collectionWindow": {
+        "start": "2026-12-20T23:09:13Z",
+        "end": "2026-12-23T23:09:13Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "minicpm-o55-api-20261223",
+          "title": "MiniCPM-o 5.5 开放 API，在持续语音和视频交互中调用工具",
+          "summary": "OpenBMB 原仓库宣布发布 MiniCPM-o 5.5 API。模型采用350亿总参数、约30亿激活参数的 MoE 架构，支持一边接收音视频、一边回应及调用工具，并提供官方体验平台和接入文档。",
+          "whyItMatters": "解读：连续感知与工具操作结合，有利于开发实时助手；API 已开放与模型权重是否开放应分别判断。",
+          "context": "原文发布：2026-12-23。读取范围：OpenBMB 原仓库 README 新闻及模型介绍；未调用付费 API 或运行模型。能力与端侧优化来自团队自述，未独立验证；不将 API 发布写成权重已经开源。",
+          "url": "https://github.com/OpenBMB/MiniCPM-o",
+          "publisher": "OpenBMB / 面壁智能",
+          "publishedAt": "2026-12-23",
+          "retrievedAt": "2026-12-23T23:06:17Z",
+          "category": "product",
+          "tags": [
+            "全双工",
+            "多模态",
+            "工具调用"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "sensenova-decision4b-20261222",
+          "title": "SenseNova Decision 4B 开放权重与代码，直接输出决策和定位结果",
+          "summary": "商汤原仓库公开40亿参数的多模态决策模型，支持文本、图像和视频输入，提供选项概率、评分、图像框与视频时间区间等结构化输出，最长上下文为256K token。仓库包含推理、HTTP 服务和界面示例。",
+          "whyItMatters": "解读：专用决策模型为分类、工具选择和视觉定位提供可本地评估的方案；概率输出仍需在实际业务数据上检查校准。",
+          "context": "近期精选补充。原仓库 News 标示发布：2026-12-22，部分媒体报道为12月23日。读取范围：README 功能、部署、评测与许可表。自有推理代码及权重标为 Apache 2.0，第三方组件遵循原许可；未下载运行，不将计划中的量化版本写成已验证可用。",
+          "url": "https://github.com/OpenSenseNova/SenseNova-Decision",
+          "publisher": "商汤 / OpenSenseNova",
+          "publishedAt": "2026-12-22",
+          "retrievedAt": "2026-12-23T23:05:58Z",
+          "category": "opensource",
+          "tags": [
+            "决策模型",
+            "视觉定位",
+            "开放权重"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "mistral-discovery-20261222",
+          "title": "Mistral 成立 Discovery 科研团队，承诺开放方法和研究工具",
+          "summary": "Mistral 宣布组建 Discovery 团队，聚合领域科学家、AI 研究者和工程师。团队已运作数月，目前约12名科学家，方向包括物理模拟和科研工具，并计划通过开放方法、数据与模型支持外部研究者复现和扩展。",
+          "whyItMatters": "解读：科研合作与工具开放的结合值得关注；实际价值仍取决于后续可获取的研究资源和独立复现。",
+          "context": "近期精选补充。原文发布：2026-12-22。读取范围：官方公告正文的团队、物理模拟、开放原则与合作说明；未审读所链接论文或验证性能。此条报道团队与开放承诺，不把全部计划写成已经交付。",
+          "url": "https://mistral.ai/news/mistral-discovery/",
+          "publisher": "Mistral AI",
+          "publishedAt": "2026-12-22",
+          "retrievedAt": "2026-12-23T23:05:58Z",
+          "category": "research",
+          "tags": [
+            "AI for Science",
+            "开放科学",
+            "科研合作"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "openai-safety-case-update-20261222",
+          "title": "OpenAI 披露推理研究任务须由获批安全论证覆盖",
+          "summary": "OpenAI 更新安全论证实践，称所有涉及推理的研究任务运行前，都必须受到已批准的 safety case 覆盖，并由 Control Room 自动执行。论证围绕模型对齐、工作负载边界与监测证据，超出现有范围的工作需修订或新建审批。",
+          "whyItMatters": "解读：将审查结论落实到研究基础设施，提供了可参考的运行治理机制；有审批流程并不等于风险已被消除。",
+          "context": "近期精选补充。原文发布：2026-12-22。读取范围：官方公告安全论证与日常研究工作负载部分；未审读所附删节技术案例。该要求属于 OpenAI 内部制度，不是外部法律或跨行业标准。",
+          "url": "https://openai.com/index/openai-safety-cases-update/",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-22",
+          "retrievedAt": "2026-12-23T23:07:00Z",
+          "category": "community",
+          "tags": [
+            "AI安全",
+            "研究治理",
+            "安全论证"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "us-si-force-existing-law-20261222",
+          "title": "白宫 AI 工作组备忘录要求联邦机构协调运用现有法律",
+          "summary": "白宫公开的 Super Intelligence Force 备忘录要求联邦机构利用既有刑事、民事及监管权限应对 AI 相关违法行为，并协调执法与信息共享。文件强调，开发者和使用者在满足法定要件时仍需对违法行为负责。",
+          "whyItMatters": "解读：政策焦点落在现有执法工具及机构协作，AI 部署者不能仅以工具自主行动为由忽略责任。",
+          "context": "近期精选补充。公开披露日期：2026-12-22；PDF 本身未标签发日期。读取范围：政府原始18页 PDF 的前两页原则、责任与协调条款，并查看末尾 CISA 条款；未逐项审查全部法条。以12月22日 Nextgov 原文交叉核验披露日期；不将备忘录表述为新通过的法律。",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf",
+          "publisher": "白宫 Super Intelligence Force",
+          "publishedAt": "2026-12-22",
+          "retrievedAt": "2026-12-23T23:07:42Z",
+          "category": "policy",
+          "tags": [
+            "监管",
+            "执法协调",
+            "开发者责任"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "hallucinated-citations-nature-20261223",
+          "title": "Nature 研究估计2025年论文中出现逾10万条虚构引用",
+          "summary": "研究分析 arXiv、bioRxiv、SSRN 和 PubMed Central 四类语料、合计550万篇论文，报告不存在文献的引用在大模型广泛使用后明显增加，估计2025年超过10万条。作者发现现有筛查、审稿与编辑流程仅过滤其中一部分。",
+          "whyItMatters": "解读：文献核对需要回到真实出处；团队公开统计复现资源，为评估科研写作中的引用可靠性提供基础。",
+          "context": "原文发布：2026-12-23。读取范围：原论文摘要、代码与数据可用性声明；未审读完整统计方法、补充材料或运行分析。10万为作者估计；时间及语言特征关联不证明每条错误都由 AI 造成。主要数据与代码： https://zenodo.org/records/24733015 ，被拒预印本原始数据因隐私受限。",
+          "url": "https://www.nature.com/articles/s41586-026-11457-9",
+          "publisher": "Nature",
+          "publishedAt": "2026-12-23",
+          "retrievedAt": "2026-12-23T23:07:05Z",
+          "category": "research",
+          "tags": [
+            "引用核验",
+            "科研诚信",
+            "可复现研究"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "hy-world3-report-20261221",
+          "title": "Hy World 3 技术报告连接场景生成、三维重建与代理编辑",
+          "summary": "腾讯 HyWorld 团队介绍 Hy World 3，以生成器、重建器和组合器连接全景及新视角生成、三维空间表示和场景编辑。组合器利用编程代理分解重建场景并整合网格资产，服务交互探索和后续仿真。",
+          "whyItMatters": "解读：显式三维表示与编辑链路有助于将生成内容转为可继续加工的场景；展示效果仍需与几何精度及使用限制一起评估。",
+          "context": "近期精选补充。原论文 v1 提交：2026-12-21 12:07:35 UTC。读取范围：arXiv 摘要、HTML 引言与框架概述；未审读完整评测或复现，属预印本。报告日期早于后续产品报道；不把项目展示或未来代码开放承诺等同于已完整开源。",
+          "url": "https://arxiv.org/abs/2612.34622",
+          "publisher": "腾讯 HyWorld 团队 / arXiv",
+          "publishedAt": "2026-12-21T12:07:35Z",
+          "retrievedAt": "2026-12-23T23:07:27Z",
+          "category": "research",
+          "tags": [
+            "三维生成",
+            "世界模型",
+            "场景编辑"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "crystallographic-copilots-20261223",
+          "title": "晶体学研究让大模型提出假设，由专用软件完成数值计算",
+          "summary": "Nature Communications 发表研究，以粉末衍射分析展示大模型辅助晶体学任务。团队将假设生成和评估交给大模型，把数值运算交给既有晶体学软件，并报告通过该代理流程确定此前未知的晶体结构。",
+          "whyItMatters": "解读：把概率性推理与确定性计算分工，比让语言模型直接承担数值结论更便于核查，也给科研代理设计提供案例。",
+          "context": "原文发布：2026-12-23，为已接受、仍待进一步编辑的早期论文版本。读取范围：摘要、讨论节选及数据声明；未复现实验。讨论承认跨会话结果不稳定、部分索引失败且较传统软件慢；数据按声明向通讯作者申请，不称为完整开放复现包。",
+          "url": "https://www.nature.com/articles/s41467-026-81391-x",
+          "publisher": "Nature Communications",
+          "publishedAt": "2026-12-23",
+          "retrievedAt": "2026-12-23T23:07:07Z",
+          "category": "research",
+          "tags": [
+            "晶体学",
+            "科研代理",
+            "数值验证"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "flare-metabolite-20261222",
+          "title": "FLARE 对齐谱峰与分子局部结构，为代谢物注释提供可解释匹配",
+          "summary": "Nature Machine Intelligence 发表 FLARE，在串联质谱与分子表示间学习细粒度对应关系，而非仅比较整体嵌入。作者在 MassSpecGym 等任务上报告结果，并提供谱峰到原子节点对应的可视化、模型训练和加载资源。",
+          "whyItMatters": "解读：局部对应有助于研究者检查候选匹配依据，公开资源也便于继续评估其在不同质谱条件下的适用性。",
+          "context": "近期精选补充。原文发布：2026-12-22。读取范围：论文摘要及代码、数据可用性声明；未审读全部方法或复现，未将基准结果外推到所有样本。声明所列资源： https://huggingface.co/spaces/HassounLab/FLARE ，代码与中间数据归档 DOI：10.5281/zenodo.23551165。",
+          "url": "https://www.nature.com/articles/s42256-026-01366-x",
+          "publisher": "Nature Machine Intelligence",
+          "publishedAt": "2026-12-22",
+          "retrievedAt": "2026-12-23T23:07:27Z",
+          "category": "research",
+          "tags": [
+            "质谱",
+            "代谢组学",
+            "可解释模型"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "bionit-robotics-funding-20261223",
+          "title": "BionIT Labs 获670万欧元融资，拟将仿生手技术扩展到机器人",
+          "summary": "SiliconANGLE 报道，意大利 BionIT Labs 获得670万欧元融资，属于其 A 轮融资安排，资金用于机器人方向及下一代假肢。公司计划将现有仿生手经验转向机器人零部件，并推进国际业务。",
+          "whyItMatters": "解读：从人体辅助设备进入机器人部件市场，为灵巧操作提供另一条商业化路线；计划中的机器人应用仍需实际部署验证。",
+          "context": "原文报道日期：2026-12-23，页面标注更新于美国东部12:15。读取范围：SiliconANGLE 新闻正文，并查看 BionIT 官方产品页核对仿生手与模式识别产品定位。融资按媒体所引公司信息整理；不将资金、未来展示安排或已有医疗产品证明写成机器人应用已获验证。",
+          "url": "https://siliconangle.com/2026/12/23/italian-startup-bionit-raises-7-2m-to-adapt-its-bionic-hands-for-robotics/",
+          "publisher": "SiliconANGLE",
+          "publishedAt": "2026-12-23",
+          "retrievedAt": "2026-12-23T23:07:00Z",
+          "category": "business",
+          "tags": [
+            "融资",
+            "仿生手",
+            "机器人"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-23T23:09:13.972Z"
+}
