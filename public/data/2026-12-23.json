@@ -192,7 +192,198 @@
           "importance": 3
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-23T11:08:16Z",
+      "searchCount": 49,
+      "collectionWindow": {
+        "start": "2026-12-20T11:02:09Z",
+        "end": "2026-12-23T11:08:16Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "zdtaichu-51-4b-open-stack",
+          "title": "紫东太初开源4B具身模型、训练代码与机器人仿真评测栈",
+          "summary": "ZDTaichu5.1-4B 将图像、视频与文字转为任务推理及机器人控制代码。官方同时提供通用权重、SFT/RL训练流程和四套仿真评测接口；其启用VLA工具的自测中，LIBERO-PRO与RoboTwin 2.0成功率分别为85%和64%。",
+          "whyItMatters": "权重、轨迹和评测接口同时公开，方便研究者检验小模型的长程操作与失败恢复能力。",
+          "context": "近期精选补充：原仓库首个发布提交时间为2026-12-20 15:33:49 UTC。已读官方中英文README及技术页的架构、评测、发布资产和许可部分。数据集为CC-BY-NC-4.0；真机脚本仍待发布，RoboDojo专项权重未开放，仿真成绩不能代替真机泛化验证。",
+          "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B/blob/1bba98b1bf19a746be181d2bf07526f4480403b7/README_CN.md",
+          "publisher": "紫东太初 Taichu-AI",
+          "publishedAt": "2026-12-20T15:33:49Z",
+          "retrievedAt": "2026-12-23T11:06:33Z",
+          "category": "opensource",
+          "tags": [
+            "国产开源",
+            "具身智能",
+            "可复现工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "itcsd-pediatric-multimodal-dataset",
+          "title": "浙大儿童医院团队发布脊髓栓系多模态数据描述，覆盖735名儿童",
+          "summary": "iTCSD 整合手术确诊儿童的术前MRI、终丝病理切片、影像组学和临床信息。论文列出Figshare数据与预处理代码入口；质量控制排除27名患者的严重运动伪影后，708名患者的三维MRI重建通过检查。",
+          "whyItMatters": "把影像、病理与临床记录对应起来，可为多模态融合研究提供更完整的对照材料。",
+          "context": "原文2026-12-23发表于Scientific Data，为已接受论文的提前公开版。已读HTML摘要、背景、数据记录、技术验证及数据/代码可用性部分；未下载患者数据或运行代码。735是入组规模，不能与质控后708例混用；数据描述不等于模型已获临床诊断验证。",
+          "url": "https://www.nature.com/articles/s41597-026-09137-4",
+          "publisher": "Scientific Data／浙江大学医学院附属儿童医院团队",
+          "publishedAt": "2026-12-23",
+          "retrievedAt": "2026-12-23T11:03:51Z",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "医学数据",
+            "多模态"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "chatgpt-financial-services-screeners-search",
+          "title": "ChatGPT金融服务版加入公司筛选与新金融搜索索引",
+          "summary": "OpenAI 更新金融服务版，加入Company Screeners，并扩充LSEG一致预期和Grata私营公司数据。新的搜索索引会预先处理金融文件，以改善跨报告、脚注的信息检索；工具还支持从财报转录文本跳到录音对应位置。",
+          "whyItMatters": "新增能力覆盖筛选、查证和追溯原始披露，比单独更换底层模型更直接影响金融研究流程。",
+          "context": "官方原文发布于2026-12-22。已读公告正文的搜索、工具、数据及访问控制部分；未试用企业产品。服务面向获准接入的金融机构，部分数据依赖现有订阅和权限；本条记录业务工具更新，未把本月早些时候的GPT-6.3 Astra发布当作新事件。",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-22",
+          "retrievedAt": "2026-12-23T11:03:39Z",
+          "category": "product",
+          "tags": [
+            "企业AI",
+            "金融研究",
+            "信息检索"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "devin-mobile-ios-public-launch",
+          "title": "Devin上线iPhone与iPad入口，可查看进度并审核云端任务",
+          "summary": "Cognition 的移动应用可发起Devin会话，接收需要人工决定的通知，并在应用内查看与合并PR；支持语音交互。执行任务的计算环境仍在云端，因此离开手机应用后，会话可继续运行。",
+          "whyItMatters": "移动端把任务发起、人工介入和代码审核串起来，适合查看远程任务进展，也使审批边界更值得明确设计。",
+          "context": "上线消息日期为2026-12-22，官方产品页未标发布日期，日期以当日TechCrunch报道及App Store初版记录交叉确认。已读Devin Mobile功能页和App Store开发者描述、版本记录；未安装或实测。页面中的示例项目与测试通过记录属于产品演示。",
+          "url": "https://devin.ai/mobile",
+          "publisher": "Cognition",
+          "publishedAt": "2026-12-22",
+          "retrievedAt": "2026-12-23T11:06:39Z",
+          "category": "product",
+          "tags": [
+            "编程智能体",
+            "移动应用",
+            "云端开发"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "halo-hybrid-block-diffusion-9b",
+          "title": "HALO研究把混合注意力语言模型改造为块扩散生成",
+          "summary": "HALO 针对注意力与Gated DeltaNet混合骨干，引入块内双向计算和独立草稿记忆，尝试并行生成多个token，同时保留紧凑的长上下文缓存。论文用Qwen3.5-9B做监督微调，并报告在所选推理、科学及代码基准上优于数据量匹配的自回归基线。",
+          "whyItMatters": "研究把缓存效率和生成并行度放在同一框架下处理，为降低长文本推理开销提供了可检验的技术方向。",
+          "context": "近期精选补充：预印本v1于2026-12-20 13:07:15 UTC提交。已读arXiv摘要、HTML方法概述与局限部分，未运行模型；尚未经同行评审。实验限于9B骨干的监督微调，目前使用32-token固定块及不可回改的提交机制，作者比较结果不能外推为所有任务均更快更准。",
+          "url": "https://arxiv.org/abs/2612.33231",
+          "publisher": "HALO研究团队／arXiv",
+          "publishedAt": "2026-12-20T13:07:15Z",
+          "retrievedAt": "2026-12-23T11:06:39Z",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "扩散语言模型",
+            "推理效率"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "mistral-voxtral-31-public-preview",
+          "title": "Voxtral 3.1开放预览，新增粤语及多候选语言转录控制",
+          "summary": "Mistral 将四款Voxtral 3.1语音模型放入API与AI Studio公开预览。转录新增粤语、2至5种候选语言约束和说话人参考，API长音频文件上限升至2GB；文本转语音扩展到39种语言，并支持更多实时表达控制。",
+          "whyItMatters": "粤语、混合语言和说话人识别属于实际语音工作流中的难点，接口变化也有助于处理长录音。",
+          "context": "近期精选补充：官方发布说明路径及模型生命周期表均对应2026-12-21。已读发布说明的四模型列表、变更项，并核对官方生命周期表；未调用API或测试音频。这是托管服务预览，本文不推定开放模型权重，也不把厂商低延迟描述作为本站实测。",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+          "publisher": "Mistral AI",
+          "publishedAt": "2026-12-21",
+          "retrievedAt": "2026-12-23T11:06:39Z",
+          "category": "product",
+          "tags": [
+            "语音AI",
+            "粤语",
+            "开发者工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "claude-3d-builds-beta",
+          "title": "Claude 3D Builds开启测试，支持模型编辑、仿真和制造文件导出",
+          "summary": "Anthropic 推出独立的3D Builds制品类型，可从描述、图片、草图或CAD文件生成三维设计，再调整尺寸、查看剖面，并导出STL、3MF或STEP。功能以beta形式向Pro、Max和Ultra用户开放，覆盖网页、桌面与移动端。",
+          "whyItMatters": "从聊天延伸到可修改、可导出的设计文件，有助于把概念草图推进到制作准备阶段。",
+          "context": "近期精选补充：官方功能公告发布于2026-12-21。已读该公告及帮助文档的编辑、仿真、导出、使用量和限制部分；未实测。应力测试仅是估算，按单个零件检查，不涵盖接头、倾覆或突发冲击。本条记录单独发布的设计工具，此前已收录的5.6模型上线不再重复介绍。",
+          "url": "https://claude.com/changelog/design-3d-parts-in-claude",
+          "publisher": "Anthropic",
+          "publishedAt": "2026-12-21",
+          "retrievedAt": "2026-12-23T11:06:39Z",
+          "category": "product",
+          "tags": [
+            "三维设计",
+            "CAD",
+            "3D打印"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "mujin-series-d-extension-168m",
+          "title": "Mujin获得1.68亿美元追加融资，其中9800万美元为债务",
+          "summary": "Mujin 宣布D轮追加融资合计1.68亿美元，由7000万美元股权与9800万美元债务构成。公司计划推进MujinOS、机器人应用及全球工厂仓储自动化，以统一数字孪生平台协调机器人与工业设备。",
+          "whyItMatters": "资金结构区分了股权投入与债务扩张，也显示工业AI的投入正延伸到跨设备、整座设施的协同。",
+          "context": "官方公告发布于2026-12-22。已读融资金额、投资者、资金用途和公司介绍正文；未独立审计融资或测试MujinOS。1.68亿美元不能全部称作股权融资，生产率与降本表述为公司目标。",
+          "url": "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation",
+          "publisher": "Mujin",
+          "publishedAt": "2026-12-22",
+          "retrievedAt": "2026-12-23T11:05:09Z",
+          "category": "business",
+          "tags": [
+            "工业AI",
+            "机器人",
+            "融资"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "earendil-seed-pi-roam-alpha",
+          "title": "Earendil披露2500万美元种子轮，同期发布Pi Roam公开alpha",
+          "summary": "投资方Balderton宣布与USV、Accel参与Earendil的2500万美元种子轮。公告称，Pi代理运行框架背后的公司同时发布Pi Roam公开alpha，用于构建、分享和运行个人或团队的智能体应用。",
+          "whyItMatters": "资金投入与开放代理基础设施结合，值得观察其能否让应用开发和运行更易于由用户控制。",
+          "context": "近期精选补充：投资方公告发布于2026-12-21。已读Balderton公告正文，金额、参与方及alpha状态均按其披露；未运行Pi Roam或审核代码与许可，不能把投资方的开源定位当作本站完成的许可证审计。",
+          "url": "https://www.balderton.com/news/earendil-raises-25m-in-seed-funding-to-give-people-more-agency-over-ai/",
+          "publisher": "Balderton Capital",
+          "publishedAt": "2026-12-21",
+          "retrievedAt": "2026-12-23T11:06:33Z",
+          "category": "business",
+          "tags": [
+            "智能体",
+            "开发基础设施",
+            "融资"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "planetary-computer-vision-perspective",
+          "title": "行星科学观点论文提出跨星球测试与更完整的视觉评测",
+          "summary": "Nature Communications 的Perspective梳理计算机视觉如何分析探测任务的图像，并指出训练标签、跨传感器迁移和评价指标仍限制可靠性。作者建议加强分布外测试，例如用其他天体数据检查在月球图像上训练的探测器。",
+          "whyItMatters": "对AI辅助科学发现而言，模型识别结果能否迁移、如何报告误差，比单一准确率排名更重要。",
+          "context": "原文2026-12-22发表。已读HTML摘要、正文挑战讨论、跨域测试建议及数据可用性说明；未逐篇复核其引用研究或重算统计。这是观点与文献梳理，不能写成新模型发布或已确认的行星发现。",
+          "url": "https://www.nature.com/articles/s41467-026-80542-4",
+          "publisher": "Nature Communications",
+          "publishedAt": "2026-12-22",
+          "retrievedAt": "2026-12-23T11:03:51Z",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "行星科学",
+            "评测方法"
+          ],
+          "importance": 3
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-22T23:09:06.965Z"
+  "updatedAt": "2026-12-23T11:08:54.762Z"
 }
