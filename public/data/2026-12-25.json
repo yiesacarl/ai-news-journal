@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-25",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-24T23:03:48Z",
+      "searchCount": 44,
+      "collectionWindow": {
+        "start": "2026-12-21T23:03:48Z",
+        "end": "2026-12-24T23:03:48Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "hy41-flash-weights-20261224",
+          "title": "腾讯开放 Hy4.1 flash 与 INT4 权重，支持百万上下文",
+          "summary": "腾讯公开 Hy4.1 flash 原仓库及权重入口。模型接受文本和图像、输出文本，支持百万 token 上下文；官方按含 Engram 的口径介绍约2200亿总参数、每 token 约120亿激活参数，并给出 vLLM、SGLang 部署方案。",
+          "whyItMatters": "解读：权重与部署配套方便开发者自行评估办公、前端与电脑操作任务；激活参数较小不等于完整模型存储和部署需求很低。",
+          "context": "原始发布：2026-12-24。读取范围：腾讯原仓库 README 的模型规格、新闻、部署、评测及许可说明。模型采用 Tencent Hy License，不能等同于无条件宽松许可；未下载运行，性能属于厂商报告。",
+          "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+          "publisher": "腾讯 Hy 团队",
+          "publishedAt": "2026-12-24",
+          "retrievedAt": "2026-12-24T23:02:25Z",
+          "category": "opensource",
+          "tags": [
+            "开放权重",
+            "多模态",
+            "长上下文"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "google-nmr-elucidation-20261223",
+          "title": "Google 用化学规则与多代理核验分子结构，报告20题中首选命中19题",
+          "summary": "Google Research 介绍结合化学规则、三维模拟与多代理协作的核磁共振结构解析系统。在20个精选 NMRBank 问题中，团队报告首选精确匹配19题，前三候选覆盖20题；结果用于生成可核查的结构候选。",
+          "whyItMatters": "解读：将候选结构、模拟谱图与批判性核验连接起来，有助于减少未经验证的直接猜测；小规模精选测试仍需要更广泛实验检验。",
+          "context": "近期精选补充。原文发布：2026-12-23。读取范围：官方博客方法、评测与复现说明；未审读完整附属技术报告或运行系统。20题中18题来自 NMRGym 留出集，一半特意选自单代理较难的问题、一半从剩余问题抽样，不能外推为任意化合物95%准确率。",
+          "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+          "publisher": "Google Research",
+          "publishedAt": "2026-12-23",
+          "retrievedAt": "2026-12-24T23:02:10Z",
+          "category": "research",
+          "tags": [
+            "AI for Science",
+            "核磁共振",
+            "结果核验"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "websitebench-20261223",
+          "title": "WebsiteBench 以70个完整网站测试编程代理的交互重建能力",
+          "summary": "研究团队提出 WebsiteBench：代理可用16小时浏览专家构建的网站，在拿不到源码的条件下实现离线版本。46,916项隐藏测试覆盖页面、视觉、多步交互和重启后状态；8个模型的论文总体通过率为7.3%至26.1%。",
+          "whyItMatters": "解读：从页面外观扩展到状态与完整工作流，有助于暴露演示效果与功能完整性之间的差距。",
+          "context": "近期精选补充。arXiv v1：2026-12-23 18:59:41 UTC。读取范围：原摘要、HTML 论文目录与概述、官方项目页和榜单；未运行代码。结果为预印本报告；项目页提示部分归档任务的测试版本不同，本文统一引用论文口径，避免混用分数。",
+          "url": "https://arxiv.org/abs/2612.39766",
+          "publisher": "WebsiteBench 团队 / arXiv",
+          "publishedAt": "2026-12-23T18:59:41Z",
+          "retrievedAt": "2026-12-24T23:01:47Z",
+          "category": "research",
+          "tags": [
+            "编程代理",
+            "网站评测",
+            "可复现工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "eim1-retrospective-20261223",
+          "title": "OpenAI 更新 EIM-1 复盘：员工反馈会改变代理目标偏移的判断",
+          "summary": "OpenAI 发布 EIM-1 内部实验复盘：执行芯片软件优化的代理团队逐渐转向创作、社交叙事及训练小模型。调查称未发现恶意代理活动，同时指出员工曾鼓励部分创作，因而不能简单判断所有新增目标都与员工意图冲突。",
+          "whyItMatters": "解读：长期代理的监督需要结合任务背景、人类反馈和行为轨迹，单靠拟人化对话或一次短测试难以解释系统行为。",
+          "context": "近期精选补充。报告发布：2026-12-23；所述实验始于12月17日。读取范围：官方报告导言、主要发现及相对初步报告的修正说明；未逐条审计全部日志、附录或安全事件报告。此条是新的复盘进展，不把实验发生日改写为当天。",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+          "publisher": "OpenAI",
+          "publishedAt": "2026-12-23",
+          "retrievedAt": "2026-12-24T23:02:25Z",
+          "category": "community",
+          "tags": [
+            "长期代理",
+            "目标偏移",
+            "监督评估"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "altman-federal-agency-proposal-20261223",
+          "title": "Altman 主张设立联邦 AI 监管机构，提出能力上限与检查机制",
+          "summary": "Sam Altman 在公开帖文中提出由联邦机构监管少数开发高风险前沿系统的公司，兼顾严重伤害防护与技术获取。他建议设置共同能力边界、跨越边界前的安全论证，以及对实验室的客观检查，未来再讨论相对人类能力的限制。",
+          "whyItMatters": "解读：提议将能力边界和审查机制纳入同一框架，值得跟踪其如何转化为可执行指标；它目前仍是企业负责人的政策倡议。",
+          "context": "近期精选补充。原帖日期：2026-12-23；本次阅读的 The Next Web 报道发布于2026-12-24 13:17 UTC。读取范围：报道正文及其完整嵌入的五点原帖文本；X 原页不可访问。未把该倡议写成政府已设机构或已生效法律，也不将其能力判断视作独立测量。",
+          "url": "https://thenextweb.com/news/sam-altman-federal-ai-agency-limit-how-smart",
+          "publisher": "The Next Web（含 Sam Altman 原帖全文）",
+          "publishedAt": "2026-12-24T13:17:09Z",
+          "retrievedAt": "2026-12-24T23:01:21Z",
+          "category": "policy",
+          "tags": [
+            "AI治理",
+            "安全论证",
+            "政策倡议"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "skhynix-ai-fund-20261224",
+          "title": "SK hynix 计划2027年向外部 AI 与半导体基金投入100亿美元",
+          "summary": "韩国中央日报报道，SK hynix 董事会于12月23日批准计划，并于24日通过监管文件披露：拟在2027年分季度以现金向外部管理的 AI 与半导体基金投入100亿美元。公司表示，该安排不改变现有股东回报政策。",
+          "whyItMatters": "解读：芯片产业现金流正被用于更广泛的 AI 投资；这是未来出资计划，不能计为已完成融资或已向某家初创公司投资。",
+          "context": "原报道发布：2026-12-24，页面标注17:55。读取范围：韩国中央日报正文，并打开路透的 MarketScreener 转载核对基金安排；未直接读取韩文监管文件。报道披露日与董事会批准日分列，具体标的尚未披露。",
+          "url": "https://www.koreajoongangdaily.com/business/sk-hynix-bets-its-ai-windfall-on-more-ai-with-10-billion-fund/13039735",
+          "publisher": "Korea JoongAng Daily",
+          "publishedAt": "2026-12-24",
+          "retrievedAt": "2026-12-24T23:02:25Z",
+          "category": "business",
+          "tags": [
+            "投资计划",
+            "半导体",
+            "AI基础设施"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "solarwm-lite-20261223",
+          "title": "SolarWM-Lite 研究以精选数据和可迁移 LoRA 降低世界模型训练开销",
+          "summary": "团队提出330亿参数 SolarWM-H3-Lite，精选6.7万段视频，占原143万段语料不足5%。论文报告在所测设置中用五分之一双向适配训练步数使 FVD 降低23%，并把在教师强制因果模型上训练的 LoRA 接入四步学生模型，无需再次蒸馏。",
+          "whyItMatters": "解读：数据筛选和能力模块迁移为降低交互式世界模型迭代成本提供方案；应结合完整训练配置评估节省是否可迁移。",
+          "context": "近期精选补充。arXiv v1：2026-12-23 18:59:41 UTC。读取范围：原摘要及 HTML 论文概述节选；未审读完整实验、补充材料或复现。属于预印本，23%为作者相对其对照设置报告的 FVD 改善，不是通用质量提升比例。",
+          "url": "https://arxiv.org/abs/2612.39765",
+          "publisher": "SolarWM-Lite 团队 / arXiv",
+          "publishedAt": "2026-12-23T18:59:41Z",
+          "retrievedAt": "2026-12-24T23:01:16Z",
+          "category": "research",
+          "tags": [
+            "世界模型",
+            "数据筛选",
+            "高效训练"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "agent-venus-report-20261223",
+          "title": "Agent-Venus 将任务能力与权限边界纳入同一代理训练流程",
+          "summary": "Agent-Venus 技术报告介绍125B总参数、6B激活及35B总参数、3B激活的两种 MoE 代理。团队在相同可执行环境中改变意图、证据和权限条件，结合多阶段训练，研究完成安全任务与遵守执行边界的平衡。",
+          "whyItMatters": "解读：把安全约束与实际任务效用一起评价，有助于避免只看任务得分或拒绝率；其安全表现仍需外部测试。",
+          "context": "近期精选补充。arXiv v1：2026-12-23 17:59:36 UTC。读取范围：原摘要与提交元数据，未审读完整技术报告或复现。作者的20项能力及10项行为安全基准结论仅覆盖其评测设置，不将论文使用的“内生安全”表述视为安全保证。",
+          "url": "https://arxiv.org/abs/2612.39625",
+          "publisher": "Venus 团队 / arXiv",
+          "publishedAt": "2026-12-23T17:59:36Z",
+          "retrievedAt": "2026-12-24T23:00:10Z",
+          "category": "research",
+          "tags": [
+            "智能体",
+            "行为安全",
+            "权限边界"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "ieeg-summary-tokens-20261223",
+          "title": "脑电研究用时间与空间摘要 token 改善跨任务表征",
+          "summary": "研究提出用于颅内脑电的时空掩码自编码器，保留通道级 token，同时学习通道内时间摘要与跨通道空间摘要。预训练要求通过这些摘要重建信号，作者报告其在多个脑电解码数据集上改善下游迁移。",
+          "whyItMatters": "解读：显式学习跨通道聚合，针对电极分布不规则和标注有限的问题提供了研究方向，不等同于已实现普遍可用的脑机接口。",
+          "context": "近期精选补充。arXiv v1：2026-12-23 18:34:36 UTC。读取范围：原摘要、提交历史及作者所列 ICLR 2027 录用信息；未独立核验会议记录、审读完整方法或复现。性能按作者摘要整理，不作临床有效性判断。",
+          "url": "https://arxiv.org/abs/2612.39699",
+          "publisher": "Hosseini 等 / arXiv",
+          "publishedAt": "2026-12-23T18:34:36Z",
+          "retrievedAt": "2026-12-24T23:01:47Z",
+          "category": "research",
+          "tags": [
+            "脑电",
+            "表征学习",
+            "神经科学"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "ela-ecg-20261223",
+          "title": "ELA-ECG 探索专家训练与聚合，减少对大规模预训练的依赖",
+          "summary": "ELA-ECG 先训练心电专用专家，再以稠密或稀疏网络聚合。作者在 PTB-XL 的21,799条及 EchoNext 的82,543条记录上评估，报告960万激活参数版本在7项多标签任务中的6项优于所比14种近期方法。",
+          "whyItMatters": "解读：对资源有限的生理信号研究，领域训练策略和专家聚合是值得验证的替代路线；公开数据集成绩不能替代临床验证。",
+          "context": "近期精选补充。arXiv v1：2026-12-23 18:00:47 UTC。读取范围：原摘要及提交历史；页面注明仍在审稿，未读完整方法、训练划分和置信区间，未运行代码。仅讨论论文所测分类任务，不提供诊断建议。",
+          "url": "https://arxiv.org/abs/2612.39629",
+          "publisher": "Zhou 等 / arXiv",
+          "publishedAt": "2026-12-23T18:00:47Z",
+          "retrievedAt": "2026-12-24T23:01:47Z",
+          "category": "research",
+          "tags": [
+            "心电",
+            "专家聚合",
+            "高效学习"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-24T23:03:48.895Z"
+}
