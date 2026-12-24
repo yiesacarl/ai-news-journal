@@ -192,7 +192,198 @@
           "importance": 3
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-24T11:04:44Z",
+      "searchCount": 48,
+      "collectionWindow": {
+        "start": "2026-12-21T10:57:49Z",
+        "end": "2026-12-24T11:04:44Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "glm54-weights-release-20261223",
+          "title": "智谱公开GLM-5.4权重，MaaS商用附带安全审查门槛",
+          "summary": "Z.ai 将GLM-5.4权重上传Hugging Face，并提供SGLang、vLLM、TokenSpeed和Transformers部署入口。模型使用Loop Transformer架构。当前自定义许可对经营模型即服务业务、且与关联方连续12个月合计收入超过10亿美元的使用者，设置商用前安全审查要求。",
+          "whyItMatters": "权重公开让外部团队能够检查和部署此前主要通过托管服务提供的模型；许可条件会影响大型模型服务商的使用范围。",
+          "context": "权重仓库初始提交为2026-12-23 11:21:22 UTC，许可同日15:32更新。已读官方模型卡、当前中英文LICENSE及提交记录，核对权重文件列表；未下载模型或实测。此前模型/API上线不作为本次新事件，也不将自定义许可称为无条件开源。",
+          "url": "https://huggingface.co/zai-org/GLM-5.4",
+          "publisher": "Z.ai／智谱",
+          "publishedAt": "2026-12-23T11:21:22Z",
+          "retrievedAt": "2026-12-24T10:59:36.084172Z",
+          "category": "opensource",
+          "tags": [
+            "国产模型",
+            "开放权重",
+            "部署"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "qclaw-service-closure-20261224",
+          "title": "腾讯QClaw正式停运，保留备份及向WorkBuddy迁移通道",
+          "summary": "QClaw 于12月24日零时结束常规服务，备份和迁移功能仍可使用。腾讯官网已显示停服标记，迁移页提供账号连接、授权、选择同步范围和客户端完成迁移的流程，目前仅个人版WorkBuddy账号支持授权迁移。",
+          "whyItMatters": "对仍保存配置、记忆和对话记录的用户，数据迁移窗口比产品退出本身更有实际影响，也显示桌面智能体业务正在整合。",
+          "context": "IT之家原文发布于2026-12-24 00:25（北京时间）。已读报道正文、腾讯官网停服状态及公开迁移指引；未登录账号或执行迁移。9月已发布停运预告，本条记录今天实际停止服务，不把预告重新作为新公告。",
+          "url": "https://m.ithome.com/html/1046607.htm",
+          "publisher": "IT之家；状态与迁移范围核验：腾讯QClaw",
+          "publishedAt": "2026-12-24T00:25:00+08:00",
+          "retrievedAt": "2026-12-24T11:00:37.513497Z",
+          "category": "business",
+          "tags": [
+            "腾讯",
+            "智能体",
+            "服务迁移"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "jevbot-decision-robot-agent-261238446",
+          "title": "JevBot用一次前向选择机械臂关键帧，研究减少逐步文字推理",
+          "summary": "北京大学与Maincode研究者让决策模型一次回答八个动作选择问题，再由规划器移动机械臂。团队报告RLBench-18成功率59.1%；单张A800上模型前向的单轮中位耗时为0.331秒，真机120次试验中成功100次。",
+          "whyItMatters": "将动作选择转为固定选项评分，提供了降低机器人决策延迟的另一条路线，且项目列出了权重、训练和仿真评测入口。",
+          "context": "近期精选补充：arXiv v1于2026-12-23 06:59:03 UTC提交。已读摘要、HTML推理成本、真机范围及局限，并查阅官方仓库README。0.331秒不含仿真和动作规划；真机仅一台机械臂、四类抓取保持任务，细精度操作与多步规划仍有限。预印本未审稿，未复现。",
+          "url": "https://arxiv.org/abs/2612.38446",
+          "publisher": "北京大学／Maincode Research／arXiv",
+          "publishedAt": "2026-12-23T06:59:03Z",
+          "retrievedAt": "2026-12-24T10:59:38.266889Z",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "机器人",
+            "决策模型"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "memor-scene-memory-261238632",
+          "title": "Memor让三维重建、追踪与导航读取同一份场景记忆",
+          "summary": "Meta与卡内基梅隆大学提出Memor：先用相机位姿和几何预训练场景记忆骨干，再冻结骨干，为追踪、语言定位、导航和新视角合成训练独立解码器。论文还比较了最长2048视图的重建，项目仓库提供推理与评测接口。",
+          "whyItMatters": "把场景表示和任务输出分开，可研究同一份空间信息能否在多个任务间复用，减少每项任务重新训练骨干的需要。",
+          "context": "近期精选补充：arXiv v1于2026-12-23 09:01:44 UTC提交。已读摘要、HTML方法和长序列评测设置，并核对官方README的接口及许可。当前代码与v1.0权重均为FAIR非商业研究许可；MIT代码许可仅为2027年计划。预训练使用内部数据，未复现，预印本未审稿。",
+          "url": "https://arxiv.org/abs/2612.38632",
+          "publisher": "Meta／Carnegie Mellon University／arXiv",
+          "publishedAt": "2026-12-23T09:01:44Z",
+          "retrievedAt": "2026-12-24T10:59:38.188574Z",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "空间智能",
+            "场景记忆"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "l2wm-local-world-model-261239633",
+          "title": "L²WM把状态保留与低秩动作更新分开，加快视觉规划搜索",
+          "summary": "研究以局部低秩更新描述动作对状态的影响，同时保留完整潜在状态。作者在TwoRoom、PushT、Reacher和Cube四项仿真任务、三个训练种子中报告平均规划成功率93.3%，比LeWM高10个百分点，所测平均搜索耗时缩短至约1/9.66。",
+          "whyItMatters": "世界模型需要同时容纳丰富状态和大量候选动作；分开处理两者的维度，有助于检验规划速度与信息保留之间的取舍。",
+          "context": "arXiv v1于2026-12-23 18:02:25 UTC提交。已读摘要、HTML第4节、运行协议附录D及局限。每任务200个配对episode；耗时从缓存嵌入开始，排除图像编码和仿真执行，不能当作机器人端到端提速。结果限于四项仿真，预印本未审稿，未复现。",
+          "url": "https://arxiv.org/abs/2612.39633",
+          "publisher": "Yupu Yao、Lu Cheng／Pennsylvania State University／arXiv",
+          "publishedAt": "2026-12-23T18:02:25Z",
+          "retrievedAt": "2026-12-24T11:01:16.323142Z",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "世界模型",
+            "规划效率"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "neutrino2-compressed-model-20261223",
+          "title": "Neutrino-2提供4.8GB压缩模型，披露九项基准及商用许可限制",
+          "summary": "Fermion发布基于Thinking Machines Lab Inkling-2-Mini的26.4B参数压缩模型。其自测九项基准平均分为86.97%，原官方版本为88.01%；4.8GB指权重文件体积。各项保留程度并不一致，例如GPQA-Diamond由85.61%降至78.79%。",
+          "whyItMatters": "压缩后的文件体积让本地部署更值得测试，逐项分数也比单一平均保留率更能帮助判断质量损失出现在哪里。",
+          "context": "原发布日期为2026-12-23，Hugging Face仓库于当日创建。已读发布页、模型卡评测表和Fermion Community License 1.1；未下载运行。免费商用限于同时低于100万美元年收入与累计融资的组织且需登记，超出范围通常需商业许可；运行时另有条款，不能将权重大小等同总内存占用。",
+          "url": "https://www.fermionresearch.com/research/neutrino-2/",
+          "publisher": "Fermion Research",
+          "publishedAt": "2026-12-23",
+          "retrievedAt": "2026-12-24T10:59:37.763842Z",
+          "category": "product",
+          "tags": [
+            "本地模型",
+            "模型压缩",
+            "评测"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "metr-anthropic-control-assessment-20261222",
+          "title": "METR公开驻场评估：Anthropic内部代理监督仍存在覆盖缺口",
+          "summary": "METR披露两名研究者在10月8日至12月11日驻场评估Anthropic内部代理控制系统，结合内部记录、访谈和监控测试检查潜在失控路径。报告认为，当时部分监督机制可能漏掉精心安排的异常行为，但未测试模型能否独立串联完成整条破坏链。",
+          "whyItMatters": "外部评估者获得较深访问权限，有助于区分控制措施在文档中的设计与实际覆盖情况，也为独立审查提供了案例。",
+          "context": "近期精选补充：METR原文发布于2026-12-22。已读执行摘要、评估范围和限制，并对照The Verge报道及Anthropic十二月风险更新第6至7页。结论针对10月中旬至12月初系统；是否具备动机与完整能力仍有不确定性，不能写成已经发生恶意破坏或当前所有缺口均未修复。",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+          "publisher": "METR",
+          "publishedAt": "2026-12-22",
+          "retrievedAt": "2026-12-24T11:00:37.442628Z",
+          "category": "research",
+          "tags": [
+            "独立评估",
+            "智能体监督",
+            "AI安全"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "palo-alto-terra-acquisition-20261223",
+          "title": "Palo Alto Networks拟收购Terra，将智能体安全测试接入Cortex",
+          "summary": "Palo Alto Networks宣布拟收购Terra Security，计划在交易完成后将其连续安全验证与测试能力集成到Cortex平台。公告称Terra现已可通过Unit 42相关服务提供，并包含人工监督、停机开关和审计安排。",
+          "whyItMatters": "安全测试能力进入现有安全运营平台，可能缩短发现暴露面、处理问题和复验的工作流；其实际整合效果仍待交付验证。",
+          "context": "官方通稿发布于2026-12-23。已读交易意向、集成安排、控制措施与交割条件正文。公告未披露价格；预计于公司2027财年第三季度交割且仍有条件，不能写成已经完成收购。产品效果来自公司描述，未实测。",
+          "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders",
+          "publisher": "Palo Alto Networks",
+          "publishedAt": "2026-12-23",
+          "retrievedAt": "2026-12-24T10:59:37.855083Z",
+          "category": "business",
+          "tags": [
+            "并购",
+            "安全运营",
+            "智能体"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "personalized-medicine-scale-performance-comment-20261224",
+          "title": "医学观点文章提出按增量收益衡量AI数据投入，警惕越精细越有效的假设",
+          "summary": "npj Digital Medicine的一篇Comment指出，更细粒度的组学信息未必带来更好的预测或临床获益。作者提出“边际预测效率”，把增加一种数据层级后得到的效用提升，与新增成本、时间或复杂度对应比较。",
+          "whyItMatters": "为医学AI选数据提供了更务实的评价视角：除了模型分数，还应检验增加测量是否改变决策并带来可实现的收益。",
+          "context": "原文于2026-12-24发表。已读HTML摘要性导语、尺度与性能讨论、MPE定义及示例。本文为观点框架，示例是说明性设想，不是新开展的随机试验，也不证明某类组学数据在所有疾病中无用。",
+          "url": "https://www.nature.com/articles/s41746-026-03625-y",
+          "publisher": "npj Digital Medicine",
+          "publishedAt": "2026-12-24",
+          "retrievedAt": "2026-12-24T10:59:46.347682Z",
+          "category": "research",
+          "tags": [
+            "科研精选",
+            "医学AI",
+            "评价方法"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "cloudflare-ai-incident-response-observations-20261222",
+          "title": "Cloudflare报告AI攻击处置观察：测试环境与失窃凭据成为重点",
+          "summary": "Cloudflare称，其REACT事件响应团队收到的求助来电自12月1日起增加3000%。通稿结合多类环境的事件记录，指出非生产站点、预览页面和有效凭据暴露的重要性，并建议为测试环境配置身份访问控制等保护。",
+          "whyItMatters": "部署AI工具的组织也需要检查开发与预览环境。观察报告把防守重点从生产域名扩展到实际共享后端和数据的外围入口。",
+          "context": "近期精选补充：原文发布于2026-12-22 17:10:18 UTC，12月23日另有页面更新。已读开篇统计口径、事件观察与防守建议。3000%是该团队的响应来电增幅，不是全网攻击增长率，也不能仅凭这些案例认定全部由AI造成；未独立审计其事件数据。",
+          "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+          "publisher": "Cloudflare",
+          "publishedAt": "2026-12-22T17:10:18.602Z",
+          "retrievedAt": "2026-12-24T11:01:58.052056Z",
+          "category": "research",
+          "tags": [
+            "安全观察",
+            "企业防护",
+            "开发环境"
+          ],
+          "importance": 3
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-23T23:09:13.972Z"
+  "updatedAt": "2026-12-24T11:04:45.372Z"
 }
