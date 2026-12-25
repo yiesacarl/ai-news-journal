@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-26",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-26T07:06:20+08:00",
+      "searchCount": 40,
+      "collectionWindow": {
+        "start": "2026-12-23T07:06:20+08:00",
+        "end": "2026-12-26T07:06:20+08:00",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "tc260-ai-labeling-four-drafts-20261225",
+          "title": "全国网安标委就四份 AI 内容标识与检测实践指南征求意见",
+          "summary": "全国网络安全标准化技术委员会发布征求意见通知，涉及终端智能助手、智能对话、辅助办公三个场景的生成合成内容标识方法，以及生成合成内容检测的评估方法。此次发布的是指南草案征求意见，不代表新增规则已经生效。",
+          "whyItMatters": "这些具体场景关系到产品如何落实内容标识及评估检测能力，值得相关开发团队跟踪正式文本。",
+          "context": "原文发布日期：2026-12-25。读取范围：官方通知全文及四个附件标题，未逐页审读附件草案。通知引用既有标识制度及标准；截止日期的年份与通知发布日期存在不一致，未据此推定截止日。入选理由为编辑判断。",
+          "url": "https://www.tc260.org.cn/tc260/tzgg/202612/04ae3d2f4f764f3db3b5380b6ddd810f.shtml",
+          "publisher": "全国网络安全标准化技术委员会",
+          "publishedAt": "2026-12-25",
+          "retrievedAt": "2026-12-26T07:01:49+08:00",
+          "category": "policy",
+          "tags": [
+            "内容标识",
+            "征求意见",
+            "AI治理"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "internlm-sage-ncp-preview-9b-agent-weights-20261223",
+          "title": "近期精选补充｜Sage-NCP 9B Agent 预览模型公开权重与工具调用示例",
+          "summary": "InternLM 公开 Sage-NCP-Preview-9B-Agent 的权重、模型代码和示例。模型卡称其将下一 token 预测与未来四个 token 的概念表示学习结合，Agent 版本经推理及多步工具使用的监督微调，未使用强化学习；仓库标注 Apache 2.0 许可。",
+          "whyItMatters": "可下载权重与代码为研究概念预测和工具调用提供了可复现实验入口；预览模型的实际可靠性仍需应用方测试。",
+          "context": "近期精选补充。原文发布依据：官方模型库于 2026-12-23 19:18:54 UTC 提交权重、模型代码、示例和模型卡；库创建于同日 19:11:43 UTC。读取范围：模型卡及公开提交记录，未运行模型。262144 token 为模型卡支持的上下文配置，不等于全长度任务质量保证；未将 Base 版本的速度指标套用到 Agent。基础研究早于本次权重发布。",
+          "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
+          "publisher": "InternLM / Hugging Face",
+          "publishedAt": "2026-12-23T19:18:54Z",
+          "retrievedAt": "2026-12-26T07:01:48+08:00",
+          "category": "opensource",
+          "tags": [
+            "开放权重",
+            "Agent",
+            "概念预测",
+            "近期精选补充"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "llama-cpp-hggc-backend-merge-20261224",
+          "title": "近期精选补充｜llama.cpp 合并 HGGC 推理后端",
+          "summary": "llama.cpp 合并新增 HGGC 后端的拉取请求。实现复用 ggml-cuda 的共享内核，并映射到 HGGC 运行时和 ACBLAS，提供新的硬件适配路径。拉取请求同时说明，该后端尚未启用 GPU FlashAttention 和虚拟内存管理等能力。",
+          "whyItMatters": "推理引擎的上游后端支持能减少设备适配的维护成本；开发者仍需核对 SDK、算子和设备兼容性。",
+          "context": "近期精选补充。事件日期为 2026-12-24 08:39:06 UTC 合并，PR 创建日期为 12 月 16 日。读取范围：原仓库 PR 正文、实现限制及合并元数据，未编译或运行。PR 中通过与不支持的测试项有不同口径，不能理解为全部算子、全部硬件均已验证。",
+          "url": "https://github.com/ggml-org/llama.cpp/pull/34899",
+          "publisher": "ggml-org / llama.cpp",
+          "publishedAt": "2026-12-24T08:39:06Z",
+          "retrievedAt": "2026-12-26T07:02:00+08:00",
+          "category": "opensource",
+          "tags": [
+            "推理后端",
+            "硬件适配",
+            "llama.cpp",
+            "近期精选补充"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "wedex-real-world-dexterity-benchmark-2612-40532",
+          "title": "近期精选补充｜WEDex 用真实双灵巧手实验评估通用模型",
+          "summary": "WEDex 预印本提出真实机器人灵巧操作基准：在统一测试框架下，以双五指手完成 33 项任务，报告七个模型共 4305 次真实试验。摘要称最佳模型的逐次试验成功率为 45.2%，显示通用模型距离稳定完成这些操作仍有明显差距。",
+          "whyItMatters": "统一硬件、任务和评分流程有助于比较模型的实际操作能力，避免把偶发成功等同于可重复执行。",
+          "context": "近期精选补充。原文首次提交：2026-12-24 07:56:50 UTC。读取范围：arXiv 摘要、提交元数据及原仓库入口，未阅读全文或复现实验。数字为作者在所列模型、推理配置、机器人和人工评分规则下的结果，不应外推到所有机器人任务；预印本结论仍待独立验证。",
+          "url": "https://arxiv.org/abs/2612.40532",
+          "publisher": "World Engine 团队 / arXiv",
+          "publishedAt": "2026-12-24T07:56:50Z",
+          "retrievedAt": "2026-12-26T07:01:43+08:00",
+          "category": "research",
+          "tags": [
+            "灵巧操作",
+            "机器人基准",
+            "真实实验",
+            "近期精选补充"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "3dgameagentbench-active-requirements-2612-41291",
+          "title": "近期精选补充｜3DGameAgentBench 检查编程 Agent 是否遗忘仍有效的旧需求",
+          "summary": "3DGameAgentBench 用 65 个浏览器 3D 游戏和 529 条用户请求评估多轮开发。作者报告，53 个通过最后一轮测试的构建中，有 25 个未满足部分仍然有效的先前要求；若把历史有效要求计入，领先系统的排序也会变化。",
+          "whyItMatters": "真实项目需要同时满足新旧要求，这类评估提醒开发者在多轮修改中维护需求状态和回归测试。",
+          "context": "近期精选补充。原文首次提交：2026-12-24 17:24:14 UTC。读取范围：arXiv 摘要及提交信息，未阅读全文、检查全部测试或运行项目。上述结果来自作者的指定游戏、Agent 配置及构建集合；仍有效的旧要求与已被用户撤回的要求应区分。属于预印本结果。",
+          "url": "https://arxiv.org/abs/2612.41291",
+          "publisher": "3DGameAgentBench 研究团队 / arXiv",
+          "publishedAt": "2026-12-24T17:24:14Z",
+          "retrievedAt": "2026-12-26T07:00:57+08:00",
+          "category": "research",
+          "tags": [
+            "编程Agent",
+            "回归测试",
+            "需求管理",
+            "近期精选补充"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "pixrenderer-vae-free-streaming-2612-41443",
+          "title": "近期精选补充｜PixRenderer 探索绕过 VAE 的流式生成渲染",
+          "summary": "PixRenderer 预印本介绍一个约 50 亿参数的流式生成渲染器，直接将特征转换成像素，推理时不依赖三维 VAE。作者报告，在质量相近的对应对照中，单 GPU 速度约为使用 VAE 方案的两倍，并降低峰值显存和响应等待。",
+          "whyItMatters": "减少解码环节可能改善交互式生成的延迟与部署成本；公开实现为检验这一路线提供了入口。",
+          "context": "近期精选补充。原文首次提交：2026-12-24 18:59:08 UTC。读取范围：arXiv 摘要、提交信息及原项目仓库入口，未阅读全文或运行代码。速度和资源结论来自作者的特定对照，不是跨硬件通用保证；未将多 GPU 帧率与单 GPU 对照混用。属于预印本报告。",
+          "url": "https://arxiv.org/abs/2612.41443",
+          "publisher": "PixRenderer 研究团队 / arXiv",
+          "publishedAt": "2026-12-24T18:59:08Z",
+          "retrievedAt": "2026-12-26T07:00:57+08:00",
+          "category": "research",
+          "tags": [
+            "生成渲染",
+            "流式推理",
+            "开放实现",
+            "近期精选补充"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "kvm-lab-instruments-agents-2612-40874",
+          "title": "近期精选补充｜研究用外置 KVM 让 Agent 操作既有实验仪器软件",
+          "summary": "一项研究通过 IP-KVM 读取屏幕并发送键鼠操作，探索无需在仪器电脑安装 Agent 软件的自动化方式。作者围绕三款仪器或显微软件构建 459 个基础操作任务，报告不同模型的完成率有明显差异。",
+          "whyItMatters": "既有仪器往往难以改造，外置控制提供了潜在接入方式；但软件操作通过不等同于实验安全或科学结果正确。",
+          "context": "近期精选补充。原文首次提交：2026-12-24 12:12:54 UTC。读取范围：arXiv 摘要和提交信息，未阅读全文或操作仪器。任务以文档中的单步基础操作为主，并使用模型生成任务与评判记录；不应解读为已经证明端到端自主实验可行。属于预印本研究。",
+          "url": "https://arxiv.org/abs/2612.40874",
+          "publisher": "Hanai 等研究者 / arXiv",
+          "publishedAt": "2026-12-24T12:12:54Z",
+          "retrievedAt": "2026-12-26T07:00:57+08:00",
+          "category": "research",
+          "tags": [
+            "AI for Science",
+            "实验室自动化",
+            "计算机使用",
+            "近期精选补充"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "skydivetolab-screen-motion-measurement-2612-40507",
+          "title": "近期精选补充｜SkydivetoLab 追踪屏幕动作到实验执行的完整链条",
+          "summary": "SkydivetoLab 提出开放实验平台，把 Agent 的屏幕动作与触发的操作、运动和测量记录关联起来。作者在模拟环境中测试十个屏幕 Agent、共 200 次试验，展示了界面任务获得高分时，底层实验条件仍可能执行错误的情况。",
+          "whyItMatters": "将界面成功与实验执行分开检查，有助于发现误点击、漏步骤和评价指标失真，而非只看最终截图。",
+          "context": "近期精选补充。原文首次提交：2026-12-24 07:43:49 UTC。读取范围：arXiv 摘要、提交信息及原仓库入口，未阅读全文或运行平台。试验涵盖四个机器人与四个科学软件任务，属于模拟环境，不能称为真实实验室的成功率证明。应用价值为编辑解读。",
+          "url": "https://arxiv.org/abs/2612.40507",
+          "publisher": "SII-ESILab / arXiv",
+          "publishedAt": "2026-12-24T07:43:49Z",
+          "retrievedAt": "2026-12-26T07:01:43+08:00",
+          "category": "research",
+          "tags": [
+            "实验室Agent",
+            "可追踪评估",
+            "模拟实验",
+            "近期精选补充"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "awkn-mark-whole-body-benchmark-2612-41209",
+          "title": "近期精选补充｜AWKN-Mark 用分阶段评分诊断人形机器人全身操作",
+          "summary": "AWKN-Mark 围绕 T800 Pro 人形机器人设计 18 项任务和 62 个评分阶段，并提供 1800 条遥操作示范。作者报告六类方法的 4320 次仿真试验，强调即使完整任务成功率相同，分阶段指标仍能揭示能力进展。",
+          "whyItMatters": "平衡、移动与操作的失败可能发生在不同环节，细粒度评分比单一成功率更利于定位训练和控制问题。",
+          "context": "近期精选补充。原文首次提交：2026-12-24 16:24:52 UTC。读取范围：arXiv 摘要及提交信息，未阅读全文或运行仿真。主要比较为模拟结果，实机与仿真的校准仅覆盖部分方法和任务，不能外推为所有方法均已完成实机验证。属于预印本报告。",
+          "url": "https://arxiv.org/abs/2612.41209",
+          "publisher": "AWKN-Mark 研究团队 / arXiv",
+          "publishedAt": "2026-12-24T16:24:52Z",
+          "retrievedAt": "2026-12-26T07:01:43+08:00",
+          "category": "research",
+          "tags": [
+            "人形机器人",
+            "分阶段评估",
+            "示范数据",
+            "近期精选补充"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "state-in-plain-words-agent-handoffs-2612-40097",
+          "title": "近期精选补充｜Agent 交接研究：保留话题不代表保留原有语义状态",
+          "summary": "《State in Plain Words》考察 Agent 用自然语言交接状态时的信息变化。作者在六个公开语料的 360 项任务中发现，16.8% 的单次交接出现未经支持的状态变化，例如把待确认问题写成结论，或把要求弱化为建议。",
+          "whyItMatters": "多 Agent 流程需要保存要求、疑问、承诺和不确定性的区别，仅检查关键词是否被保留可能遗漏关键偏差。",
+          "context": "近期精选补充。原文首次提交：2026-12-24 00:08:05 UTC。读取范围：arXiv 摘要及提交元数据，未阅读全文或复现实验。比例仅对应作者的任务与交接设置，不表示所有 Agent 交接均有相同错误率；决策变化也不自动等于决策错误。属于预印本结果，工程启示为编辑解读。",
+          "url": "https://arxiv.org/abs/2612.40097",
+          "publisher": "Sun、Wang 等研究者 / arXiv",
+          "publishedAt": "2026-12-24T00:08:05Z",
+          "retrievedAt": "2026-12-26T07:02:16+08:00",
+          "category": "research",
+          "tags": [
+            "Agent交接",
+            "语义状态",
+            "可靠性",
+            "近期精选补充"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-25T23:06:20.306Z"
+}
