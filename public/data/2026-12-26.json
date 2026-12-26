@@ -201,7 +201,208 @@
           "importance": 3
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-26T11:07:56Z",
+      "searchCount": 48,
+      "collectionWindow": {
+        "start": "2026-12-23T11:01:20Z",
+        "end": "2026-12-26T11:07:56Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "ling-33-flash-public-weights-20261224",
+          "title": "蚂蚁 inclusionAI 开放 Ling-3.3-flash 权重，提供百万上下文多模态部署方案",
+          "summary": "Ling-3.3-flash 采用混合线性注意力 MoE，总参数约 5600 亿、每 token 激活约 250 亿，支持文字、图片和视频输入及百万 token 上下文。官方模型卡提供 MIT 许可、SGLang 部署说明和推测解码配套模型，并披露科学推理、文档理解等评估结果。",
+          "whyItMatters": "这是可自行部署的大规模多模态模型新选择。模型卡同时交代部分基准经过题目或评分修订，评估条件透明度比单一排名更值得开发者检查。",
+          "context": "近期精选补充。原文日期：权重上传提交为 2026-12-24T09:50:25Z，12 月 25 日继续完善说明。实际读取：官方模型卡、Hugging Face 提交记录及文件元数据；未下载权重运行。性能为发布方披露，部分基准使用修订任务，不能直接与其他原版榜单等同。标准百万上下文部署示例使用 8 张 H200/B200 级 GPU。",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "publisher": "inclusionAI / Hugging Face",
+          "publishedAt": "2026-12-24T09:50:25Z",
+          "retrievedAt": "2026-12-26T11:02:58.997456+00:00",
+          "category": "opensource",
+          "tags": [
+            "中国",
+            "多模态",
+            "开放权重",
+            "MIT许可"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "deepseek-search-image-api-20261225",
+          "title": "DeepSeek Search API 增加以文搜图、以图搜图及局部区域检索",
+          "summary": "DeepSeek 官方指南已列出 text_to_image 和 image_to_image 两类图片搜索，支持给图片附加文字描述，或仅使用指定区域查询。接口返回包含图片和文字的结构化结果，可与已有网页检索接口一同用于智能体及 RAG 工作流。",
+          "whyItMatters": "图片检索从应用内部能力变为可组合工具，使开发者能够围绕视觉线索获取外部证据。实际效果仍需按图片来源、命中质量和引用准确性评估。",
+          "context": "原文日期：官方指南未标独立发布日期；IT之家 2026-12-25 21:28:33 报道当日文档更新，故按 12 月 25 日记录。实际读取：官方中文指南的请求、区域参数及响应说明，并核对该报道全文；未调用付费 API。本次是 Search API 增加图片搜索，不是把 10 月上线的搜索接口重算为新品。",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/search/",
+          "publisher": "DeepSeek",
+          "publishedAt": "2026-12-25",
+          "retrievedAt": "2026-12-26T11:02:57.586282+00:00",
+          "category": "product",
+          "tags": [
+            "中国",
+            "图片搜索",
+            "API",
+            "检索增强"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "dify-1211-agent-app-builder-20261225",
+          "title": "Dify 1.21.1 接入编程智能体建应用，并细化 MCP 授权范围",
+          "summary": "Dify 1.21.1 的测试版插件可连接 Claude Code 或 Codex 与自托管工作区，辅助生成、测试和审核 Workflow、Chatflow。版本还加入 MCP OAuth 授权，可按工作区授予只读或读写访问，并支持在画布上用文字或语音提出编辑请求。",
+          "whyItMatters": "这次更新把编程智能体接入应用搭建和验收流程，同时给长期连接增加权限边界。对团队而言，应用生成能力与可审查、可撤销的授权应一起考察。",
+          "context": "近期精选补充。原文发布日期：2026-12-25T04:20:58Z。实际读取：官方发行说明的新功能、权限、兼容性及升级段落；未安装插件或升级服务。插件仍为 beta；DSL 导出等可能暴露秘密的操作需要读写权限。发行说明特别要求先升级工作流恢复 worker，旧版不能读取新版暂停检查点，自托管升级有兼容性影响。",
+          "url": "https://github.com/langgenius/dify/releases/tag/1.21.1",
+          "publisher": "Dify / GitHub",
+          "publishedAt": "2026-12-25T04:20:58Z",
+          "retrievedAt": "2026-12-26T11:07:17Z",
+          "category": "product",
+          "tags": [
+            "工作流",
+            "编程智能体",
+            "MCP",
+            "权限管理"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "nda-token-volume-20261226",
+          "title": "国家数据局披露日均词元调用量超 1200 万亿，部署行业高质量数据集建设",
+          "summary": "新华社 12 月 26 日报道，据国家数据局数据，截至 2026 年 11 月底，我国日均词元调用量超过 1200 万亿。此前一天发布的全国数据工作会议原文将行业高质量数据集、数据标注和全国一体化算力网列入 2027 年重点工作，并提出完善适应 AI 发展的数据制度。",
+          "whyItMatters": "调用规模增长与数据供给、算力服务及规则建设紧密相关。对科研和产业团队，更实在的后续观察点是数据获取、标注质量和开发成本能否改善，而非只看 token 总量。",
+          "context": "原文发布日期：新华社 2026-12-26 15:38:48（北京时间）；国家数据局会议稿为 12 月 25 日。实际读取：新华社记者报道及国家数据局官方会议稿全文。1200 万亿为部门披露的截至 11 月底统计，本文未独立审计其口径；调用量不能直接等同有效产出。会议部署不等于具体配套规则已经生效。",
+          "url": "https://www1.xinhuanet.com/fortune/20261226/75139023109544d88fe5840d95ec5b92/c.html",
+          "publisher": "新华社 / 国家数据局",
+          "publishedAt": "2026-12-26T15:38:48+08:00",
+          "retrievedAt": "2026-12-26T11:04:00.366741+00:00",
+          "category": "policy",
+          "tags": [
+            "中国",
+            "数据要素",
+            "高质量数据集",
+            "算力"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "llm-jp-42-8b-thinking-20261225",
+          "title": "日本 NII 发布 LLM-jp-4.2 8B，公开可许可的后训练数据",
+          "summary": "NII 的 llm-jp-4.2-8b-thinking 沿用上一代 8B 的预训练底座，在后训练中加入强化学习并扩充数据。机构报告五类评估的等权综合分由 55.45 提升至 67.14，同时提供 FP8、GGUF、草稿模型，以及许可允许公开的 SFT、DPO 和 RL 数据。",
+          "whyItMatters": "相同预训练底座便于研究后训练带来的变化；日本语模型与数据一起开放，也为小语种推理、工具调用及复现实验提供了可用入口。",
+          "context": "近期精选补充。原文发布日期：2026-12-25。实际读取：NII 官方公告及官方模型卡的训练、评测、许可与局限。模型采用 Apache-2.0；部分训练材料因许可未公开。综合分为五类任务均值、每类权重 20%，智能体基准平均四个随机种子，不是单项成功率。官方定位为研发模型，未运行推理验证。",
+          "url": "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/",
+          "publisher": "日本国立信息学研究所 NII",
+          "publishedAt": "2026-12-25",
+          "retrievedAt": "2026-12-26T11:02:59.044359+00:00",
+          "category": "opensource",
+          "tags": [
+            "日本",
+            "日语模型",
+            "后训练",
+            "开放数据"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "nano-code2video-harness-public-tree-20261224",
+          "title": "NVIDIA 公开 nano-code2video 执行框架，用代码组织可编辑三维影片",
+          "summary": "NVlabs/nanolize 仓库新增 nano-code2video harness，把场景规划、资产构建、镜头候选评审和渲染组织为多智能体流程。智能体编写 Blender 场景代码，Slurm 调度渲染，框架保存阶段记录，并提供不调用模型的 CPU 冒烟示例。",
+          "whyItMatters": "保留场景代码与过程记录，能让视频制作变得更可编辑、可追查。它也展示了生成效果背后的工程投入，适合研究复杂创作任务如何拆分和验收。",
+          "context": "近期精选补充。原文日期：框架加入公共仓库的提交为 2026-12-24T17:06:47Z，25 日补版权头。实际读取：框架 README、提交记录及 v0.1.0 预览说明；后者仍标正式发布日期待定。未运行、未获取展示影片或音轨。演示影片来自早期版本且含人工修改；测试来自单一 Slurm 集群，需模型账户和 GPU，不是免费一键视频模型。框架 Apache-2.0，外部素材另有条款。",
+          "url": "https://github.com/NVlabs/nanolize/tree/main/nano-code2video/harness",
+          "publisher": "NVIDIA / NVlabs",
+          "publishedAt": "2026-12-24T17:06:47Z",
+          "retrievedAt": "2026-12-26T11:07:17Z",
+          "category": "opensource",
+          "tags": [
+            "多智能体",
+            "三维场景",
+            "Blender",
+            "可复现工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "startlux-prism-11-source-license-20261224",
+          "title": "StartLux-Prism v1.1 公开源码，许可同时限制商用并排除 Anthropic",
+          "summary": "原点星辉的 StartLux-Prism 面向 StartLux-Decision 模型提供 GPU 推理，支持一次共享证据回答多个结构化问题。v1.1 的官方许可只授予限定的非商业学习、科研与测试用途，并引入对 Anthropic 等对象的排除条款；企业评估及商用须另行取得书面许可。",
+          "whyItMatters": "推理引擎的部署价值与授权边界必须一起看。这类带对象和用途限制的源码发布，提醒使用者不能仅凭新闻里的“MIT”或“开源”字样判断能否集成到产品。",
+          "context": "近期精选补充。原文日期：v1.1 许可加入提交为 2026-12-24T09:16:49Z。实际读取：官方 README 的功能、性能条件与许可段落，以及 LICENSE.md；未运行性能测试。本许可不等于标准 MIT 或无限制开源，模型权重另为 CC BY-NC 4.0。速度比较由发布方在指定 H200、精度和负载下测得，本文不将其泛化为所有工作负载。",
+          "url": "https://github.com/StartLuxLabs/StartLux-Prism/blob/main/LICENSE.md",
+          "publisher": "StartLux Labs",
+          "publishedAt": "2026-12-24T09:16:49Z",
+          "retrievedAt": "2026-12-26T11:07:17Z",
+          "category": "product",
+          "tags": [
+            "中国",
+            "推理引擎",
+            "源码可用",
+            "软件许可"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "worldshop-memory-editing-261241455",
+          "title": "WorldShop 通过编辑世界模型记忆，让场景修改在转头后仍能保留",
+          "summary": "WorldShop 把已有观察拼为共享全景，完成文字或参考图引导的修改后，再将变化同步写回模型记忆。后续生成检索更新后的记忆，从而支持探索过程中替换、插入、移除物体或改变风格，无须额外训练世界模型。",
+          "whyItMatters": "交互世界不仅需要向前生成，也需要修改已经看过的内容。把记忆作为编辑入口，为可持续编辑的模拟环境提供了一条方法路径。",
+          "context": "近期精选补充。原文发布日期：2026-12-24T18:59:54Z。实际读取：arXiv 摘要、提交记录及作者项目页的方法、演示文字与失败案例；HTML 论文正文不可读，未读 PDF、未观看视频或运行代码。项目页仍标代码即将提供；错误位置或不合理的图像编辑也会被持续写入记忆，保持一致并不保证物理正确。预印本。",
+          "url": "https://arxiv.org/abs/2612.41455",
+          "publisher": "WorldShop 作者团队 / arXiv",
+          "publishedAt": "2026-12-24T18:59:54Z",
+          "retrievedAt": "2026-12-26T11:04:53.909737+00:00",
+          "category": "research",
+          "tags": [
+            "世界模型",
+            "记忆编辑",
+            "交互生成",
+            "研究精选"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "bio-model-weight-interpretation-261239780",
+          "title": "研究检验智能体能从生物模型权重中读出什么，区分参数证据与标签提示",
+          "summary": "一项研究让五种语言模型在受限 Python 环境中分析 DNA 与蛋白质模型，禁止联网和自行执行前向推理。主比较中，仅给 Transformer 模块时，训练生物类群识别率为 6%—50%；每类增加一个带标签的参考模型后，提高至 92%—100%。",
+          "whyItMatters": "权重可解释性可以为生物基础模型生成可测试假设，但成功可能依赖标签、架构线索和参照样本。将这些因素分开，有助于避免把统计匹配误称为模型已经理解生物机制。",
+          "context": "近期精选补充。原文发布日期：2026-12-23T17:52:37Z。实际读取：arXiv 摘要及 HTML 正文的实验条件、主要结果和局限；未运行实验。主比较基于四类群的约 700 万参数 DNA 模型；部分参考共享训练种子可能帮助匹配，某些模型测试覆盖有限。恢复一个生物特征并不能证明目标模型预测时使用该特征。预印本。",
+          "url": "https://arxiv.org/abs/2612.39780",
+          "publisher": "论文作者团队 / arXiv",
+          "publishedAt": "2026-12-23T17:52:37Z",
+          "retrievedAt": "2026-12-26T11:03:59.576445+00:00",
+          "category": "research",
+          "tags": [
+            "AI for Science",
+            "生物基础模型",
+            "可解释性",
+            "受控评测"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "nanjing-token-voucher-redemption-20261225",
+          "title": "南京公布首批词元券兑付安排，覆盖模型调用及 AI for Science 算力租赁",
+          "summary": "南京市工信局、财政局公开首批词元券兑付通知，区分模型调用和智算租赁两类补贴，单个主体每年度原则上只选一类。支持范围包括模型训练、部署推理、智能产品，以及高校院所科研合作和 AI for Science；线上登记期为 12 月 28 日至次年 1 月 10 日。",
+          "whyItMatters": "与宏观投入计划相比，兑付通知给本地企业和科研团队提供了可核对的时间与成本条件。其实际作用取决于合格支出、审计和预算约束。",
+          "context": "近期精选补充。网页公开日期：2026-12-25，文件落款为 12 月 23 日。实际读取：政府网页正文的对象、费用区间、补贴标准和流程，未读五份附件。本批覆盖 2026-07-01 至 10-31 已实际发生的合格费用，服务费用须达 1 万元等条件，预付未消费金额不计；比例与上限可随预算调整，不能理解为所有调用自动获补贴。",
+          "url": "https://gxj.nanjing.gov.cn/njsjjhxxhwyh/202612/t20261225_6075431.html",
+          "publisher": "南京市工业和信息化局、南京市财政局",
+          "publishedAt": "2026-12-25",
+          "retrievedAt": "2026-12-26T11:07:56Z",
+          "category": "policy",
+          "tags": [
+            "中国",
+            "南京",
+            "算力补贴",
+            "AI for Science"
+          ],
+          "importance": 3
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-25T23:06:20.306Z"
+  "updatedAt": "2026-12-26T11:07:57.251Z"
 }
