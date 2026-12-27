@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-28T07:03:04+08:00",
+      "searchCount": 43,
+      "collectionWindow": {
+        "start": "2026-12-25T07:03:04+08:00",
+        "end": "2026-12-28T07:03:04+08:00",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "google-gemini-crypto-misuse-guardrails-20261227",
+          "title": "Google为Gemini部署密码安全滥用防护，继续支持防御性迁移工作",
+          "summary": "Google DeepMind宣布，已开始为Gemini Carbon和Neon部署专门防护，限制将模型用于破坏广泛使用的密码保护，并计划进一步明确生成式AI使用政策。公告同时表示，防御方仍可用Gemini迁移到后量子密码方案、集成密码库和开展安全审查。",
+          "whyItMatters": "编辑解读：模型供应商对高风险用途的边界进一步细化；开发者需要区分禁止用途、正常防御工作与可能发生的误拒绝。",
+          "context": "原文发布：2026-12-27 14:50:31 UTC。读取范围：DeepMind官方公告全文及页面发布时间元数据；未研究或验证任何密码攻击。此为供应商使用政策与防护部署，不是新法律，也不构成防护有效性的独立证明；公告承认可能误拒绝并将继续调整。",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "publisher": "Google DeepMind",
+          "publishedAt": "2026-12-27T14:50:31Z",
+          "retrievedAt": "2026-12-27T22:59:18Z",
+          "category": "policy",
+          "tags": [
+            "使用政策",
+            "密码安全",
+            "防御性迁移"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "sk-hynix-hbm4e-mass-production-20261227",
+          "title": "SK hynix宣布8层32GB HBM4E启动量产，先供客户认证与系统优化",
+          "summary": "SK hynix宣布完成HBM4E开发并提前启动8层32GB产品量产。公司称该产品每引脚速率超过16Gbps，较HBM4能效提高超过20%，采用1c DRAM、12nm底部逻辑芯片和Advanced MR-MUF封装；早期产出将用于客户认证与系统级优化。",
+          "whyItMatters": "编辑解读：高带宽内存是AI加速器供给的重要环节，量产启动与客户认证进度值得分别跟踪。",
+          "context": "原文发布：2026-12-27（首尔日期）。读取范围：公司新闻稿全文；量产与客户认证阶段按公司原文整理。性能为厂商口径，未独立测试；未公布主要客户具体供货时间，不把量产启动等同于所有客户已完成认证或全面放量。",
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+          "publisher": "SK hynix",
+          "publishedAt": "2026-12-27",
+          "retrievedAt": "2026-12-27T23:00:09Z",
+          "category": "product",
+          "tags": [
+            "AI硬件",
+            "HBM4E",
+            "高带宽内存"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "fastapi-01690-mcp-support-20261227",
+          "title": "FastAPI 0.169.0正式加入MCP支持，工具鉴权需单独配置",
+          "summary": "FastAPI 0.169.0增加app.mcp()与FastMCP集成，可在同一应用提供MCP工具和HTTP接口。官方教程说明，简单函数可以复用，但HTTP接口使用的FastAPI依赖及全局依赖不会自动应用到MCP工具；MCP服务需使用相应认证配置。",
+          "whyItMatters": "编辑解读：既有Python服务接入智能体工具更方便，同时需要明确两类接口的认证边界，避免误以为已有HTTP鉴权会自动覆盖工具调用。",
+          "context": "原版本发布：2026-12-27 12:53:17 UTC。读取范围：GitHub发布说明、合并记录和官方MCP教程的接口复用、依赖与认证部分；未安装或运行。此处报道新增协议集成，不将自动生成工具理解为所有现有接口已安全开放。",
+          "url": "https://github.com/fastapi/fastapi/releases/tag/0.169.0",
+          "publisher": "FastAPI",
+          "publishedAt": "2026-12-27T12:53:17Z",
+          "retrievedAt": "2026-12-27T23:00:52Z",
+          "category": "opensource",
+          "tags": [
+            "MCP",
+            "Python",
+            "工具鉴权"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "openmoss-eta-rl-27b-weights-20261226",
+          "title": "近期精选补充｜OpenMOSS公开ETA-RL-27B权重，披露跨框架机器人仿真结果",
+          "summary": "OpenMOSS公开经可验证奖励强化学习后训练的27B多模态机器人智能体权重，基座为Qwen3.8-27B，采用Apache 2.0许可。模型卡在五种编程智能体框架、六类基准共438项任务的2190次仿真中报告1736次成功，成功率79.27%。",
+          "whyItMatters": "编辑解读：可下载权重和明确执行接口，为检验通用多模态模型如何承担机器人任务提供了复现实验入口。",
+          "context": "近期精选补充。模型库创建：2026-12-26 05:41:41 UTC，权重与模型卡于当日公开。读取范围：官方模型卡全文及模型库元数据，未下载运行。数字针对该BF16检查点、指定Clean MCP设置与离线验证器；不能推断量化版本或实体机器人有相同表现，也未套用较早ETA0项目的真机展示结果。",
+          "url": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B",
+          "publisher": "OpenMOSS / 上海创智学院",
+          "publishedAt": "2026-12-26T05:41:41Z",
+          "retrievedAt": "2026-12-27T22:58:52Z",
+          "category": "opensource",
+          "tags": [
+            "机器人智能体",
+            "开放权重",
+            "强化学习",
+            "近期精选补充"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "mockdock-fragment-constrained-evaluation-20261226",
+          "title": "近期精选补充｜MOCKDOCK用实验结构评估化学语言模型，区分对接分数与分子合理性",
+          "summary": "MOCKDOCK提出保留配体核心片段的分子生成评测，并用晶体学姿态检查对接结果。作者在相同评估预算下比较九个化学语言模型、七套蛋白质—配体系统，发现结果高度依赖起始片段；分数较好的候选也可能更难合成或存在结构问题。",
+          "whyItMatters": "编辑解读：药物发现模型需要同时检查结构依据、化学合理性和可合成性，单看优化分数可能遗漏实际使用障碍。",
+          "context": "近期精选补充。bioRxiv v1公开日期：2026-12-26；DOI字符串中的12月17日不是公开发布日期。读取范围：bioRxiv官方API提供的完整摘要与版本元数据；正文网页受限，未阅读全文或复现。结论限于作者选择的系统、片段及评估预算，属于未完成同行评审的预印本。",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774895v1",
+          "publisher": "Shu-Hang Lin等 / bioRxiv",
+          "publishedAt": "2026-12-26",
+          "retrievedAt": "2026-12-27T22:59:40Z",
+          "category": "research",
+          "tags": [
+            "AI for Science",
+            "分子评测",
+            "结构核验",
+            "近期精选补充"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "deeproot-low-field-mri-root-phenotyping-20261226",
+          "title": "近期精选补充｜DeepRoot结合低场MRI与深度学习，测量土壤中三维根系",
+          "summary": "DeepRoot研究将低场磁共振成像、超分辨率和保留拓扑结构的分割方法结合，用于原位观察植物根系。作者报告，相较分割基线，分支检测和骨架覆盖改善；匹配植株的分支数量与平均长度也与收获测量呈正相关。",
+          "whyItMatters": "编辑解读：不破坏土壤中的根系就能量化空间结构，有助于研究水分和土壤条件对植物生长的影响。",
+          "context": "近期精选补充。bioRxiv v1公开：2026-12-26。读取范围：bioRxiv官方API的完整摘要、作者与版本元数据；正文网页受限，未审读完整样本量、统计方法或运行模型。摘要报告的相关性不等于因果效应，也未据此宣称已获得跨作物、跨设备的普适性能。属预印本。",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774796v1",
+          "publisher": "Hongwei Bran Li等 / bioRxiv",
+          "publishedAt": "2026-12-26",
+          "retrievedAt": "2026-12-27T22:59:40Z",
+          "category": "research",
+          "tags": [
+            "AI for Science",
+            "植物表型",
+            "低场MRI",
+            "近期精选补充"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "h2corporation-series-a-2-3b-yen-20261225",
+          "title": "近期精选补充｜H2Corporation融资23亿日元，扩展建材估算与订单AI",
+          "summary": "H2Corporation公告完成23亿日元A轮融资，由Brick & Mortar Ventures与NEA共同领投，Coral Capital等参与。公司提供AISP建材业务AI平台，资金计划用于日美澳市场拓展、图纸理解与业务智能体研发，以及交付和销售团队扩充。",
+          "whyItMatters": "编辑解读：融资聚焦图纸、产品选择、报价与订单等具体流程，为观察行业AI如何嵌入现有业务系统提供商业案例。",
+          "context": "近期精选补充。企业原始新闻稿发布：2026-12-25 15:04（日本时间）。读取范围：公司在PR TIMES发布的融资、产品定位与资金用途全文；未核验银行到账或客户效果。金额按日元保留；客户覆盖及增长为企业自述，计划用途不等于已经实现的业务收益。",
+          "url": "https://prtimes.com/main/html/rd/p/000000005.000148057.html",
+          "publisher": "H2Corporation / PR TIMES",
+          "publishedAt": "2026-12-25T15:04:00+09:00",
+          "retrievedAt": "2026-12-27T23:00:00Z",
+          "category": "business",
+          "tags": [
+            "融资",
+            "建筑AI",
+            "行业智能体",
+            "近期精选补充"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "mise-coding-agent-plugins-release-20261227",
+          "title": "mise新增编程智能体插件，让项目工具环境与信任边界一起生效",
+          "summary": "mise的新版本为OpenCode、Pi、Codex、Copilot CLI和Cursor提供插件或技能入口。OpenCode与Pi插件可把项目工具及环境配置加载到命令中，并要求项目已获信任；插件不会代替用户信任项目或安装工具，也调整了智能体环境中的自动信任行为。",
+          "whyItMatters": "编辑解读：编程智能体常跳过交互式终端的初始化过程，明确加载项目环境并保留信任检查，有助于减少执行条件不一致。",
+          "context": "实际发布：2026-12-27 13:11:00 UTC；版本标签为v2026.12.20，不能把标签中的日期当作发布日期。读取范围：原仓库完整智能体插件说明及相关兼容限制，未安装插件。自动环境激活需要本次新增的require-trust支持，不能假设所有旧版客户端行为相同。",
+          "url": "https://github.com/jdx/mise/releases/tag/v2026.12.20",
+          "publisher": "jdx / mise",
+          "publishedAt": "2026-12-27T13:11:00Z",
+          "retrievedAt": "2026-12-27T23:00:00Z",
+          "category": "opensource",
+          "tags": [
+            "编程智能体",
+            "开发环境",
+            "项目信任"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "mcp2cli-450-source-bound-credentials-20261226",
+          "title": "近期精选补充｜mcp2cli 4.5.0收紧已保存工具的来源绑定，并完善API参数校验",
+          "summary": "mcp2cli 4.5.0要求已保存工具继续使用保存时的来源，带凭据的工具还约束基础地址，降低把保存凭据发送到其他来源的风险。版本同时完善OpenAPI与GraphQL的空值、枚举和重复参数处理，并新增保存GraphQL端点及发送原始文本请求体的能力。",
+          "whyItMatters": "编辑解读：将API动态变为CLI供智能体调用时，来源与参数语义必须稳定，凭据绑定和严格校验直接影响工具执行可靠性。",
+          "context": "近期精选补充。原版本发布：2026-12-26 22:47:04 UTC。读取范围：原仓库发布说明全文及README产品定位，未运行工具或复现安全问题。部分原先被容忍的参数现在报错，属于兼容性变化；此条报道具体来源保护与校验变化，不泛称工具已无安全风险。",
+          "url": "https://github.com/knowsuchagency/mcp2cli/releases/tag/v4.5.0",
+          "publisher": "knowsuchagency / mcp2cli",
+          "publishedAt": "2026-12-26T22:47:04Z",
+          "retrievedAt": "2026-12-27T23:00:00Z",
+          "category": "opensource",
+          "tags": [
+            "MCP",
+            "工具安全",
+            "API适配",
+            "近期精选补充"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "neutrino2-vulkan-cpu-backends-20261227",
+          "title": "Neutrino-2新增Vulkan后端，扩展至AMD与Intel GPU",
+          "summary": "Fermion Research在12月27日的运行时0.3.41更新中加入可选Vulkan后端，使Neutrino-2可在Linux x86_64与Windows x64的AMD、Intel及NVIDIA GPU上运行，无需CUDA或PyTorch。此前一天的0.3.40也增加了面向无兼容GPU机器的CPU后端。",
+          "whyItMatters": "编辑解读：新硬件后端扩大了可评估设备范围，实际速度、内存需求与算子兼容性仍需按设备测试。",
+          "context": "更新日期：2026-12-27；CPU支持为12月26日。读取范围：官方更新日志0.3.40至0.3.43相关条目，并核对原模型说明；未安装或测速。模型首次发布已在12月24日归档报道，本条仅收录新增后端这一实质进展。模型沿用Fermion Community License 1.1，性能数字为厂商测试，本条不作跨设备速度外推。",
+          "url": "https://www.fermionresearch.com/changelog/",
+          "publisher": "Fermion Research",
+          "publishedAt": "2026-12-27",
+          "retrievedAt": "2026-12-27T23:00:30Z",
+          "category": "product",
+          "tags": [
+            "本地推理",
+            "Vulkan",
+            "硬件适配"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-27T23:03:04.408Z"
+}
