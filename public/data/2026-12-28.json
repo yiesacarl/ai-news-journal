@@ -197,7 +197,206 @@
           "importance": 3
         }
       ]
+    },
+    "evening": {
+      "publishedAt": "2026-12-28T11:12:35Z",
+      "searchCount": 72,
+      "collectionWindow": {
+        "start": "2026-12-25T11:04:26Z",
+        "end": "2026-12-28T11:12:35Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "npc-ai-law-draft-first-reading-20261228",
+          "title": "人工智能法草案首次提请审议，拟建立分类分级治理体系",
+          "summary": "新华社报道，人工智能法草案于12月28日首次提请十四届全国人大常委会第二十六次会议审议。草案共六章八十一条，提出完善国家人工智能统筹协调机制、全生命周期风险防范及分类分级动态监管，并涉及伦理规范、创新应用和法律责任。",
+          "whyItMatters": "编辑解读：这将影响模型研发与应用服务的制度环境。当前进展是草案首次审议，具体合规义务仍需跟踪草案全文和后续立法程序。",
+          "context": "原文发布：2026-12-28 10:09:09（北京时间）。读取范围：新华社官方报道全文；未取得八十一条草案全文。文中内容均为报道披露的草案要点，不代表法律已经通过或生效。",
+          "url": "https://www1.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+          "publisher": "新华社",
+          "publishedAt": "2026-12-28T10:09:09+08:00",
+          "retrievedAt": "2026-12-28T11:06:06.226423Z",
+          "category": "policy",
+          "tags": [
+            "中国资讯",
+            "人工智能法",
+            "立法进展"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "dexmal-dm1-flash-open-release-20261228",
+          "title": "原力灵机开放DM1-Flash：50亿参数模型统一机器人推理与动作",
+          "summary": "原力灵机在OpenDM官方仓库宣布发布DM1-Flash，提供模型权重和推理入口，同一策略支持先推理再行动或直接生成动作。项目公开跨机型推理接口与多项评测；其中RoboChallenge Zero的8项真机任务上，作者报告成功率35%、平均用时166.13秒。",
+          "whyItMatters": "编辑解读：开放权重与部署说明让开发者能在自有机器人上检查推理、延迟和动作之间的取舍，比单次演示更便于比较和验证。",
+          "context": "官方仓库公告日期：2026-12-28，未提供具体公告时刻。读取范围：官方英文及中文README的发布记录、评测表、部署条件和开放范围；未审读PDF技术报告、下载权重或运行真机。结果为项目自报，限相应基准；该真机基准中成功率并非表内最高。README明确DM1-Flash的SFT代码与配方仍待后续发布，不能据此宣称训练链路已全部开放。",
+          "url": "https://github.com/dexmal/opendm/blob/main/README.zh-CN.md",
+          "publisher": "原力灵机 Dexmal / OpenDM",
+          "publishedAt": "2026-12-28",
+          "retrievedAt": "2026-12-28T11:12:35Z",
+          "category": "opensource",
+          "tags": [
+            "中国资讯",
+            "具身智能",
+            "开放权重",
+            "机器人"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "mirros-angel-plus-funding-20261228",
+          "title": "MirroS完成天使+轮融资，产业投资方加入物理AI训练环境路线",
+          "summary": "36氪采访报道及投资方星连资本文章披露，通用物理基础模型公司MirroS近日完成天使+轮融资，新增禾赛科技、达晨财智、国开金融、理想汽车和中关村科学城基金等股东。公司尝试以多模态代码构建可执行环境，让智能体训练与环境校准形成反馈循环。",
+          "whyItMatters": "编辑解读：设备厂商参与投资，为物理模型获得真实场景反馈提供了合作可能；是否能稳定转化为跨设备能力，仍需实际部署与独立评测验证。",
+          "context": "报道发布：2026-12-28 10:47（北京时间）；星连资本文章同日15:53发布。读取范围：36氪采访正文及投资方在36氪发布的全文（https://eu.36kr.com/zh/p/4131583566701321）。资金口径有差异：报道写三轮累计超亿美元，投资方写累计近亿美元；本条不据此给出精确总额，也不把累计金额当成本轮金额。融资具体交割日未披露，文中技术路线为团队主张，既有研究不作今日新发布。",
+          "url": "https://eu.36kr.com/zh/p/4131289995912713",
+          "publisher": "36氪·智能涌现 / 星连资本交叉核验",
+          "publishedAt": "2026-12-28T10:47:00+08:00",
+          "retrievedAt": "2026-12-28T11:09:54.071342Z",
+          "category": "business",
+          "tags": [
+            "中国资讯",
+            "物理AI",
+            "融资",
+            "训练环境"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "freehand-native-windows-v020-20261226",
+          "title": "近期精选补充｜Freehand新增原生Windows预览与不中断工作的问答",
+          "summary": "微软Freehand v0.2.0让桌面、终端、无界面和网页模式可在Windows原生运行，命令通过Git Bash执行。模型可以提出最多三个问题并继续独立步骤，运行中的对话也能切换已保存连接；版本同时加入远程MCP浏览器登录。",
+          "whyItMatters": "编辑解读：此次更新增加平台支持和长任务交互能力，Windows开发者可用同一工具检查智能体工作流程，遇到缺失信息也能减少完全停等。",
+          "context": "近期精选补充。GitHub版本发布时间：2026-12-26 15:15:28 UTC（北京时间23:15:28）。读取范围：官方完整版本说明及README；未安装或执行工具。Windows仍为预览，ACP需WSL2，持久MCP服务在Windows每次调用会重启。README说明当前没有沙箱、模型命令使用运行账户权限；不能把预览版描述为已完成隔离保护。",
+          "url": "https://github.com/microsoft/FreeHand/releases/tag/v0.2.0",
+          "publisher": "Microsoft / Freehand",
+          "publishedAt": "2026-12-26T15:15:28Z",
+          "retrievedAt": "2026-12-28T11:12:35Z",
+          "category": "opensource",
+          "tags": [
+            "编程智能体",
+            "Windows",
+            "MCP",
+            "近期精选补充"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "proteomeflow-multifactor-analysis-preprint-20261227",
+          "title": "近期精选补充｜ProteomeFlow把多因素蛋白质组分析做成本地可视化流程",
+          "summary": "ProteomeFlow预印本介绍一款免费、开源的本地桌面应用，将质谱搜索后的数据导入、节点树流程编辑、统计分析和质量控制图表放在统一界面。作者将工具定位于现代蛋白质组学的数据处理瓶颈，兼顾非专业用户与复杂多层数据的交互探索。",
+          "whyItMatters": "编辑解读：科研工具精选。可视化流程有助于让分析设置和结果更容易沟通；是否真正改善复现，还需要检查代码、项目保存方式与具体数据处理选择。",
+          "context": "近期精选补充。bioRxiv v1公开日期：2026-12-27；DOI中的12月17日不是公开发布日期。读取范围：bioRxiv官方API的完整摘要与版本元数据（https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.17.771069）；正文网页限流，未阅读全文、检查源代码许可或安装软件。免费开源是摘要中的作者表述，不能据摘要认定各分析方法均已独立复现；属未同行评审预印本。",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.771069v1",
+          "publisher": "Yujia Zhang等 / bioRxiv",
+          "publishedAt": "2026-12-27",
+          "retrievedAt": "2026-12-28T11:10:08.453223Z",
+          "category": "research",
+          "tags": [
+            "科研工具",
+            "蛋白质组学",
+            "可视化",
+            "近期精选补充"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "crop-knowledge-grounded-multimodal-preprint-20261227",
+          "title": "近期精选补充｜作物病害研究把视觉识别接到可检索农学知识",
+          "summary": "一项预印本将病害区域检测、图像分类、农学知识检索和英乌尔都双语回答串联。作者在14种作物、91类病害的123,588张图像上训练分类器，报告测试准确率95.10%；区域检测在留出图像上的mAP@50为69.12%，表明识别链路各环节能力存在差距。",
+          "whyItMatters": "编辑解读：相比只给病名的识别器，把回答与知识条目关联，更接近农业咨询的实际流程。检测误差和知识覆盖仍会影响最终建议，不能由分类分数直接推出田间效果。",
+          "context": "近期精选补充。bioRxiv v1公开：2026-12-27。读取范围：官方API的完整摘要和元数据（https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.17.775039）；未阅读全文、检查数据划分或复现模型。摘要的性能来自作者设定的图像测试与检索任务，未披露可据以确认的田间随机试验；不将生成建议作为已经验证的农艺处置。属预印本。",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.775039v1",
+          "publisher": "Hafiz Umer Draz等 / bioRxiv",
+          "publishedAt": "2026-12-27",
+          "retrievedAt": "2026-12-28T11:10:14.620616Z",
+          "category": "research",
+          "tags": [
+            "AI for Science",
+            "农业AI",
+            "多模态",
+            "近期精选补充"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "metabolic-span-ml-regression-preprint-20261227",
+          "title": "近期精选补充｜机器学习估计代谢物之间的反应跨度，辅助补齐代谢网络",
+          "summary": "肯塔基大学研究团队以KEGG数据构建代谢物配对任务，用多层感知机预测反应原子数与映射原子数，以估计化合物在代谢网络中的距离。作者报告，最大训练集对应的最佳模型在两类回归上R²均超过0.99、MAE不高于0.16，目标是辅助解释缺少网络注释的代谢物。",
+          "whyItMatters": "编辑解读：这提供了一种把结构信息连接到生物网络位置的计算思路，可帮助提出后续注释假设；预测跨度本身还不能证明真实代谢反应或生理通路存在。",
+          "context": "近期精选补充。bioRxiv v1公开：2026-12-27。读取范围：bioRxiv官方API完整摘要及元数据（https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.17.774951）；未审读正文的数据划分、外部验证或运行代码。指标限KEGG衍生数据及作者选定的回归设置，摘要不足以排除相关化合物跨集合带来的泛化影响。属预印本。",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774951v1",
+          "publisher": "E. L. Su等 / bioRxiv",
+          "publishedAt": "2026-12-27",
+          "retrievedAt": "2026-12-28T11:10:43.449986Z",
+          "category": "research",
+          "tags": [
+            "AI for Science",
+            "代谢组学",
+            "机器学习",
+            "近期精选补充"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "nqe-tensor-network-medmnist-preprint-20261227",
+          "title": "近期精选补充｜医学影像研究用张量网络加速量子核模拟，区分模拟收益与硬件优势",
+          "summary": "研究者在四个MedMNIST数据集、六或八个主成分的降维输入上比较神经量子嵌入与分类流程。摘要报告，cuTensorNet张量收缩让量子核模拟计算加速约25至54倍；六主成分时NQE加经典SVC的MCC在四个数据集均最高，八主成分时含量子核的组合在其中三个更高。",
+          "whyItMatters": "编辑解读：结果提示，特征表示和模拟实现可能比笼统的“量子AI”标签更值得比较。其意义是条件明确的算法实验，不能推出真实量子硬件优于经典计算或临床诊断获益。",
+          "context": "近期精选补充。bioRxiv v1公开：2026-12-27。读取范围：官方API完整摘要与元数据（https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.17.774947）；未审读正文、统计显著性或复现。实验只涉及DermaMNIST、PneumoniaMNIST、RetinaMNIST和TissueMNIST的特定降维设置；加速对象是模拟量子核求值，不是完整诊断系统，也非真实量子设备加速证明。属预印本。",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774947v1",
+          "publisher": "Astuti等 / bioRxiv",
+          "publishedAt": "2026-12-27",
+          "retrievedAt": "2026-12-28T11:10:36.593697Z",
+          "category": "research",
+          "tags": [
+            "机器学习",
+            "医学影像",
+            "张量网络",
+            "近期精选补充"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "dart-proteomics-replication-preprint-20261226",
+          "title": "近期精选补充｜DART按跨研究方向一致性寻找可重复的蛋白质组信号",
+          "summary": "DART预印本提出跨研究复现检验，关注分子变化方向是否一致，并通过打乱疾病标签估计假发现率。作者汇总14项帕金森病蛋白质组研究、约1,100人及24个病例对照分层，找到127个在至少四个分层同向变化的蛋白，报告经验假发现率0.027。",
+          "whyItMatters": "编辑解读：科研方法精选。为AI与科学数据分析提供更可靠的候选信号，需要先处理研究间不一致；这项统计框架提示，简单交集显著结果清单可能丢失可重复的弱效应。",
+          "context": "近期精选补充。bioRxiv v1公开：2026-12-26。读取范围：bioRxiv官方API完整摘要、版本与作者元数据（https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.17.774723）；未阅读全文、审核代码或重分析数据。DART是统计复现框架，不将其包装成新大模型；跨分层一致不等于独立临床验证、因果关系或诊断可用性。属预印本。",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774723v1",
+          "publisher": "Peter Cimermancic等 / bioRxiv",
+          "publishedAt": "2026-12-26",
+          "retrievedAt": "2026-12-28T11:10:51.551299Z",
+          "category": "research",
+          "tags": [
+            "科研方法",
+            "可重复性",
+            "蛋白质组学",
+            "近期精选补充"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "hermes-file-history-memory-review-v112-20261228",
+          "title": "Hermes Agent增加文件历史与记忆变更审阅，让智能体改动更可检查",
+          "summary": "Hermes Agent v1.1.2的官方版本说明披露，桌面端加入文件历史预览、比较与恢复，待写入记忆可先在对话框审阅，受保护文件写入的审批卡也显示具体差异。这次整合覆盖桌面、CLI和容器等渠道，另包含跨机器聊天与保存SSH机器等功能。",
+          "whyItMatters": "编辑解读：文件差异、历史恢复和记忆审阅直接影响用户能否检查智能体改动，是比版本号或合并数量更实质的工作流变化。",
+          "context": "GitHub发布时间：2026-12-28 02:40:07 UTC（北京时间10:40:07）；说明正文另标Release Date为12月27日，本条使用实际发布记录。读取范围：官方完整release正文、开放下载渠道及已知问题，未安装测试。版本说明列有Linux桌面与Windows安装升级等失败测试获发布豁免，并披露浏览器跨机聊天窗口的连接问题；不据“stable”标签认定已全面验证。",
+          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+          "publisher": "Nous Research / Hermes Agent",
+          "publishedAt": "2026-12-28T02:40:07Z",
+          "retrievedAt": "2026-12-28T11:12:35Z",
+          "category": "opensource",
+          "tags": [
+            "智能体",
+            "文件版本",
+            "记忆审阅"
+          ],
+          "importance": 3
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-27T23:03:04.408Z"
+  "updatedAt": "2026-12-28T11:12:52.571Z"
 }
