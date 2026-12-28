@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-28T23:09:29Z",
+      "searchCount": 41,
+      "collectionWindow": {
+        "start": "2026-12-26T23:01:23Z",
+        "end": "2026-12-28T23:09:29Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "20261229-morning-hypa",
+          "title": "腾讯公布 Hypa：复用编程智能体框架执行机器人任务",
+          "summary": "Hypa 用五个机器人接口连接现有编程智能体，并用 AutoRoboTask 合成仿真任务。团队报告：在 RoboDojo 与 RoboTwin 2.0 C2R 两项仿真基准上，经过轨迹训练的 Hy4-Hypa 平均 pass@1 从 Hy4 的34.0%升至64.7%。",
+          "whyItMatters": "把工具接口、环境合成和训练放在同一体系中，提供了研究通用智能体如何迁移到机器人任务的具体路径。",
+          "context": "原文对外公开于2026-12-28 19:30（北京时间）；官方接口另有12月25日内部发布字段，展示日期为12月28日，按对外公开时间收录。已读官方技术博客正文与实验条件，并与IT之家12月28日报道核对。上述成绩来自仿真、作者评测，使用512k上下文且每场景最多6小时；真机验证和框架开源仍列为后续计划，不能视作已经落地。",
+          "url": "https://hy.tencent.com/research/hypa?langVersion=zh",
+          "publisher": "腾讯混元 Hypa Team",
+          "publishedAt": "2026-12-28T19:30:00+08:00",
+          "retrievedAt": "2026-12-29T07:08:00+08:00",
+          "category": "research",
+          "tags": [
+            "具身智能",
+            "机器人",
+            "仿真评测"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261229-morning-magi2-weights",
+          "title": "MAGI-2 发布权重与推理代码，商用仍需另行授权",
+          "summary": "Sand AI 的 MAGI-2 模型仓库于12月28日提交权重，配套代码支持文本、首帧图像或参考素材驱动的音视频联合生成。公开配置为540p或720p；项目说明列出482B总参数、约27B激活参数。",
+          "whyItMatters": "研究者可以检查并部署此前以托管服务提供的模型，但许可和显存门槛决定了它的实际可用范围。",
+          "context": "权重提交时间为2026-12-28 15:57 UTC；已读官方README、Hugging Face提交记录及MAGI社区许可，许可文本标注12月29日。本条报道开放下载这一新进展，非模型首次发布。默认部署要求8张约240GB显存GPU；不把托管版的1080p能力套用到公开推理代码。许可限制商用，营利组织内部评估也需单独书面授权，不能称为自由商用开源。未运行模型或验证生成质量。",
+          "url": "https://github.com/SandAI-org/MAGI-2",
+          "publisher": "Sand AI",
+          "publishedAt": "2026-12-28T15:57:01Z",
+          "retrievedAt": "2026-12-29T07:07:45+08:00",
+          "category": "opensource",
+          "tags": [
+            "开放权重",
+            "视频生成",
+            "模型许可"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261229-morning-dtocr",
+          "title": "蚂蚁 DT-OCR-1.0 公开权重与代码，提供文档解析复现流程",
+          "summary": "蚂蚁数科公开约0.8B参数的 DT-OCR-1.0 权重及代码，采用Apache 2.0许可。完整页面解析先由 PP-DocLayoutV4 划分版面，再识别文字、表格和公式并组装Markdown；项目同时提供OmniDocBench评测复现指南。",
+          "whyItMatters": "对论文、财报和多页PDF处理，布局与识别的组合方式比单看识别模型参数量更有参考价值，也便于团队复核实验。",
+          "context": "原文新闻栏标明2026-12-28公开权重与代码，Hugging Face模型仓库同日创建；12月21日已发布CLI等功能，不将其作为今天的新功能。已读官方README的架构、许可、日期与评测说明。作者报告OmniDocBench v1.6（1651页）97.83分，属于两阶段管线成绩；部分对照模型分数引用其他模型卡，非全部同环境重测。技术报告尚待发布，本次未实际运行复现。",
+          "url": "https://github.com/ant-research/DT-OCR",
+          "publisher": "蚂蚁数科 / ant-research",
+          "publishedAt": "2026-12-28",
+          "retrievedAt": "2026-12-29T07:03:00+08:00",
+          "category": "opensource",
+          "tags": [
+            "OCR",
+            "文档解析",
+            "可复现工具"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261229-morning-pipc-agent-privacy",
+          "title": "韩国发布智能体隐私处理指南，明确最小权限与运营方责任",
+          "summary": "韩国个人信息保护委员会12月28日发布智能体隐私处理指南并更新风险管理模型，要求按实际数据处理关系明确企业责任、限制任务所需权限，并让用户查看、修改和删除智能体记忆。高影响或难以撤销的动作需匹配更强控制。",
+          "whyItMatters": "随着智能体连接邮箱、购物与预约服务，责任划分、数据流记录和动作审批正成为产品设计中的实际要求。",
+          "context": "已读政府公告正文，正文明确12月28日发布，附件也标注当日11时；网页登记日期为12月24日，二者不能混同。阅读范围为公告正文与附件目录，未通读68页指南。它是在现行《个人信息保护法》框架下给出解释和实施建议，并非新法律；数据保护责任须按参与方实际处理角色判断，不能简化为所有责任一律归同一厂商。",
+          "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762",
+          "publisher": "韩国个人信息保护委员会（PIPC）",
+          "publishedAt": "2026-12-28T11:00:00+09:00",
+          "retrievedAt": "2026-12-29T07:06:00+08:00",
+          "category": "policy",
+          "tags": [
+            "智能体",
+            "隐私",
+            "韩国"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261229-morning-tinkerbee",
+          "title": "TinkerBee 用文献与代谢模型连接科学假设和实验验证",
+          "summary": "一项新预印本提出 TinkerBee：从4149篇文献中提取标准化事实，为解脂耶氏酵母重建代谢模型。作者报告模型在207种碳源上的生长表型一致率为94.2%，并通过实验检验了部分由系统提出的代谢路径假设。",
+          "whyItMatters": "它把智能体输出约束到可计算的生物模型和可检验假设，提供了评估AI科学发现过程的一种具体案例。",
+          "context": "bioRxiv官方API记录v1发表于2026-12-28；DOI中的12月22日并非公开发布日期。仅读官方API提供的完整摘要及日期、版本元数据，未读全文、核查实验原始数据或运行系统。上述为作者报告，尚未经同行评审；单一酵母案例不能证明系统能普遍替代生物学研究。",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776212v1",
+          "publisher": "Piao等 / bioRxiv",
+          "publishedAt": "2026-12-28",
+          "retrievedAt": "2026-12-29T07:06:30+08:00",
+          "category": "research",
+          "tags": [
+            "AI科学发现",
+            "代谢建模",
+            "预印本"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261229-morning-duo12-distill",
+          "title": "Duo 1.2 推进全双工音视频交互，蒸馏权重可供研究",
+          "summary": "inclusionAI 为 Duo 1.2 提供四步蒸馏的 Realization 权重，配合基础包中的 Intent 等组件进行持续音视频交互。项目展示边听边回应、打断与角色生成能力；蒸馏包不是可独立运行的完整模型。",
+          "whyItMatters": "把交互意图与音视频实现分开，有助于研究实时多模态对话如何兼顾响应速度与连续生成。",
+          "context": "近期精选补充：蒸馏包首批文件于2026-12-27 10:54 UTC上传；项目公告将1.2权重发布列为12月28日，同日有检查点元数据修复。已读官方README、模型卡、提交记录和权重许可，不将12月28日修复冒充首次上传。代码使用Apache 2.0，权重承接MiniMax H3社区许可，含地域与商用条件，不能混称无限制开源。长时间画面稳定性属于团队展示，未运行验证。",
+          "url": "https://huggingface.co/inclusionAI/Duo-1.2-distill",
+          "publisher": "inclusionAI",
+          "publishedAt": "2026-12-27T10:54:09Z",
+          "retrievedAt": "2026-12-29T07:07:45+08:00",
+          "category": "opensource",
+          "tags": [
+            "实时交互",
+            "多模态",
+            "近期精选补充"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "20261229-morning-meta-muse-warning",
+          "title": "德国消费者组织就 Muse 条款向 Meta 发出法律警告",
+          "summary": "下萨克森州消费者中心12月28日宣布，针对 Muse 的服务条款和网站经营者信息问题向 Meta 发出法律警告，重点质疑个人内容授权、第三方数据同意及费用变更条款。此次行动来自消费者组织，尚不是法院裁决。",
+          "whyItMatters": "能代用户访问邮件和联系人的智能体，会把原本分散的数据授权与合同责任集中到一个入口，相关争议值得产品团队跟踪。",
+          "context": "原文发布日期2026-12-28；已读消费者中心完整声明，并对照The Next Web同日阅读合同后的报道。对“追溯收费”的担忧属于该组织对条款的解释，TNW指出费用条文本身未直接写明追溯收费；不将指控写成已发生收费或已认定违法。TNW称未找到Meta公开回应，本次未独立通读全部合同。",
+          "url": "https://www.verbraucherzentrale-niedersachsen.de/pressemitteilungen/verbraucherzentrale-niedersachsen-mahnt-meta-wegen-kiagent-muse-ab-128272",
+          "publisher": "Verbraucherzentrale Niedersachsen",
+          "publishedAt": "2026-12-28",
+          "retrievedAt": "2026-12-29T07:07:00+08:00",
+          "category": "policy",
+          "tags": [
+            "Meta",
+            "智能体",
+            "消费者权益"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "20261229-morning-onkoloop",
+          "title": "OnKoLoop 研究发现：能提出可证伪假设，不等于有充分证据",
+          "summary": "OnKoLoop 将肿瘤学假设生成拆成可追踪的多阶段流程，比较本地与托管语言模型。作者在12个模型生成的256条假设中发现，“证据支持”平均评分仅0.36，而“可证伪性”为0.84；提取原始论断的数量与证据得分关系更强。",
+          "whyItMatters": "为AI科研助手提供了有用的评估视角：除了看最终假设是否像样，还应检查证据在哪个环节丢失。",
+          "context": "bioRxiv官方记录v1发表于2026-12-28。仅读官方API完整摘要与版本元数据，未读全文或运行其链接仓库。256条假设来自同一已发表IDO1研究的三次独立重复；评分主要依靠固定、盲化模型身份的LLM评委，专家核对中19/26个明确比较一致。相关性不是因果证明，结果亦不构成临床建议；预印本未经同行评审。",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.777024v1",
+          "publisher": "Surana等 / bioRxiv",
+          "publishedAt": "2026-12-28",
+          "retrievedAt": "2026-12-29T07:06:30+08:00",
+          "category": "research",
+          "tags": [
+            "科研智能体",
+            "证据评估",
+            "预印本"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "20261229-morning-sparse-genomics",
+          "title": "基因组研究用稀疏变量筛选降低维度，再比较机器学习模型",
+          "summary": "一项预印本先以贝叶斯线性模型定位相关区域，再把筛选特征交给下游学习器。在39125名UK Biobank参与者、2922种血浆蛋白的数据上，作者报告输入维度降低逾1100倍；筛选后的简单线性模型也改善了相对基线表现。",
+          "whyItMatters": "它提醒高维科学数据建模应同时比较特征选择与模型架构，性能改善可能并不主要来自更复杂的网络。",
+          "context": "bioRxiv官方记录v1发表于2026-12-28；仅读官方API完整摘要与日期、版本信息，未读全文或复现。摘要报告筛选后的线性模型相对近期深度学习基线改善6.9%，后续XGBoost与Kumo Tabular也有提升；这些均为作者所用数据和评价条件下的相对表现，不能外推成所有基因组任务的通用优势。未经同行评审。",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776461v1",
+          "publisher": "Koegler等 / bioRxiv",
+          "publishedAt": "2026-12-28",
+          "retrievedAt": "2026-12-29T07:06:30+08:00",
+          "category": "research",
+          "tags": [
+            "基因组学",
+            "特征选择",
+            "预印本"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "20261229-morning-clap-baq27",
+          "title": "CLAP-BAQ27 提议用防泄漏划分检验分子亲和力预测",
+          "summary": "CLAP-BAQ27 预印本围绕蛋白质—配体亲和力预测整理数据及严格训练验证划分，并比较四种模型与分子量基线。作者报告在该设置下，共折叠结构先验并未显著胜过仅用配体或蛋白化学计量基线。",
+          "whyItMatters": "药物研发模型的离线高分可能受数据重叠影响；严格划分和简单基线有助于检验模型是否学到了可迁移的关系。",
+          "context": "bioRxiv官方记录v1发表于2026-12-28；仅读官方API完整摘要与版本元数据，未读全文、下载数据或验证其划分。摘要未给出具体样本数及完整统计条件，因此不宣称所有结构模型无效。摘要对数据与训练模型使用将来时，不能写成已完整开放下载；结论未经同行评审，也不等于真实药物研发效果。",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776157v1",
+          "publisher": "Wander等 / bioRxiv",
+          "publishedAt": "2026-12-28",
+          "retrievedAt": "2026-12-29T07:06:30+08:00",
+          "category": "research",
+          "tags": [
+            "药物研发",
+            "数据泄漏",
+            "评测基准"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-28T23:09:36.369Z"
+}
