@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-31",
+  "editions": {
+    "morning": {
+      "publishedAt": "2026-12-30T23:07:39Z",
+      "searchCount": 31,
+      "collectionWindow": {
+        "start": "2026-12-27T23:07:39Z",
+        "end": "2026-12-30T23:07:39Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "20261231-morning-xiaomi-robotics2",
+          "title": "小米发布 Robotics-2，报告双机器人连续折箱20小时",
+          "summary": "小米公布新一代机器人基座模型，报告在未见场景中用同一套权重完成200余项任务，并在汽车工厂由两台机器人连续运行20小时、合计折叠3294个料箱。团队还展示了结合大模型规划的长流程家务任务。",
+          "whyItMatters": "研究重点开始从单次操作成功转向跨任务适应和长时间运行，能否持续处理偏差将影响机器人部署成本。",
+          "context": "官方技术文章发表于2026-12-30。已读正文的任务适应、工厂测试、架构及开放计划，未运行模型。200余项任务和20小时作业均为小米报告；工厂场景使用仿真补充数据并经多轮微调，不能当作全部零样本结果。官网仍写近期计划开放模型与API，不将技术发布等同于权重已可下载。",
+          "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+          "publisher": "小米机器人",
+          "publishedAt": "2026-12-30",
+          "retrievedAt": "2026-12-30T23:06:26Z",
+          "category": "research",
+          "tags": [
+            "机器人",
+            "具身智能",
+            "长期运行"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261231-morning-llada3-air",
+          "title": "LLaDA3.0-Air-Preview 开放权重，以自推测解码加速多模态推理",
+          "summary": "inclusionAI 公开基于124B总参数、5.5B激活参数MoE骨干的视觉语言模型。它用块扩散并行起草、再由自身自回归过程验证，无需另配起草模型；作者在同一模型的对照中报告通用任务端到端加速3.27倍。",
+          "whyItMatters": "把并行起草和验证整合进同一个模型，提供了研究扩散解码与现有推理服务结合的可检查实现。",
+          "context": "Hugging Face仓库于2026-12-30 08:16 UTC创建。已读官方模型卡的架构、速度评测、部署及限制，并核对仓库元数据。权重采用MIT许可；示例依赖指定SGLang分支及四GPU部署。速度比较对象是同一BF16模型的自回归解码，非所有模型或生产负载；质量与速度分别测量，本次未复现。",
+          "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "publisher": "蚂蚁 inclusionAI",
+          "publishedAt": "2026-12-30T08:16:34Z",
+          "retrievedAt": "2026-12-30T23:06:26Z",
+          "category": "opensource",
+          "tags": [
+            "开放权重",
+            "扩散语言模型",
+            "推理加速"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261231-morning-qwen-image35",
+          "title": "Qwen-Image-3.5 上线，支持多参考图、连续编辑与透明输出",
+          "summary": "千问上线图像生成与编辑模型Qwen-Image-3.5，单次最多接收10张参考图，支持区域圈选、掩码等编辑方式，并提供带Alpha通道的RGBA输出。官方还展示了连续多轮修改时保留主体细节的能力。",
+          "whyItMatters": "透明素材与多参考图控制能减少设计流程中抠图、合成和反复重做的步骤，连续编辑稳定性值得实际测试。",
+          "context": "已读QwenCloud官方模型更新记录和百炼2026-12-30对应条目，后者列明中国弹性区部署范围。官方宣称超过100轮编辑保持一致性，这是厂商能力描述，本次未独立测试，也不写成所有图片都能像素不变。核验范围为服务上架与功能文档，未调用API；这些公告未提供可下载权重，不据此称为开放权重模型。",
+          "url": "https://docs.qwencloud.com/changelog/models",
+          "publisher": "Qwen / 阿里云",
+          "publishedAt": "2026-12-30",
+          "retrievedAt": "2026-12-30T23:06:26Z",
+          "category": "product",
+          "tags": [
+            "图像生成",
+            "图像编辑",
+            "透明素材"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261231-morning-qwen-audio4",
+          "title": "Qwen-Audio-4 发布语音系列，Live 支持交流期间继续执行任务",
+          "summary": "百炼上架Qwen-Audio-4-Live、TTS和ASR系列。Live 由前台语音模型与后台推理模型协作，任务执行时用户仍可交流、补充或取消；ASR提供说话人标签与时间信息，流式版本可按需输出分角色转写。",
+          "whyItMatters": "语音助手的实用性取决于能否同时维持对话和任务状态，而不只是把文字回答朗读出来。",
+          "context": "官方更新条目标注2026-12-30。已读该日期下Live、TTS、ASR和流式ASR的功能说明，阅读范围为文档对应条目，未调用服务或测试时延。上述是服务能力说明，未将多语言数量、排行榜或低时延宣传作为独立实测结果；服务部署和接口条件仍需按具体模型文档核对。",
+          "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/newly-released-models",
+          "publisher": "阿里云百炼",
+          "publishedAt": "2026-12-30",
+          "retrievedAt": "2026-12-30T23:06:26Z",
+          "category": "product",
+          "tags": [
+            "语音交互",
+            "全双工",
+            "语音识别"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261231-morning-dreamlite2",
+          "title": "DreamLite2 开放推理代码和权重，移动版采用四步生成",
+          "summary": "字节跳动公开DreamLite2的Base与Mobile模型包及推理代码，统一图像生成和编辑。模型采用0.39B参数的DiT骨干；蒸馏后的Mobile版本使用四步去噪，支持单图编辑和多参考图组合。",
+          "whyItMatters": "它提供了可检查的端侧图像生成路线，但完整部署成本还取决于文本编码器等组件，不能只按骨干参数量判断。",
+          "context": "权重仓库首建于2026-12-30，模型包于13:32 UTC上传；本条报道下载材料发布，不把较早的论文当作当天首发。已读官方GitHub README、模型卡与上传记录。代码为Apache 2.0，权重为CC BY-NC 4.0、限制商用。作者的iPhone 17 Pro四步1024×1024测试不含加载、编译和预热；多图合成耗时更长，不能统称全部任务三秒内完成。未运行复现。",
+          "url": "https://github.com/bytedance/DreamLite2",
+          "publisher": "ByteDance",
+          "publishedAt": "2026-12-30T13:32:46Z",
+          "retrievedAt": "2026-12-30T23:06:26Z",
+          "category": "opensource",
+          "tags": [
+            "端侧AI",
+            "图像编辑",
+            "模型许可"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261231-morning-google-code-disclosure",
+          "title": "近期精选补充｜Google 披露测试环境代码外泄，权重是否失窃仍不明确",
+          "summary": "Google披露，12月24日至25日有人利用涉及员工凭据的漏洞进入独立云测试环境，取得两个Gemini模型版本的代码副本。公司称已切断访问，未发现客户、用户或训练数据遭未授权访问的迹象。",
+          "whyItMatters": "模型安全既涉及输出约束，也取决于测试环境、身份凭据和代码资产的保护；泄露范围需要持续依靠正式披露确认。",
+          "context": "近期精选补充：Google原文发布于2026-12-29，事件发生于12月24日至25日。已读官方完整声明，并交叉阅读The Verge 12月30日报道及The Decoder更新。官方只确认代码副本，未明确模型权重是否失窃；不把社交平台猜测写成事实。未发现其他数据访问属于Google目前调查判断，本次无法独立取证。",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "publisher": "Google",
+          "publishedAt": "2026-12-29",
+          "retrievedAt": "2026-12-30T23:06:26Z",
+          "category": "community",
+          "tags": [
+            "模型安全",
+            "安全披露",
+            "近期精选补充"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261231-morning-photonbench",
+          "title": "近期精选补充｜PhotonBench 比较语言模型先验与增加光子设计仿真预算",
+          "summary": "PhotonBench提出64项硅光设计任务，并控制智能体能读取的信息。在32项未用于开发的较快任务上，作者报告：给贝叶斯优化器一次模型建议后，100次仿真的通过率为85.4%；九种对照优化器中最佳者在1000次仿真下为62.5%。",
+          "whyItMatters": "它尝试区分模型提供的设计先验、额外语义信息与单纯增加搜索预算各自的贡献，让AI辅助工程设计的收益更可解释。",
+          "context": "近期精选补充：arXiv v1提交于2026-12-29 13:45 UTC。仅读原论文摘要和版本记录，未读47页全文或运行代码。建议包含初始设计、参数范围和约束余量；对照条件不同会显著改变结果。全部通过率来自仿真，没有制造器件，不能据此宣称真实芯片性能已提升。作者结果尚待独立复现。",
+          "url": "https://arxiv.org/abs/2612.46612",
+          "publisher": "Yang等 / arXiv",
+          "publishedAt": "2026-12-29T13:45:13Z",
+          "retrievedAt": "2026-12-30T23:06:26Z",
+          "category": "research",
+          "tags": [
+            "光子设计",
+            "AI科学研究",
+            "近期精选补充"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "20261231-morning-sharon-financing",
+          "title": "Sharon AI 签署3.3亿美元融资协议，拟支持澳大利亚80MW项目",
+          "summary": "Sharon AI宣布签署3.3亿美元战略融资证券购买协议，由Oaktree管理的资金等参与。公司计划在交割后采购澳大利亚Albury项目首期80MW所需的网络及长交期设备，并向设施开发方投资1亿美元可转换票据。",
+          "whyItMatters": "AI算力扩张需要把资金、设备交期与供电设施协调起来；融资协议和最终可交付算力之间仍有多道执行环节。",
+          "context": "公司公告发表于2026-12-30。已读官方新闻稿的金额、用途、交易条件及前瞻性说明，并核对投资者页面日期。融资预计2027年1月初交割且附条件，不能写成资金已全部到账；首期80MW预计2027年下半年就绪，属于开发方计划。1亿美元投资包含在对方已披露融资中，未再次相加夸大总额。",
+          "url": "https://sharonai.com/press-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park/",
+          "publisher": "Sharon AI",
+          "publishedAt": "2026-12-30",
+          "retrievedAt": "2026-12-30T23:06:26Z",
+          "category": "business",
+          "tags": [
+            "AI基础设施",
+            "融资",
+            "数据中心"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "20261231-morning-drugarc",
+          "title": "近期精选补充｜DrugArc 把科研评分与满足全部必要条件分开评估",
+          "summary": "DrugArc以肿瘤研究为主构建191项任务，要求获取证据、定量分析并解释下一步研究行动。在24项任务、八个模型的重复评估中，作者报告单项标准成功率53.5%，但满足全部必要科研标准的运行比例仅18.5%。",
+          "whyItMatters": "科研助手即使拿到较高平均分，也可能漏掉决定后续实验是否合理的必要证据；逐条件评估能暴露这种缺口。",
+          "context": "近期精选补充：arXiv v1提交于2026-12-29 13:22 UTC。仅读原论文完整摘要及版本记录，未读22页全文或复核评分。18.5%对应恢复处理后有数值评分的384次分配、其中71次全部达标，不是191项任务的简单平均。该基准评估科研判断，不证明药物有效或可用于临床决策，作者结果待独立复现。",
+          "url": "https://arxiv.org/abs/2612.46573",
+          "publisher": "Kim、Jung与Lee / arXiv",
+          "publishedAt": "2026-12-29T13:22:09Z",
+          "retrievedAt": "2026-12-30T23:06:26Z",
+          "category": "research",
+          "tags": [
+            "科研智能体",
+            "药物研发",
+            "近期精选补充"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "20261231-morning-memresidue",
+          "title": "近期精选补充｜MemResidue 检查智能体记忆如何跨任务保留风险",
+          "summary": "MemResidue在连续三项任务中对比保留或移除记忆载体，区分当前回答安全与记忆中仍残留来源相关风险。作者在18模型、191案例的原评分配置下，观察到保留载体使第二代记忆残留指标上升，回答与执行轨道的行为影响并不相同。",
+          "whyItMatters": "长期记忆的安全评估需要追踪写入、更新和再次检索，而不能仅凭当前任务没有出错就判定后续状态安全。",
+          "context": "近期精选补充：arXiv v1提交于2026-12-29 17:33 UTC。仅读原论文完整摘要及版本记录；未阅读全文或运行评测。摘要明确这些指标测量来源相关的书面状态，不能定位具体风险片段或证明未来必然造成伤害；执行轨道效应更小且异质，不能把记忆残留直接等同于攻击成功率。",
+          "url": "https://arxiv.org/abs/2612.47006",
+          "publisher": "Shuai等 / arXiv",
+          "publishedAt": "2026-12-29T17:33:15Z",
+          "retrievedAt": "2026-12-30T23:06:26Z",
+          "category": "research",
+          "tags": [
+            "智能体记忆",
+            "安全评测",
+            "近期精选补充"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-30T23:08:10.853Z"
+}
