@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T11:00:49.602Z",
+  "updatedAt": "2026-12-31T23:06:16.433Z",
   "days": [
     {
       "date": "2026-11-04",
@@ -349,6 +349,12 @@
       "updatedAt": "2026-12-31T11:00:49.602Z",
       "morning": 10,
       "evening": 10
+    },
+    {
+      "date": "2027-01-01",
+      "updatedAt": "2026-12-31T23:06:16.433Z",
+      "morning": 10,
+      "evening": 0
     }
   ]
 }
