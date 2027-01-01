@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-02",
+  "editions": {
+    "morning": {
+      "publishedAt": "2027-01-01T23:11:01Z",
+      "searchCount": 23,
+      "collectionWindow": {
+        "start": "2026-12-29T23:11:01Z",
+        "end": "2027-01-01T23:11:01Z",
+        "timezone": "Asia/Shanghai"
+      },
+      "stories": [
+        {
+          "id": "ny-raise-act-effective-20270101",
+          "title": "纽约 RAISE 法案生效：前沿 AI 关键安全事件须在72小时内报告",
+          "summary": "纽约州政府1月1日宣布 RAISE 法案开始生效。在纽约运营的前沿 AI 开发者须报告关键安全事件，并在发布新模型或实质不同的前沿模型时公布透明度报告。若事件带来迫在眉睫的死亡或严重人身伤害风险，须在24小时内通知适当主管机关；大型前沿开发者另需提交季度灾难性风险评估。",
+          "whyItMatters": "前沿模型安全治理进入实际执行阶段。对相关开发者而言，事件识别、升级处理和报告流程成为具体运营要求。",
+          "context": "原文发布日期：2027-01-01（美国纽约；页面未标具体时刻）。已读取纽约州州长办公室公告正文及分层义务清单。上述要求针对法案界定的前沿及大型前沿开发者，不能泛化为所有 AI 应用；运营影响为编辑解读。",
+          "url": "https://www.governor.ny.gov/news/governor-hochul-holds-ai-developers-accountable-new-yorks-nation-leading-raise-act-now-effect",
+          "publisher": "纽约州州长办公室",
+          "publishedAt": "2027-01-01",
+          "retrievedAt": "2027-01-01T23:11:00Z",
+          "category": "policy",
+          "tags": [
+            "AI治理",
+            "纽约",
+            "安全事件报告"
+          ],
+          "importance": 5
+        },
+        {
+          "id": "apodex-flash-1-0-api-20270101",
+          "title": "Apodex Flash 1.0 开放 API，面向科研推理与工具使用",
+          "summary": "Apodex 发布 Flash 1.0，并称已在支持地区开放 API。官方资料将其描述为总参数约2000亿、每个 token 激活约70亿参数的 MoE；开发文档提供约100万 token 上下文及兼容 OpenAI、Anthropic 协议的接口。公开评测对应强化学习前版本，当前 API 则服务完成强化学习后的版本，两者不能混为一谈。",
+          "whyItMatters": "为科研代码、长文献分析和工具调用工作流增加了可接入选项。实际科研能力仍需等待完整方法公开和独立复现。",
+          "context": "原文发布日期：2027-01-01 03:01 ET（08:01 UTC）。已读公司发布于 PR Newswire 的公告正文、官方产品页和模型 API 文档。架构、可用性及评测阶段均按厂商说明；完整技术报告计划于2027年1月发布。本次未调用收费 API，也未验证模型效果。",
+          "url": "https://www.prnewswire.com/news-releases/introducing-apodex-flash-1-0--the-first-foundation-model-of-2027--born-in-silicon-valley-and-built-for-scientific-discovery-302977212.html",
+          "publisher": "Apodex / PR Newswire",
+          "publishedAt": "2027-01-01T08:01:00Z",
+          "retrievedAt": "2027-01-01T23:11:00Z",
+          "category": "product",
+          "tags": [
+            "科研模型",
+            "MoE",
+            "API"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "realtime-venus-omni-1-5-weights-20261231",
+          "title": "Realtime-Venus-Omni-1.5 释出权重：半秒分块与原生工具调用",
+          "summary": "inclusionAI 的9B全双工音视频模型 Realtime-Venus-Omni-1.5 已上传发布权重，模型卡标明代码及后训练权重采用 Apache 2.0 许可。新版把输入分块从1秒缩短至500毫秒，并加入原生工具调用及异步任务委派，让流式会话中的执行能力更直接。仓库还给出推理依赖、下载步骤和评测入口。",
+          "whyItMatters": "实时交互系统可以同时研究轮次切换与工具执行，公开权重和运行说明也方便团队开展自主评测。",
+          "context": "近期精选补充。Hugging Face 发布上传提交时间为2026-12-31 15:59:33 UTC；不是仓库12月23日占位创建时间或之后的配置恢复时间。已读模型卡的架构、评测条件、安装及下载说明，核对提交记录，并读取12月29日论文摘要；未运行模型或阅读全文。",
+          "url": "https://huggingface.co/inclusionAI/Realtime-Venus-Omni-1.5",
+          "publisher": "inclusionAI Venus 团队 / 蚂蚁集团、清华大学",
+          "publishedAt": "2026-12-31T15:59:33Z",
+          "retrievedAt": "2027-01-01T23:11:01Z",
+          "category": "opensource",
+          "tags": [
+            "全双工",
+            "多模态",
+            "开放权重"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "cube-sandbox-1-preview-20261231",
+          "title": "腾讯云预览 Cube Sandbox 1.0，聚焦持久工作区与集群运维",
+          "summary": "腾讯云预告 Cube Sandbox 1.0 的正式可用版本，重点是让 AI 智能体保留文件和运行状态、暂停闲置沙箱，并在符合条件且状态同步的节点上恢复。公告同时介绍分支回滚、可观测性及分批维护集群能力。GitHub 当前可核实的是 v1.0.0-rc1 预发布版本，不能将此次预览写成1.0已经正式上线。",
+          "whyItMatters": "长时间运行的编码和科研智能体需要可恢复的执行环境；集群运维能力关系到这类系统能否稳定规模化运行。",
+          "context": "近期精选补充。公告发布于2026-12-31 00:00 ET（05:00 UTC）；GitHub 候选版发布于12月30日17:03:31 UTC。已读腾讯云公告正文并核对原仓库 Release 的预发布标记与资产清单。未部署测试，不将厂商性能或调用量声明当作独立验证结果。",
+          "url": "https://www.prnewswire.com/news-releases/tencent-cloud-previews-cube-sandbox-1-0--an-open-source-sandbox-platform-for-ai-agents-at-scale-302975794.html",
+          "publisher": "腾讯云 / PR Newswire",
+          "publishedAt": "2026-12-31T05:00:00Z",
+          "retrievedAt": "2027-01-01T23:11:00Z",
+          "category": "opensource",
+          "tags": [
+            "智能体沙箱",
+            "持久工作区",
+            "基础设施"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "arxiv-2612-50691-agent-driven-lab",
+          "title": "ADL 连接仿真与实体实验室，揭示科学智能体的长程操作短板",
+          "summary": "Agent-Driven Lab 为仿真和真实仪器提供统一接口。作者用跨生物、化学、材料和物理的60项任务评估6个模型：预定义流程表现较好，但5项长程跨设备任务均未获得正分。实体实验中，一次蛋白测定先失败，再经真实测量和专家标注校准仿真后完成第二次运行。",
+          "whyItMatters": "把实验室测量纳入智能体评估，可暴露仿真中的盲区。研究也提醒，单次任务成功不能证明自主实验已可靠。",
+          "context": "近期精选补充。原文首投：2026-12-31 15:23:52 UTC。仅读 arXiv 摘要与提交记录，未阅读全文或复现实验；为未独立验证的预印本结果。实体执行仍有人类转移实验板和现场检查协助，不能描述为完全无人实验室。",
+          "url": "https://arxiv.org/abs/2612.50691",
+          "publisher": "Weiyi Lin 等 / arXiv",
+          "publishedAt": "2026-12-31T15:23:52Z",
+          "retrievedAt": "2027-01-01T23:10:59Z",
+          "category": "research",
+          "tags": [
+            "自动化实验室",
+            "AI for Science",
+            "仿真到现实"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "arxiv-2612-50532-flemingbench",
+          "title": "FlemingBench 评测科研智能体会错过多少任务之外的发现",
+          "summary": "FlemingBench 在可控虚拟环境中预设原任务之外的可发现现象，再根据智能体最终回答评估其额外发现能力。作者报告，仅提供任务指令时，8个智能体的平均额外发现得分为14.0%。这个结果描述的是该基准中的表现，不能等同于现实科学发现有86%被 AI 遗漏。",
+          "whyItMatters": "常规任务完成率难以衡量智能体是否注意到意外证据。这类评测为探索性科研助手提供了不同的改进目标。",
+          "context": "近期精选补充。原文首投：2026-12-31 14:02:21 UTC。仅读 arXiv 摘要与提交记录，未读全文或复现；为预印本作者报告。评测基于受控虚拟环境及最终答案评分，并非现实实验室的发现统计。",
+          "url": "https://arxiv.org/abs/2612.50532",
+          "publisher": "Yiru Dong 等 / arXiv",
+          "publishedAt": "2026-12-31T14:02:21Z",
+          "retrievedAt": "2027-01-01T23:10:59Z",
+          "category": "research",
+          "tags": [
+            "科研智能体",
+            "探索性发现",
+            "评测"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "arxiv-2612-51058-generalization-surprise",
+          "title": "Generalization Surprise 用“意外失败”补充传统模型排行榜",
+          "summary": "研究提出“泛化意外度”：依据已公布的评测结果建立表现预期，再衡量模型在新问题上偏离预期的程度。作者在含81项基准的 GeneralBench 上比较5类 AI 系统，并构建 SurpriseBench，收集前沿系统得分至多22%、但失败方式难从常规评测预见的问题。",
+          "whyItMatters": "相近总分可能掩盖不同的失败模式。若该方法可复现，可帮助使用者更好地理解模型卡能支持哪些实际预期。",
+          "context": "近期精选补充。原文首投：2026-12-31 18:16:51 UTC。仅读 arXiv 摘要、项目链接标识及提交记录，未读59页全文或运行评测。指标依赖作者对人类预期的建模，SurpriseBench 低分不能直接外推到所有任务；结果尚待独立验证。",
+          "url": "https://arxiv.org/abs/2612.51058",
+          "publisher": "Lexin Zhou 等 / arXiv",
+          "publishedAt": "2026-12-31T18:16:51Z",
+          "retrievedAt": "2027-01-01T23:10:59Z",
+          "category": "research",
+          "tags": [
+            "泛化",
+            "模型评测",
+            "可靠性"
+          ],
+          "importance": 4
+        },
+        {
+          "id": "arxiv-2612-51042-peacodec",
+          "title": "Peacodec 让智能体按数据和保真目标自动设计压缩器",
+          "summary": "Peacodec 接收代表性数据、码率与保真度要求及时间预算，引导智能体搜索压缩器，并通过多轮会话积累改进信息。作者在9个数据集、5种码率保真配置和4个智能体上评估：每次约3小时的搜索中，最佳结果在所测任务上超过选定基线。论文同时提供开源工具入口。",
+          "whyItMatters": "科学数据和传感数据的结构差异很大，自动寻找专用压缩方案可能降低交换与存储成本，也形成可测量的智能体工程任务。",
+          "context": "近期精选补充。原文首投：2026-12-31 18:08:57 UTC。仅读 arXiv 摘要、项目入口及提交记录，未读全文、审查代码或运行实验。所述优势是作者挑选的最佳压缩器在特定任务和预算下的结果，不代表对任意数据均优于通用编解码器。",
+          "url": "https://arxiv.org/abs/2612.51042",
+          "publisher": "Dongyin Hu、Mingmin Zhao / arXiv",
+          "publishedAt": "2026-12-31T18:08:57Z",
+          "retrievedAt": "2027-01-01T23:10:59Z",
+          "category": "research",
+          "tags": [
+            "数据压缩",
+            "科学数据",
+            "自动算法设计"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "arxiv-2612-50156-grove",
+          "title": "GROVE 用多方向探索与分阶段筛选改善自主科研优化",
+          "summary": "GROVE 将自主科研搜索分为三个阶段：先沿相互独立的维度生成方向，再根据反馈同步筛选并补充候选，最后由协作智能体精细优化。作者报告，在相同骨干模型比较中，其在22项 TDC-ADMET 任务中的18项优于对照科研框架，并在 NatureBench Lite 上取得额外增益。",
+          "whyItMatters": "科研搜索过早收敛会让多个智能体反复尝试近似方案。显式管理方向多样性，提供了改善搜索预算利用率的可检验思路。",
+          "context": "近期精选补充。原文首投：2026-12-31 09:57:09 UTC。仅读 arXiv 摘要、代码链接标识和提交记录，未阅读全文或运行代码；为预印本作者报告。ADMET 结果属于所测预测与优化任务，不能写成新药疗效或真实实验成功率。",
+          "url": "https://arxiv.org/abs/2612.50156",
+          "publisher": "Ziyang Cheng 等 / arXiv",
+          "publishedAt": "2026-12-31T09:57:09Z",
+          "retrievedAt": "2027-01-01T23:10:59Z",
+          "category": "research",
+          "tags": [
+            "AI for Science",
+            "多样性探索",
+            "科研优化"
+          ],
+          "importance": 3
+        },
+        {
+          "id": "arxiv-2612-50643-spatiotemporal-transcriptomics",
+          "title": "通用多模态模型尝试38类时空转录组分析，专用模型是否必需仍待验证",
+          "summary": "一项预印本让通用多模态模型离线依据图表，直接处理38类单细胞、空间和时空分析任务，涉及打乱脑切片排序、组织图重建和细胞识别。作者称无需额外训练或专用生物信息模型，仅允许必要统计和可视化。该研究展示了跨模态分析线索，但不足以证明专用模型将不再需要。",
+          "whyItMatters": "通用视觉与推理能力在生物数据解释中的适用范围值得检验；开放任务和对照设计比笼统的领域替代结论更有实际参考价值。",
+          "context": "近期精选补充。原文首投：2026-12-30 18:47:51 UTC。仅读 arXiv 摘要、附加材料文件清单和提交记录，未阅读全文、下载附加材料或复现实验。关于未来无需专用模型是作者展望，不是本次已证实的事实；结果仍需独立验证。",
+          "url": "https://arxiv.org/abs/2612.50643",
+          "publisher": "Yinbo Liu 等 / arXiv",
+          "publishedAt": "2026-12-30T18:47:51Z",
+          "retrievedAt": "2027-01-01T23:10:59Z",
+          "category": "research",
+          "tags": [
+            "空间转录组",
+            "多模态",
+            "生命科学"
+          ],
+          "importance": 3
+        }
+      ]
+    }
+  },
+  "updatedAt": "2027-01-01T23:11:20.839Z"
+}
